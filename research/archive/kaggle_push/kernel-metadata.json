@@ -1,0 +1,10 @@
+{
+  "id": "dzikribassyril/uji-model-skripsi",
+  "title": "Uji Model Skripsi",
+  "code_file": "Uji_Model_Skripsi.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true
+}

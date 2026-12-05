@@ -1,0 +1,37 @@
+# Ekstraksi langsung tiga RPS basis data
+
+Halaman ialah nomor fisik PDF, dihitung mulai 1, bukan nomor cetak. `Eksplisit` berarti ada teks/label sumber; ringkasan bukan kutipan verbatim. `Inferensi` berarti pengelompokan analis, bukan label atau kesetaraan mata kuliah dari dokumen. Teks lengkap per halaman: `ekstraksi_sementara_basis_data_pages.json`. Ekstraksi PyMuPDF dapat mengacak urutan tabel; periksa visual PDF sebelum menentukan relasi antar kolom atau mengutip bagian yang terpotong. Empat komponen yang digunakan: CPMK, Sub-CPMK, bahan kajian, metode pembelajaran.
+
+## Universitas Negeri Manado
+
+- Sumber: `data/raw/rps_web/pdf/bd_unima.pdf`, 4 halaman.
+- Identitas (eksplisit, hlm. 1): Universitas Negeri Manado, Fakultas Teknik, Program Studi Teknik Informatika; mata kuliah Database Programming; kode 5652047; T=1, P=1; tahun ajaran ganjil 2025/2026. Semester angka tidak terbaca terisi, jangan disimpulkan dari tahun ajaran. Prasyarat Sistem Basis Data (hlm. 2).
+- CPMK (eksplisit, hlm. 1): CPMK-1 menjelaskan konsep pemrograman basis data dan peranannya dalam sistem informasi; CPMK-2 menerapkan SQL dasar dan lanjutan; CPMK-3 menggunakan pemrograman prosedural RDBMS; CPMK-4 membangun aplikasi CRUD dengan koneksi database; CPMK-5 menyusun proyek database terintegrasi antarmuka. Kutipan: “Menerapkan sintaks SQL dasar dan lanjutan untuk pengolahan data”.
+- Sub-CPMK (eksplisit, hlm. 1): 1 pengertian dan tujuan database programming; 2 query SQL dasar; 3 JOIN dan nested query; 4 prosedur, fungsi dan trigger; 5 koneksi database dan aplikasi; 6 proyek aplikasi database secara tim; 7 evaluasi dan demonstrasi proyek. Kutipan persis hasil ekstraksi untuk 7: “Mengevaluasi dan mendemonstrasikan proyek database min”; akhir kalimat terpotong, jangan dilengkapi. Matriks memuat kolom Sub-CPMK-8 tetapi uraian Sub-CPMK-8 tidak terlihat pada teks halaman 1.
+- Bahan kajian (eksplisit, hlm. 1–2): database programming; DDL/DML/DCL/TCL; SQL dasar dan lanjutan; stored procedure, function, trigger dan PL/SQL; koneksi PHP/Python/Java; aplikasi CRUD; ERD; proyek, dokumentasi dan presentasi. Kutipan: “Perancangan skema database dan ERD (Entity Relationship Diagram) untuk proyek” (hlm. 2).
+- Metode pembelajaran (eksplisit, hlm. 2–3): kuliah, praktikum, tanya jawab, studi kasus/Case Method, tugas, PBL/diskusi tim, presentasi dan refleksi. Kutipan: “a. PBL: Diskusi tim” (hlm. 3).
+- Inferensi: untuk perbandingan rumpun basis data, ini mata kuliah berfokus pemrograman database; bukan bukti identik dengan mata kuliah dasar database di universitas lain.
+
+## Institut Teknologi Telkom Surabaya
+
+- Sumber: `data/raw/rps_web/pdf/bd_telkom.pdf`, 6 halaman.
+- Identitas (eksplisit, hlm. 1): Institut Teknologi Telkom Surabaya, Fakultas Teknologi Informasi dan Industri, Program Studi Rekayasa Perangkat Lunak; Perancangan Basis Data; IFC21B4; semester 3; T=3, P=1; tanggal penyusunan 1 Desember 2022.
+- CPMK (eksplisit, hlm. 1): M1 memodelkan data dalam diagram konsep dan fisik serta menerapkannya dalam DBMS secara individu atau tim; M2 menerapkan aljabar relasional, DDL dan DML; M3 membuat aplikasi basis data. Kutipan: “Mahasiswa mampu menerapkan konsep aljabar relasional, DDL, dan DML untuk mengelola data dan informasi dalam basis data”.
+- Sub-CPMK (eksplisit, hlm. 1): L1 konsep basis data dan DBMS; L2 diagram data; L3 diagram fisik dan DBMS; L4 aljabar relasional; L5 normalisasi; L6 DDL/DML; L7 nested query dan view; L8 SQL programming; L9 fungsi SQL; L10 aplikasi basis data. Kutipan: “L5 Melakukan normalisasi data (M1,M2)”.
+- Bahan kajian (eksplisit, hlm. 2–3): konsep database dan DBMS; pemodelan; entity relationship; relasional dan aljabar; normalisasi; DDL/DML; nested query/view; trigger, procedure, function, index; fungsi SQL; desain fisik dan aplikasi. Kutipan: “8. SQL Programming (Trigger, Procedure, Function, Index)” (hlm. 3).
+- Metode pembelajaran (eksplisit, hlm. 1, 4–6): kuliah, ceramah, diskusi kelompok/kelas, praktikum, tanya jawab, presentasi; responsi untuk desain aplikasi. Kutipan: “Metode: Ceramah, diskusi kelompok/kelas, praktikum, tanya jawab, presentasi” (hlm. 4, baris terbungkus dinormalkan).
+- Catatan sumber: halaman 4 menulis kemampuan akhir pertemuan 1 “Menjelaskan konsep dasar jaringan komputer dan internet”, sementara materi dan indikator barisnya basis data. Pertahankan ketidaksesuaian tersebut; jangan diam-diam menggantinya.
+
+## Universitas Padjadjaran
+
+- Sumber: `data/raw/rps_utama/2025 RPS - OBE MK Sistem Database I.pdf`, 13 halaman.
+- Identitas (eksplisit, hlm. 1, 4): Universitas Padjadjaran, Fakultas Matematika dan Ilmu Pengetahuan Alam, Program Studi S1 Teknik Informatika; Sistem Database I; D10G.2203; 3 SKS; semester 2/tingkat 1; mata kuliah wajib; prasyarat Struktur Data; 2025; penanggung jawab dan pengampu Dr. Juli Rejito, M.Kom.
+- CPMK (eksplisit, hlm. 4): CPMK1 merancang dan memodelkan basis data dalam ERD; CPMK2 menggunakan bahasa query dan menjelaskan konsep pemrosesan query; CPMK3 menjelaskan konsep dasar optimisasi dan transaksi; CPMK4 menjelaskan jenis lain dari basis data relasional. Kutipan: “Mahasiswa mampu merancang dan memodelkan basis data dalam ERD.”
+- Sub-CPMK (eksplisit, hlm. 6–9): 1-1 basic file system, basis data dan DBMS; 1-2 database relasional, SQL dan bahasa query formal; 1-3 desain ERD; 1-4 penyimpanan, indexing, hashing, pemrosesan dan optimasi query; 2-1 transaksi, concurrency control dan recovery; 2-2 arsitektur, parallel dan distributed database; 3-1 data warehouse, data mining dan temu kembali informasi; 3-2 object-based database dan XML; 4-1 aplikasi database, data spatial/temporal/mobile, transaksi lanjut; 4-2 penerapan database relasional pada MySQL, Oracle dan PostgreSQL. Kutipan: “Sub-CPMK1-3: Mampu merancang dan memodelkan basis data dalam ERD (C4,A5,P1)” (hlm. 6, spasi dinormalkan).
+- Bahan kajian (eksplisit, hlm. 4, 6–9): ERD, functional dependency, DDL/DML, DBMS, pemrosesan dan optimasi query, transaksi dan concurrency control; dalam tabel juga normalisasi, reliabilitas, integrasi, multi-DBMS, database terdistribusi, data warehouse, data mining dan mobile. Kutipan: “Pokok pembahasan mata kuliah ini adalah Entity Relationship Diagram, Functional Dependency, Data Definition and Manipulation Language, konsep DBMS, Query Processing, Query Optimization, Transaction Processing dan Concurency Control” (hlm. 4, spasi dinormalkan).
+- Metode pembelajaran (eksplisit, hlm. 6–9): tatap muka, demonstrasi, diskusi kelompok, praktikum, tutorial/responsi, tugas kelompok; PBL tercantum dalam kolom media, jangan dipastikan sebagai metode resmi tanpa verifikasi visual. Kutipan: “Demonstrasi”, “Diskusi Kelompok”, “Praktikum”, “Tugas Kelompok” (hlm. 6).
+- Catatan sumber: beberapa Sub-CPMK dan bahan kajian pada baris tabel tidak selaras secara semantik, misalnya minggu 10 mencantumkan data warehouse/data mining pada Sub-CPMK tetapi kontrol transaksi konkuren dalam bahan kajian (hlm. 8). Pertahankan masing-masing sesuai kolom, jangan menciptakan relasi topik.
+
+## Batas interpretasi
+
+Ketiga dokumen dikumpulkan dalam kelompok basis data berdasarkan konteks dan judul/topik, tetapi cakupan, nama, SKS, dan tingkat mata kuliah berbeda. Pengelompokan ini inferensi, bukan pernyataan kesetaraan kurikulum. Kutipan pendek di atas diambil dari teks PDF; hilangkan hanya pemisah baris ketika dinyatakan dinormalkan. Data penilaian dan CPL tersedia pada teks per halaman, tetapi bukan empat komponen utama di atas.

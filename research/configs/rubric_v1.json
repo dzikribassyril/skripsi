@@ -1,0 +1,48 @@
+{
+  "version": "rps-rubric-1.0",
+  "status": "proposed; expert review pending",
+  "sources": {
+    "ST01-ST03": ["S2", "S1:C1.2/2.1 (partial)"],
+    "ST04": ["S2", "I2:FR-006"],
+    "ST05": ["S2", "I2:FR-007"],
+    "LO01": ["S1:C1 explanation", "S2:SMART", "S3:2.3"],
+    "LO02": ["S1:C1 explanation", "S2:SMART", "S3:2.3"],
+    "LO03": ["S2:SMART Specific"],
+    "LO04": ["S2:SMART Measurable", "S1:C1 explanation", "S3:2.1-2.2"],
+    "LC01": ["S2:learning materials; researcher operationalization"],
+    "LC02": ["S2:material detail; researcher operationalization"]
+  },
+  "structural": [
+    {"id":"ST01","name":"Rumusan CPMK tersedia","pass":"cpmk memuat minimal satu CPMK dengan teks valid","fail":"daftar CPMK kosong","unknown":"transkripsi belum diverifikasi; keberadaan dalam sumber tidak diketahui"},
+    {"id":"ST02","name":"Rumusan Sub-CPMK tersedia","pass":"minimal satu CPMK memiliki Sub-CPMK dengan teks valid","fail":"tidak ada Sub-CPMK pada seluruh mata kuliah","unknown":"transkripsi belum diverifikasi; keberadaan dalam sumber tidak diketahui"},
+    {"id":"ST03","name":"Bahan kajian/materi tersedia","pass":"minimal satu Sub-CPMK memiliki materi nonkosong","fail":"tidak ada materi pada seluruh mata kuliah","unknown":"transkripsi belum diverifikasi; keberadaan dalam sumber tidak diketahui"},
+    {"id":"ST04","name":"Hubungan CPMK–Sub-CPMK terdokumentasi","pass":"Sub-CPMK tersusun di bawah CPMK pada JSON","fail":"Sub-CPMK tidak memiliki induk CPMK karena skema rusak","unknown":"kelengkapan sumber tidak diketahui; hanya struktur JSON yang dinilai"},
+    {"id":"ST05","name":"Hubungan Sub-CPMK–materi terdokumentasi","pass":"materi tercantum di bawah Sub-CPMK pada JSON","fail":"materi berada di luar hierarki atau JSON tidak valid","unknown":"kelengkapan sumber tidak diketahui; hanya struktur JSON yang dinilai"}
+  ],
+  "rubrics": {
+    "cpmk": [
+      {"id":"LO01","name":"learner orientation","weight":1,"scores":{"0":"Hanya aktivitas dosen, materi atau jadwal tanpa hasil belajar","1":"Orientasi hasil belajar ambigu","2":"Menunjukkan kemampuan yang diharapkan dari mahasiswa, eksplisit atau implisit di kolom outcome"}},
+      {"id":"LO02","name":"clarity","weight":1,"scores":{"0":"Rumusan tidak dapat diinterpretasikan secara koheren","1":"Makna utama terbaca, tetapi ada ambiguitas penting atau rujukan tidak jelas","2":"Makna dan relasi tindakan-objek dapat dipahami tanpa ambiguitas material"}},
+      {"id":"LO03","name":"specificity","weight":1,"scores":{"0":"Objek kemampuan tidak diketahui atau terlalu generik","1":"Objek diketahui, tetapi lingkup atau kondisi yang material masih ambigu","2":"Objek dan batas lingkup cukup jelas sesuai tingkat CPMK; kondisi tidak wajib jika sudah tersirat"}},
+      {"id":"LO04","name":"demonstrability","weight":1,"scores":{"0":"Tidak ada perilaku atau kinerja yang dapat diidentifikasi, misalnya hanya judul topik","1":"Ada niat kemampuan, tetapi tindakan abstrak atau sebagian tindakan tidak teramati","2":"Tindakan atau kinerja dapat didemonstrasikan; bukti belajar masuk akal dapat diidentifikasi dari rumusan"}}
+    ],
+    "sub_cpmk": [
+      {"id":"LO01","name":"learner orientation","weight":1,"scores":{"0":"Hanya aktivitas dosen, materi atau jadwal tanpa hasil belajar","1":"Orientasi hasil belajar ambigu","2":"Menunjukkan kemampuan yang diharapkan dari mahasiswa, eksplisit atau implisit di kolom outcome"}},
+      {"id":"LO02","name":"clarity","weight":1,"scores":{"0":"Rumusan tidak dapat diinterpretasikan secara koheren","1":"Makna utama terbaca, tetapi ada ambiguitas penting atau rujukan tidak jelas","2":"Makna dan relasi tindakan-objek dapat dipahami tanpa ambiguitas material"}},
+      {"id":"LO03","name":"specificity","weight":1,"scores":{"0":"Objek kemampuan tidak diketahui atau terlalu generik","1":"Objek diketahui, tetapi lingkup atau kondisi yang material masih ambigu","2":"Objek dan batas lingkup cukup jelas sesuai tingkat Sub-CPMK; kondisi tidak wajib jika sudah tersirat"}},
+      {"id":"LO04","name":"demonstrability","weight":1,"scores":{"0":"Tidak ada perilaku atau kinerja yang dapat diidentifikasi, misalnya hanya judul topik","1":"Ada niat kemampuan, tetapi tindakan abstrak atau sebagian tindakan tidak teramati","2":"Tindakan atau kinerja dapat didemonstrasikan; bukti belajar masuk akal dapat diidentifikasi dari rumusan"}}
+    ],
+    "materi": [
+      {"id":"LC01","name":"topic clarity","weight":1,"scores":{"0":"Teks bukan topik atau objek pembelajaran atau tidak bermakna","1":"Topik dapat diduga tetapi ambigu","2":"Topik, pengetahuan atau keterampilan yang dibahas dapat dikenali jelas"}},
+      {"id":"LC02","name":"scope informativeness","weight":1,"scores":{"0":"Tidak menunjukkan lingkup materi, misalnya materi minggu ini","1":"Lingkup terlalu umum atau tidak jelas relatif terhadap teks dan Sub-CPMK","2":"Lingkup materi cukup informatif menurut teks dan konteks Sub-CPMK"}}
+    ]
+  },
+  "interpretation_rules": [
+    "Bobot setiap kriteria sama dengan 1.",
+    "Jangan menyimpulkan ketiadaan sumber dari daftar kosong; tidak ada item untuk dinilai menghasilkan profil null.",
+    "Konteks tidak cukup menghasilkan NE, bukan skor rendah.",
+    "Nilai 0 atau 1 bukan ambang mutu keseluruhan; tidak ada skor keseluruhan RPS.",
+    "LO03 mengikuti cakupan teks dan konteks peran CPMK/Sub-CPMK; granularitas tidak diasumsikan tersedia.",
+    "LC02 hanya menilai informasi yang tampak pada teks materi dan konteks Sub-CPMK; bukan kelengkapan atau kemutakhiran kurikulum."
+  ]
+}

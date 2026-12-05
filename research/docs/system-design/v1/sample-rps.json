@@ -1,0 +1,33 @@
+{
+  "mata_kuliah": [
+    {
+      "id": "db-demo-a",
+      "nama": "Basis Data",
+      "universitas": "Universitas Contoh",
+      "program_studi": "Informatika",
+      "kode": null,
+      "sks": 3,
+      "semester": 3,
+      "dokumen": {
+        "judul": "RPS Basis Data (fixture sintetis)",
+        "uri": null,
+        "tanggal": null,
+        "catatan": "Seluruh data contoh bersifat fiktif. Bukan data penelitian."
+      },
+      "cpmk": [
+        {
+          "id": "CPMK-01",
+          "teks": "Mampu merancang skema basis data relasional.",
+          "sub_cpmk": [
+            {
+              "id": "SUB-01",
+              "teks": "Mampu membuat diagram ER berdasarkan kebutuhan pengguna.",
+              "materi": ["Entity Relationship Diagram: entitas, atribut, relasi, kardinalitas."],
+              "metode": ["Diskusi", "Praktikum"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

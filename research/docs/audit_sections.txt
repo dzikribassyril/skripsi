@@ -1,0 +1,29 @@
+=== ai_gunadarma.pdf ===
+  ROW p1 tbl1 r13 [bahan kajian]: Bahan Kajian / Materi Pembelajaran | 1. Menjelaskan Konsep Dasar Kecerdasan Buatan ( Artificial Intelligence atau AI) 2.
+=== ai_unesa.pdf ===
+=== bd_telkom.pdf ===
+  ROW p2 tbl2 r1 [materi pembelajaran]: Materi Pembelajaran/Pokok Bahasan | Bahan Kajian Perancangan Basis Data Topik Bahasan 1. Konsep basis data dan DBMS 1.1.
+=== bd_unima.pdf ===
+  ROW p2 tbl2 r1 [bahan kajian]: Bahan Kajian Materi Pembelajaran | Jenis-jenis bahasa basis data (DDL, DML, DCL, TCL)
+=== jk_telkom.pdf ===
+  ROW p1 tbl1 r9 [materi pembelajaran]: Materi Pembelajaran/Pokok Bahasan | Bahan Kajian Jaringan Komputer Topik Bahasan
+  PARA p6 [bahan kajian]: 3. CP Mata kuliah (CPMK) adalah kemampuan yang dijabarkan secara spesifik dari CPL yang dibebankan pada mata kuliah, dan
+  PARA p6 [materi pembelajaran]: 4. Sub-CP Mata kuliah (Sub-CPMK) adalah kemampuan yang dijabarkan secara spesifik dari CPMK yang dapat diukur atau diama
+=== jk_unhas.pdf ===
+  ROW p3 tbl3 r1 [materi pembelajaran]: Materi Pembelajaran/ Pokok Bahasan | 1. Konsep dasar jaringan komputer dan internet, 2. Protocol dan Model 3. Layer fisi
+=== pbo_darmajaya.pdf ===
+  PARA p2 [metode pembelajaran]: Bentuk, Metode Pembelajaran dan
+  PARA p2 [bahan kajian]: Bahan Kajian/Materi
+=== pbo_polmed.pdf ===
+  ROW p3 tbl3 r10 [bahan kajian]: Bahan Kajian / Materi Pembelajaran | 1. Pengenalan Pembelajaran Pemrograman 2. Pengenalan Pemrograman Java 3. Ruang Ling
+  ROW p3 tbl3 r12 [metode pembelajaran]: Metode Pembelajaran | Software | Hardware
+=== pbo_uma.pdf ===
+=== pbo_unesa.pdf ===
+  ROW p2 tbl1 r1 [bentuk pembelajaran]: Bentuk Pembelajaran,
+  ROW p2 tbl1 r2 [metode pembelajaran]: Metode Pembelajaran,
+=== pbo_unhas.pdf ===
+  ROW p2 tbl2 r15 [materi pembelajaran]: Materi Pembelajaran /Pokok Bahasan | 1. Pengenalan pemrograman berorientasi obyek 2. Dasar pemrograman java 3. Konsep pe
+=== sd_gunadarma.pdf ===
+  ROW p2 tbl2 r4 [bahan kajian]: Bahan Kajian / Materi Pembelajaran | 1. Menjelaskan Mahasiswa dapat memahami, mengerti, dan menjelaskan dan mendefinisik
+=== sd_unhas.pdf ===
+  PARA p3 [materi pembelajaran]: Materi Pembelajaran/P

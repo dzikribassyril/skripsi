@@ -1,0 +1,9 @@
+# UI audit 001 follow-up, 2026-11-28
+
+Approved finding 1 fixed in code as a local Streamlit dashboard draft, following `docs/system-design/v1/07-web-design.md` and the owner's confirmed visual direction.
+
+Implemented: JSON import, schema validation, preview and source-transcription confirmation; immutable revision persistence/listing; deterministic structural checks; explicit consent gate for configured model run; persisted progress/results; result/evidence inspection; history; rubric view; JSON export. Added source lookup and revision listing self-check.
+
+Verification: dashboard helper, Streamlit AppTest overview/repository-empty/navigation, run-store/retry, P0, Layer 1, and adapter mock tests pass; dashboard/storage/run-store compile. No endpoint request or RPS inference performed during dashboard implementation. Streamlit was available in the app environment during AppTest. Browser click-through, responsive rendering, and result-flow interaction remain unverified; audit these before calling the UI finished.
+
+Follow-up bug fixes: removed duplicate rendering of one run on Layer 1, which duplicated the `inspect-{run_id}` widget key. Added rubric score descriptors to model task payloads and strict adapter validation. The run `a015a3ae-11d7-4941-823c-4b73e7bd8f57` was inspected read-only: `SUCCEEDED` technically, 25/25 task items OK, zero task errors; all 78 criterion cells are `NE` (12 CPMK, 44 Sub-CPMK, 22 materi), so all three numeric profiles are null and evaluability is 0.0. Its four emitted evidence quotes match source exactly. Thus the run is not a usable scored assessment; it remains unchanged as immutable history. Remaining by design: restart-safe worker, automatic polling, cancellation, append-only review, CSV export, recovery of interrupted jobs. Browser click-through and responsive rendering remain pending.
