@@ -1,0 +1,33 @@
+{
+  "file": "grouped/ai/kecerdasan_buatan_unesa.pdf",
+  "sha256": "2e95e81a4344d50026d6012a56b2c8e13ca3c28956c20541fc1e1a51c38618b7",
+  "source_url": null,
+  "provenance": "unknown",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261201T142826Z-8072c0bc\\ai--kecerdasan_buatan_unesa.json",
+  "candidate_count": 8,
+  "chunk_status": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

@@ -1,0 +1,452 @@
+{
+  "sha256": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a",
+  "source_file": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a.pdf",
+  "status": "draft_requires_manual_review",
+  "completeness": {
+    "cpmk_detected": true,
+    "sub_cpmk_detected": false
+  },
+  "completeness_note": "Detection only; absent candidates do not establish absence in source.",
+  "text_extraction_status": "text_extracted",
+  "warnings": [
+    "Sub-CPMK belum terpetakan; relasi induk harus ditinjau manual.",
+    "Candidate text may combine or truncate lines; verify against original. DOCX page positions are not provided."
+  ],
+  "candidates": [
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:1",
+      "component_type": "CPMK",
+      "source_label": "CPMK1",
+      "text_candidate": "Menunjukkan sikap kolaboratif dan kemandirian dalam melaksanakan tugas individu maupun tugas kelompok",
+      "evidence_quote": "CPMK 1. Menunjukkan sikap kolaboratif dan kemandirian dalam melaksanakan tugas individu maupun tugas kelompok",
+      "location": {
+        "page": 1,
+        "rect": [
+          78.6,
+          356.5,
+          640.7,
+          369.5
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:3",
+      "component_type": "CPMK",
+      "source_label": "CPMK2",
+      "text_candidate": "Menguasai konsep dan dasar Algoritma Pemrograman Komputer",
+      "evidence_quote": "CPMK 2. Menguasai konsep dan dasar Algoritma Pemrograman Komputer",
+      "location": {
+        "page": 1,
+        "rect": [
+          78.6,
+          382.3,
+          429.7,
+          395.3
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:5",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "Mampu menganalisis suatu program computer dari asspek input, output dan prosesnya",
+      "evidence_quote": "CPMK 3. Mampu menganalisis suatu program computer dari asspek input, output dan prosesnya",
+      "location": {
+        "page": 1,
+        "rect": [
+          78.6,
+          421.0,
+          535.3,
+          433.9
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:7",
+      "component_type": "CPMK",
+      "source_label": "CPMK4",
+      "text_candidate": "Mampu membuat algoritma dan program komputer dengan konsep Bahasa pemrograman computer untuk memecahkan masalah.",
+      "evidence_quote": "CPMK 4. Mampu membuat algoritma dan program komputer dengan konsep Bahasa pemrograman computer untuk memecahkan masalah.",
+      "location": {
+        "page": 1,
+        "rect": [
+          78.6,
+          459.8,
+          734.3,
+          472.7
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:9",
+      "component_type": "CPMK",
+      "source_label": "CPMK5",
+      "text_candidate": "Mampu membuat suatu proyek program sederhana.",
+      "evidence_quote": "CPMK 5. Mampu membuat suatu proyek program sederhana.",
+      "location": {
+        "page": 1,
+        "rect": [
+          78.6,
+          485.4,
+          366.7,
+          498.4
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:10",
+      "component_type": "CPMK",
+      "source_label": "CPMK2",
+      "text_candidate": "a. Pemecahan Masalah dan Diskusi a. Menganalisis a. Menentukan Observasi 150’ A, B, C",
+      "evidence_quote": "a. Pemecahan Masalah dan",
+      "location": {
+        "page": 2,
+        "rect": [
+          147.3,
+          81.5,
+          274.9,
+          94.4
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:11",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "a. Pemecahan Masalah dan Diskusi a. Menganalisis a. Menentukan Observasi 150’ A, B, C",
+      "evidence_quote": "a. Pemecahan Masalah dan",
+      "location": {
+        "page": 2,
+        "rect": [
+          147.3,
+          81.5,
+          274.9,
+          94.4
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:12",
+      "component_type": "CPMK",
+      "source_label": "CPMK2",
+      "text_candidate": "Penyajian Algoritma: Diskusi Menyajikan Menyajikan Performa 300’ A, B, C",
+      "evidence_quote": "Penyajian Algoritma:",
+      "location": {
+        "page": 2,
+        "rect": [
+          147.3,
+          210.8,
+          248.1,
+          223.8
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:13",
+      "component_type": "CPMK",
+      "source_label": "CPMK4",
+      "text_candidate": "a. Kal. Pernyataan kelompok, algoritma dalam algoritma",
+      "evidence_quote": "a. Kal. Pernyataan",
+      "location": {
+        "page": 2,
+        "rect": [
+          147.3,
+          223.8,
+          236.0,
+          236.7
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:14",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "Bahasa Pemrograman Pascal: Demonstrasi a. Membuat a. Menjalankan IDE Praktikum 150’ A, B, C",
+      "evidence_quote": "Bahasa Pemrograman Pascal:",
+      "location": {
+        "page": 2,
+        "rect": [
+          147.3,
+          288.7,
+          287.8,
+          301.7
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:15",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "a. Tipe data numerik (integer dan Kolaboratif dan Membuat Membuat operasi Praktikum 150’ A, B, C",
+      "evidence_quote": "a. Tipe data numerik (integer dan",
+      "location": {
+        "page": 2,
+        "rect": [
+          147.3,
+          366.6,
+          306.7,
+          379.6
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:16",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "a. Alur kendali Diskusi Membuat Membuat Praktikum 300’ A, B, C",
+      "evidence_quote": "a. Alur kendali",
+      "location": {
+        "page": 2,
+        "rect": [
+          147.3,
+          418.7,
+          217.4,
+          431.6
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:17",
+      "component_type": "CPMK",
+      "source_label": "CPMK2",
+      "text_candidate": "Alur perulangan: Kolaboratif dan Membuat Membuat Praktikum 150’ A, B, C",
+      "evidence_quote": "Alur perulangan:",
+      "location": {
+        "page": 2,
+        "rect": [
+          147.3,
+          496.6,
+          229.0,
+          509.5
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:18",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "a. Iterasi Diskusi algoritma pernyataan dan",
+      "evidence_quote": "a. Iterasi",
+      "location": {
+        "page": 2,
+        "rect": [
+          147.3,
+          509.6,
+          190.1,
+          522.5
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:19",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "Struktur perulangan: Diskusi Menurunkan Menghitung Praktikum 450’ A, B, C",
+      "evidence_quote": "Struktur perulangan:",
+      "location": {
+        "page": 3,
+        "rect": [
+          147.3,
+          28.8,
+          248.4,
+          41.7
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:20",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "Tipe data Larik (Array) Diskusi Membuat tipe data Menerapkan Penugasan 150’ A, B, C",
+      "evidence_quote": "Tipe data Larik (Array)",
+      "location": {
+        "page": 3,
+        "rect": [
+          147.3,
+          80.9,
+          258.5,
+          93.8
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:21",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "Subprogram: Diskusi Membuat Menerapkan Portofolio 300’ A, B, C",
+      "evidence_quote": "Subprogram:",
+      "location": {
+        "page": 3,
+        "rect": [
+          147.3,
+          120.1,
+          211.1,
+          133.0
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:22",
+      "component_type": "CPMK",
+      "source_label": "CPMK5",
+      "text_candidate": "b. Function Presentasi berbentuk modular berbentuk",
+      "evidence_quote": "b. Function",
+      "location": {
+        "page": 3,
+        "rect": [
+          147.3,
+          145.9,
+          202.1,
+          158.8
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:23",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "Tipe data Rekaman (Record) Diskusi Membuat tipe data Menerapkan Portofolio 150’ A, B, C",
+      "evidence_quote": "Tipe data Rekaman (Record)",
+      "location": {
+        "page": 3,
+        "rect": [
+          147.3,
+          185.2,
+          284.6,
+          198.1
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:24",
+      "component_type": "CPMK",
+      "source_label": "CPMK5",
+      "text_candidate": "kelompok dan larik (Array) penggunaan data",
+      "evidence_quote": "kelompok dan",
+      "location": {
+        "page": 3,
+        "rect": [
+          324.4,
+          198.0,
+          393.8,
+          210.9
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:25",
+      "component_type": "CPMK",
+      "source_label": "CPMK3",
+      "text_candidate": "Tipe data File Teks (Text) Diskusi Membuat tipe data Menerapkan Penugasan 150’ A, B, C",
+      "evidence_quote": "Tipe data File Teks (Text)",
+      "location": {
+        "page": 3,
+        "rect": [
+          147.3,
+          224.3,
+          270.1,
+          237.2
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:26",
+      "component_type": "CPMK",
+      "source_label": "CPMK5",
+      "text_candidate": "kelompok dan file teks (Text) penggunaan data",
+      "evidence_quote": "kelompok dan",
+      "location": {
+        "page": 3,
+        "rect": [
+          324.4,
+          237.2,
+          393.8,
+          250.2
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:27",
+      "component_type": "CPMK",
+      "source_label": "CPMK2",
+      "text_candidate": "Presentasi Observasi 10%",
+      "evidence_quote": "Presentasi",
+      "location": {
+        "page": 3,
+        "rect": [
+          202.5,
+          418.9,
+          254.2,
+          431.9
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    },
+    {
+      "candidate_id": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a:28",
+      "component_type": "CPMK",
+      "source_label": "CPMK5",
+      "text_candidate": "Presentasi dan Proyek Observasi 15%",
+      "evidence_quote": "Presentasi dan Proyek",
+      "location": {
+        "page": 3,
+        "rect": [
+          202.5,
+          484.5,
+          310.0,
+          497.4
+        ]
+      },
+      "parent_cpmk_id": null,
+      "review_status": "pending"
+    }
+  ],
+  "source_url": "https://pmat.fmipa.uny.ac.id/sites/pmat.fmipa.uny.ac.id/files/RPS/RPS-Algoritma%20dan%20Pemrograman.pdf",
+  "course_group_candidate": "algoritma-pemrograman",
+  "reuse_permission": "unknown"
+}

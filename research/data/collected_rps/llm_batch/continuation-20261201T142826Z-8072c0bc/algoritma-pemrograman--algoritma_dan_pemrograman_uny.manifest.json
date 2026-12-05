@@ -1,0 +1,29 @@
+{
+  "file": "grouped/algoritma-pemrograman/algoritma_dan_pemrograman_uny.pdf",
+  "sha256": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a",
+  "source_url": "https://pmat.fmipa.uny.ac.id/sites/pmat.fmipa.uny.ac.id/files/RPS/RPS-Algoritma%20dan%20Pemrograman.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "interrupted",
+    "partial_requires_manual_review"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261201T142826Z-8072c0bc\\algoritma-pemrograman--algoritma_dan_pemrograman_uny.json",
+  "candidate_count": 0,
+  "chunk_status": [
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

@@ -1,0 +1,280 @@
+{
+  "run_id": "20261201T141412Z-56e73f5a",
+  "model": "skripsi",
+  "endpoint": "http://localhost:20128/v1/chat/completions",
+  "purpose": "review-only inference; no training or fine-tuning",
+  "records": [
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_dasar_gunadarma.pdf",
+      "model": "skripsi",
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 17,
+      "url": "https://fikti.gunadarma.ac.id/siskom/wp-content/uploads/2025/08/MK34.-Jaringan-Komputer-Dasar.pdf",
+      "sha256": "cbbcf77f9775a162f005263c79856e1cb590e6420403bbe6a0ad500ff9528442",
+      "robots_url": "https://fikti.gunadarma.ac.id/robots.txt",
+      "robots_content_signals": [],
+      "source_final_url": "https://fikti.gunadarma.ac.id/siskom/wp-content/uploads/2025/08/MK34.-Jaringan-Komputer-Dasar.pdf",
+      "x_robots_tag": null,
+      "content_signal_header": null,
+      "output": "data/collected_rps/llm_batch/jaringan_komputer_dasar_gunadarma-20261201T141412Z-56e73f5a.json",
+      "chunk_status": [
+        {
+          "status": "ok",
+          "error": null,
+          "item_errors": []
+        },
+        {
+          "status": "ok",
+          "error": null,
+          "item_errors": []
+        },
+        {
+          "status": "ok",
+          "error": null,
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_stmik_handayani.pdf",
+      "model": "skripsi",
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-JARINGAN-KOMPUTER.pdf",
+      "sha256": "aa40f6351486921bf5aaf3e7c2a8acfc726d2b6615126deae46b9bc85aad19bd",
+      "robots_url": "http://ti.handayani.ac.id/robots.txt",
+      "robots_content_signals": [],
+      "source_final_url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-JARINGAN-KOMPUTER.pdf",
+      "x_robots_tag": null,
+      "content_signal_header": null,
+      "output": "data/collected_rps/llm_batch/jaringan_komputer_stmik_handayani-20261201T141412Z-56e73f5a.json",
+      "chunk_status": [
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_telkom.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "provenance absent from grouped manifest",
+      "candidate_count": 0
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_unhas.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "provenance absent from grouped manifest",
+      "candidate_count": 0
+    },
+    {
+      "file": "grouped/jaringan-komputer/pengenalan_jaringan_komputer_undip.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "robots content signal restricts or makes full AI input uncertain",
+      "candidate_count": 0,
+      "url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/05/RPS_OBE-Pengenalan-Jaringan-Komputer.pdf",
+      "sha256": "c1f66df60fe72be3fac4fea554d7a6f7e2ef9b2f8adc920bfcbdd0b276ee46ad",
+      "robots_url": "https://tekkom.undip.ac.id/robots.txt",
+      "robots_content_signals": [
+        "Content-Signal: search=yes,ai-train=no,use=reference"
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/praktik_jaringan_komputer_uny.pdf",
+      "model": "skripsi",
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "url": "https://d4te.fv.uny.ac.id/sites/d4te.fv.uny.ac.id/files/RPS%20-%20DKA6232.pdf",
+      "sha256": "8333b882ae9d72b9001aab1ef3dc04a5bcfec728a79cc0aa112ed59ef1cb257b",
+      "robots_url": "https://d4te.fv.uny.ac.id/robots.txt",
+      "robots_content_signals": [],
+      "source_final_url": "https://d4te.fv.uny.ac.id/sites/d4te.fv.uny.ac.id/files/RPS%20-%20DKA6232.pdf",
+      "x_robots_tag": null,
+      "content_signal_header": null,
+      "output": "data/collected_rps/llm_batch/praktik_jaringan_komputer_uny-20261201T141412Z-56e73f5a.json",
+      "chunk_status": [
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/pbo/pemrograman_berorientasi_objek_darmajaya.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "provenance absent from grouped manifest",
+      "candidate_count": 0
+    },
+    {
+      "file": "grouped/pbo/pemrograman_berorientasi_objek_telkom_university.pdf",
+      "model": "skripsi",
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "url": "https://sonia.soc.telkomuniversity.ac.id/cdn/rps/S1%20Teknik%20Informatika/MK%20Wajib/Semester%204/CSG2H3%20Pemrograman%20Berorientasi%20Objek.pdf",
+      "sha256": "4c528e71fba1ad1533cbb90f38080f4fdc468fc783fecc94ca19596b4e672647",
+      "robots_url": "https://sonia.soc.telkomuniversity.ac.id/robots.txt",
+      "robots_content_signals": [],
+      "source_final_url": "https://sonia.soc.telkomuniversity.ac.id/cdn/rps/S1%20Teknik%20Informatika/MK%20Wajib/Semester%204/CSG2H3%20Pemrograman%20Berorientasi%20Objek.pdf",
+      "x_robots_tag": null,
+      "content_signal_header": null,
+      "output": "data/collected_rps/llm_batch/pemrograman_berorientasi_objek_telkom_university-20261201T141412Z-56e73f5a.json",
+      "chunk_status": [
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/pbo/pemrograman_berorientasi_obyek_uma.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "provenance absent from grouped manifest",
+      "candidate_count": 0
+    },
+    {
+      "file": "grouped/pbo/pemrograman_berorientasi_obyek_unesa.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "provenance absent from grouped manifest",
+      "candidate_count": 0
+    },
+    {
+      "file": "grouped/pbo/pemrograman_berorientasi_obyek_unhas.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "provenance absent from grouped manifest",
+      "candidate_count": 0
+    },
+    {
+      "file": "grouped/struktur-data/algoritma_dan_struktur_data_unhas.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "provenance absent from grouped manifest",
+      "candidate_count": 0
+    },
+    {
+      "file": "grouped/struktur-data/struktur_data_gunadarma.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "provenance absent from grouped manifest",
+      "candidate_count": 0
+    },
+    {
+      "file": "grouped/struktur-data/struktur_data_stmik_handayani.pdf",
+      "model": "skripsi",
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Sturktur-Data.pdf",
+      "sha256": "2953d4605a91252973080b3ff7fba219952f4ab793e062eb31381186636d0267",
+      "robots_url": "http://ti.handayani.ac.id/robots.txt",
+      "robots_content_signals": [],
+      "source_final_url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Sturktur-Data.pdf",
+      "x_robots_tag": null,
+      "content_signal_header": null,
+      "output": "data/collected_rps/llm_batch/struktur_data_stmik_handayani-20261201T141412Z-56e73f5a.json",
+      "chunk_status": [
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/struktur-data/struktur_data_usu.pdf",
+      "model": "skripsi",
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "url": "https://konten.usu.ac.id/storage/year/2026-09/satker/21/statis/prodi/3Jh4hSGV_rps-struktur-datadocx.pdf",
+      "sha256": "1188b5181d8df3b34099cc7584cd6f8506768cd34225b36b0b7882b23e3f6081",
+      "robots_url": "https://konten.usu.ac.id/robots.txt",
+      "robots_content_signals": [],
+      "source_final_url": "https://konten.usu.ac.id/storage/year/2026-09/satker/21/statis/prodi/3Jh4hSGV_rps-struktur-datadocx.pdf",
+      "x_robots_tag": null,
+      "content_signal_header": null,
+      "output": "data/collected_rps/llm_batch/struktur_data_usu-20261201T141412Z-56e73f5a.json",
+      "chunk_status": [
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    }
+  ],
+  "finished_at": "2026-12-01T14:24:11.591298+00:00"
+}

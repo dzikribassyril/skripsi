@@ -1,0 +1,31 @@
+{
+  "file": "grouped/algoritma-pemrograman/praktik_pemrograman_berbasis_komponen_polmed.pdf",
+  "sha256": "0c591a85d7651b6d6f10d881e0da19cee02cdc7f0f429f456fa400965ccfbe8c",
+  "source_url": null,
+  "provenance": "unknown",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\algoritma-pemrograman--praktik_pemrograman_berbasis_komponen_polmed.json",
+  "status": "partial_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 4,
+  "error": null,
+  "chunks": [
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Extra data: line 3 column 1 (char 2115)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "TimeoutError: timed out",
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ]
+}

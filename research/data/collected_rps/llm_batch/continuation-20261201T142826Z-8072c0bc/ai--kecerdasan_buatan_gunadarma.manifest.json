@@ -1,0 +1,43 @@
+{
+  "file": "grouped/ai/kecerdasan_buatan_gunadarma.pdf",
+  "sha256": "570a5feb71e617b8df55dbf169fa77ae3d8f5174aeb84e0bb3aa14b3b22427e6",
+  "source_url": null,
+  "provenance": "unknown",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261201T142826Z-8072c0bc\\ai--kecerdasan_buatan_gunadarma.json",
+  "candidate_count": 0,
+  "chunk_status": [
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

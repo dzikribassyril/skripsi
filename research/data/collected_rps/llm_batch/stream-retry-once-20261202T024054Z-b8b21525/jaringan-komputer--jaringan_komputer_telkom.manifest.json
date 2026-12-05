@@ -1,0 +1,31 @@
+{
+  "file": "grouped/jaringan-komputer/jaringan_komputer_telkom.pdf",
+  "sha256": "67b9fec9cae28a41dd9c65270dee311b344516c6d300a58297c01c9936ea80e6",
+  "source_url": null,
+  "provenance": "unknown",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\jaringan-komputer--jaringan_komputer_telkom.json",
+  "status": "partial_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 0,
+  "error": null,
+  "chunks": [
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    }
+  ]
+}

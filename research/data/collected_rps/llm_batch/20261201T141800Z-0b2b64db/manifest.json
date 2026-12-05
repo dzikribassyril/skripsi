@@ -1,0 +1,239 @@
+{
+  "run_id": "20261201T141800Z-0b2b64db",
+  "resumes": "data\\collected_rps\\llm_batch\\20261201T141415Z-4bd80f74\\manifest.json",
+  "model": "skripsi",
+  "endpoint": "http://localhost:20128/v1/chat/completions",
+  "purpose": "review-only; no training or fine-tuning",
+  "records": [
+    {
+      "file": "grouped/algoritma-pemrograman/algoritma_dan_pemrograman_uny.pdf",
+      "sha256": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a",
+      "url": "https://pmat.fmipa.uny.ac.id/sites/pmat.fmipa.uny.ac.id/files/RPS/RPS-Algoritma%20dan%20Pemrograman.pdf",
+      "robots_status": 200,
+      "robots_error": null,
+      "head_status": 200,
+      "head_error": null,
+      "final_url": "https://pmat.fmipa.uny.ac.id/sites/pmat.fmipa.uny.ac.id/files/RPS/RPS-Algoritma%20dan%20Pemrograman.pdf",
+      "status": "partial_requires_manual_review",
+      "model": "skripsi",
+      "error": null,
+      "candidates": 0,
+      "content_signals": [],
+      "x_robots_tag": null,
+      "output": "data\\collected_rps\\llm_batch\\20261201T141800Z-0b2b64db\\algoritma-pemrograman--algoritma_dan_pemrograman_uny.json",
+      "chunks": 2,
+      "failed_chunks": 2,
+      "chunk_errors": [
+        {
+          "chunk_id": 0,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "chunk_id": 1,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/algoritma-pemrograman/logika_dan_algoritma_stmik_handayani.pdf",
+      "sha256": "9144faa7145930160305d766cd42fc3e9b1a04a39539e4af28f951511d7c5f83",
+      "url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Dasar-Algoritma-dan-Pemrograman.pdf",
+      "robots_status": 200,
+      "robots_error": null,
+      "head_status": 200,
+      "head_error": null,
+      "final_url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Dasar-Algoritma-dan-Pemrograman.pdf",
+      "status": "partial_requires_manual_review",
+      "model": "skripsi",
+      "error": null,
+      "candidates": 0,
+      "content_signals": [],
+      "x_robots_tag": null,
+      "output": "data\\collected_rps\\llm_batch\\20261201T141800Z-0b2b64db\\algoritma-pemrograman--logika_dan_algoritma_stmik_handayani.json",
+      "chunks": 3,
+      "failed_chunks": 3,
+      "chunk_errors": [
+        {
+          "chunk_id": 0,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "chunk_id": 1,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "chunk_id": 2,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/algoritma-pemrograman/praktik_pemrograman_berbasis_komponen_polmed.pdf",
+      "sha256": "0c591a85d7651b6d6f10d881e0da19cee02cdc7f0f429f456fa400965ccfbe8c",
+      "url": null,
+      "robots_status": null,
+      "robots_error": null,
+      "head_status": null,
+      "head_error": null,
+      "final_url": null,
+      "status": "skipped",
+      "model": "skripsi",
+      "error": "ValueError: Source URL unavailable; AI-use provenance uncertain",
+      "candidates": 0
+    },
+    {
+      "file": "grouped/basis-data/basis_data_ub.pdf",
+      "sha256": "05266386b778723121fce361e47dd29140f137ab694a74b4fd5083afb5944ce4",
+      "url": "https://statistika.ub.ac.id/wp-content/uploads/2024/01/RPS-OBE-Basis-Data.pdf",
+      "robots_status": 200,
+      "robots_error": null,
+      "head_status": 200,
+      "head_error": null,
+      "final_url": "https://statistika.ub.ac.id/wp-content/uploads/2024/01/RPS-OBE-Basis-Data.pdf",
+      "status": "partial_requires_manual_review",
+      "model": "skripsi",
+      "error": null,
+      "candidates": 0,
+      "content_signals": [],
+      "x_robots_tag": null,
+      "output": "data\\collected_rps\\llm_batch\\20261201T141800Z-0b2b64db\\basis-data--basis_data_ub.json",
+      "chunks": 3,
+      "failed_chunks": 3,
+      "chunk_errors": [
+        {
+          "chunk_id": 0,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "chunk_id": 1,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "chunk_id": 2,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/basis-data/basis_data_ub_2.pdf",
+      "sha256": "6c5161c9ffcce491913b53e84bb6c970193a731d0c8810982d1a5abe45a05a95",
+      "url": "https://statistika.ub.ac.id/wp-content/uploads/2024/01/RPS-Basis-Data.pdf",
+      "robots_status": 200,
+      "robots_error": null,
+      "head_status": 200,
+      "head_error": null,
+      "final_url": "https://statistika.ub.ac.id/wp-content/uploads/2024/01/RPS-Basis-Data.pdf",
+      "status": "partial_requires_manual_review",
+      "model": "skripsi",
+      "error": null,
+      "candidates": 0,
+      "content_signals": [],
+      "x_robots_tag": null,
+      "output": "data\\collected_rps\\llm_batch\\20261201T141800Z-0b2b64db\\basis-data--basis_data_ub_2.json",
+      "chunks": 1,
+      "failed_chunks": 1,
+      "chunk_errors": [
+        {
+          "chunk_id": 0,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/basis-data/database_programming_unima.pdf",
+      "sha256": "73e310aed68bcee7ee5ab2925aa9a3eda039fa7f5ad1901f8c7ec55a3b88f849",
+      "url": null,
+      "robots_status": null,
+      "robots_error": null,
+      "head_status": null,
+      "head_error": null,
+      "final_url": null,
+      "status": "skipped",
+      "model": "skripsi",
+      "error": "ValueError: Source URL unavailable; AI-use provenance uncertain",
+      "candidates": 0
+    },
+    {
+      "file": "grouped/basis-data/perancangan_basis_data_telkom.pdf",
+      "sha256": "f65eb2103a29152c2b07f5ce4362ea8b9c12c2c4213e489585a0fb195a680671",
+      "url": null,
+      "robots_status": null,
+      "robots_error": null,
+      "head_status": null,
+      "head_error": null,
+      "final_url": null,
+      "status": "skipped",
+      "model": "skripsi",
+      "error": "ValueError: Source URL unavailable; AI-use provenance uncertain",
+      "candidates": 0
+    },
+    {
+      "file": "grouped/basis-data/praktik_basis_data_polmed.pdf",
+      "sha256": "009a8d367951f6b9d11777d23e6aceadaece623fee5e4e98009a8ddb25967e42",
+      "url": "https://trmg.polmed.ac.id/wp-content/uploads/sites/22/2022/08/RPS-Praktik-Basis-Data.pdf",
+      "robots_status": 200,
+      "robots_error": null,
+      "head_status": 200,
+      "head_error": null,
+      "final_url": "https://trmg.polmed.ac.id/wp-content/uploads/sites/22/2022/08/RPS-Praktik-Basis-Data.pdf",
+      "status": "partial_requires_manual_review",
+      "model": "skripsi",
+      "error": null,
+      "candidates": 0,
+      "content_signals": [],
+      "x_robots_tag": null,
+      "output": "data\\collected_rps\\llm_batch\\20261201T141800Z-0b2b64db\\basis-data--praktik_basis_data_polmed.json",
+      "chunks": 2,
+      "failed_chunks": 2,
+      "chunk_errors": [
+        {
+          "chunk_id": 0,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        },
+        {
+          "chunk_id": 1,
+          "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/basis-data/sistem_database_ii_unpad.pdf",
+      "sha256": "ea0597f39466c97106192669d9972b9e1c35c66e844a9f15b9a9bc0b8bb8da3e",
+      "url": null,
+      "robots_status": null,
+      "robots_error": null,
+      "head_status": null,
+      "head_error": null,
+      "final_url": null,
+      "status": "skipped",
+      "model": "skripsi",
+      "error": "ValueError: Source URL unavailable; AI-use provenance uncertain",
+      "candidates": 0
+    },
+    {
+      "file": "grouped/basis-data/sistem_database_i_unpad.pdf",
+      "sha256": "fd184109c3ec11362500ae0b486e7b3453823def326ad1240d7182a2b41b5123",
+      "url": null,
+      "robots_status": null,
+      "robots_error": null,
+      "head_status": null,
+      "head_error": null,
+      "final_url": null,
+      "status": "skipped",
+      "model": "skripsi",
+      "error": "ValueError: Source URL unavailable; AI-use provenance uncertain",
+      "candidates": 0
+    }
+  ]
+}

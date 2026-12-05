@@ -1,0 +1,32 @@
+{
+  "file": "grouped/ai/kecerdasan_buatan_undip.pdf",
+  "sha256": "17cb811c8f6a73ce7821bc0d4b001b41b5583ed3e9a58e3f5d1f536597477fcb",
+  "source_url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/01/RPS_OBE-Kecerdasan-Buatan.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "skipped_known_restriction",
+  "restriction_evidence": [
+    {
+      "file": "grouped/ai/kecerdasan_buatan_undip.pdf",
+      "sha256": "17cb811c8f6a73ce7821bc0d4b001b41b5583ed3e9a58e3f5d1f536597477fcb",
+      "url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/01/RPS_OBE-Kecerdasan-Buatan.pdf",
+      "robots_status": 200,
+      "robots_error": null,
+      "head_status": 200,
+      "head_error": null,
+      "final_url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/01/RPS_OBE-Kecerdasan-Buatan.pdf",
+      "status": "skipped",
+      "model": "skripsi",
+      "error": "ValueError: AI input or full use restricted or unclear in content signals",
+      "candidates": 0,
+      "content_signals": [
+        "Content-Signal: search=yes,ai-train=no,use=reference"
+      ],
+      "x_robots_tag": null
+    }
+  ]
+}

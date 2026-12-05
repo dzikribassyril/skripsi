@@ -1,0 +1,28 @@
+{
+  "file": "grouped/jaringan-komputer/jaringan_komputer_unhas.pdf",
+  "sha256": "2179673f6afd182c53bcf18505fc0c4683ac9d55f858defd6f4508fc1bcdfd29",
+  "source_url": null,
+  "provenance": "unknown",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261201T142826Z-8072c0bc\\jaringan-komputer--jaringan_komputer_unhas.json",
+  "candidate_count": 0,
+  "chunk_status": [
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

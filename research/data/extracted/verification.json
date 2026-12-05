@@ -1,0 +1,116 @@
+{
+ "summary": {
+  "files": 13,
+  "ok": 11,
+  "periksa": 2,
+  "error": 0,
+  "missing_lines": 0,
+  "duplicate_blocks": 0
+ },
+ "files": [
+  {
+   "file": "ai_gunadarma.pdf",
+   "reference_lines": 1385,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "ai_unesa.pdf",
+   "reference_lines": 1063,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "bd_telkom.pdf",
+   "reference_lines": 665,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "bd_unima.pdf",
+   "reference_lines": 556,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "jk_telkom.pdf",
+   "reference_lines": 703,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "jk_unhas.pdf",
+   "reference_lines": 456,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "pbo_darmajaya.pdf",
+   "reference_lines": 1038,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "pbo_polmed.pdf",
+   "reference_lines": 1086,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "pbo_uma.pdf",
+   "reference_lines": 722,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "pbo_unesa.pdf",
+   "reference_lines": 697,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "pbo_unhas.pdf",
+   "reference_lines": 441,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "ok"
+  },
+  {
+   "file": "sd_gunadarma.pdf",
+   "reference_lines": 1080,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "periksa"
+  },
+  {
+   "file": "sd_unhas.pdf",
+   "reference_lines": 627,
+   "missing_lines": 0,
+   "missing_lines_sample": [],
+   "duplicate_blocks": 0,
+   "status": "periksa"
+  }
+ ]
+}

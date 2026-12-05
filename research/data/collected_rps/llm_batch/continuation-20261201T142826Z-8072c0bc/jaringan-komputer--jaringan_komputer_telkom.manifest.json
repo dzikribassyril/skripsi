@@ -1,0 +1,33 @@
+{
+  "file": "grouped/jaringan-komputer/jaringan_komputer_telkom.pdf",
+  "sha256": "67b9fec9cae28a41dd9c65270dee311b344516c6d300a58297c01c9936ea80e6",
+  "source_url": null,
+  "provenance": "unknown",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261201T142826Z-8072c0bc\\jaringan-komputer--jaringan_komputer_telkom.json",
+  "candidate_count": 0,
+  "chunk_status": [
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

@@ -1,0 +1,659 @@
+{
+  "mata_kuliah": [
+    {
+      "nama": "Perancangan Basis Data",
+      "universitas": "Institut Teknologi Telkom Surabaya",
+      "cpmk": [
+        {
+          "teks": "Mahasiswa mampu memodelkan data dan informasi dalam bentuk diagram konsep dan diagram fisik serta menerapkannya ke dalam basis data dalam suatu DBMS, baik secara individual maupun kerjasama tim",
+          "sub_cpmk": [
+            {
+              "teks": "Memahami konsep basis data dan DBMS",
+              "materi": [
+                {
+                  "teks": "Konsep basis data dan DBMS: data, informasi, pengetahuan, pendekatan database, jenis dan manfaat basis data, NoSQL, fungsi dan instalasi DBMS."
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "teks": "Memodelkan data dalam bentuk diagram",
+              "materi": [
+                {
+                  "teks": "Pemodelan data: definisi, manfaat dan jenis; model hierarki, jaringan, relasi dan object oriented."
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "teks": "Memodelkan data dalam bentuk diagram fisik dan menerapkan ke dalam DBMS",
+              "materi": [
+                {
+                  "teks": "Model Entity Relationship: notasi ERD dan UML, model data relasional, transformasi ER ke skema relasional dan pembuatan database."
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "teks": "Melakukan normalisasi data",
+              "materi": [
+                {
+                  "teks": "Normalisasi data: pengertian, aturan dan bentuk normal pertama hingga kelima serta BCNF."
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            }
+          ]
+        },
+        {
+          "teks": "Mahasiswa mampu menerapkan konsep aljabar relasional, DDL, dan DML untuk mengelola data dan informasi dalam basis data",
+          "sub_cpmk": [
+            {
+              "teks": "Menerapkan konsep operasi aljabar relasional ke dalam database",
+              "materi": [
+                {
+                  "teks": "Basis data relasional: aljabar relasional, query, functional dependency dan kunci."
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "teks": "Melakukan normalisasi data",
+              "materi": [
+                {
+                  "teks": "Normalisasi data: pengertian, aturan dan bentuk normal pertama hingga kelima serta BCNF."
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "teks": "Menerapkan DDL dan DML dalam basis data",
+              "materi": [
+                {
+                  "teks": "DDL, DML, SQL Query dan set comparison operator SQL."
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "teks": "Menerapkan SQL Query (Nested Query) dan View",
+              "materi": [
+                {
+                  "teks": "SQL nested query dan view, EXIST dan NOT EXISTS, NULL, alias, aggregate, grouping, substring, arithmetic operator dan ordering."
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "teks": "Menerapkan SQL Programming pada basis data",
+              "materi": [
+                {
+                  "teks": "SQL Programming (Trigger, Procedure, Function, Index)"
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "teks": "Menerapkan fungsi-fungsi SQL pada basis data",
+              "materi": [
+                {
+                  "teks": "Fungsi SQL string, numeric dan date."
+                }
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            }
+          ]
+        },
+        {
+          "teks": "Mahasiswa mampu membuat aplikasi basis data untuk memanipulasi data dalam basis data",
+          "sub_cpmk": [
+            {
+              "teks": "Merancang dan membuat aplikasi menggunakan basis data",
+              "materi": [
+                {
+                  "teks": "Physical Design SQL: tugas membuat aplikasi menggunakan basis data SQL."
+                }
+              ],
+              "metode": [
+                "Diskusi kelompok/kelas",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nama": "Database Programming",
+      "universitas": "Universitas Negeri Manado",
+      "cpmk": [
+        {
+          "teks": "Menjelaskan konsep pemrograman basis data dan peranannya dalam sistem informasi",
+          "sub_cpmk": [
+            {
+              "teks": "Menyebutkan pengertian dan tujuan database programming",
+              "materi": [
+                {
+                  "teks": "Konsep database programming (C1)"
+                }
+              ],
+              "metode": [
+                "Kuliah",
+                "Tanya jawab (CM)",
+                "Tugas: resume"
+              ]
+            }
+          ]
+        },
+        {
+          "teks": "Menerapkan sintaks SQL dasar dan lanjutan untuk pengolahan data",
+          "sub_cpmk": [
+            {
+              "teks": "Menjelaskan dan menerapkan query SQL dasar",
+              "materi": [
+                {
+                  "teks": "SQL Dasar (C2)"
+                }
+              ],
+              "metode": [
+                "Kuliah",
+                "Praktikum",
+                "Tugas: praktik SQL dasar"
+              ]
+            },
+            {
+              "teks": "Menggunakan SQL lanjutan seperti JOIN, nested query",
+              "materi": [
+                {
+                  "teks": "SQL Lanjutan (C3)"
+                },
+                {
+                  "teks": "Studi Kasus SQL Terapan"
+                }
+              ],
+              "metode": [
+                "Praktikum",
+                "Case Method",
+                "Tugas eksploratif",
+                "Studi kasus",
+                "Tugas: studi kasus"
+              ]
+            }
+          ]
+        },
+        {
+          "teks": "Menggunakan pemrograman prosedural dalam RDBMS (misalnya PL/SQL)",
+          "sub_cpmk": [
+            {
+              "teks": "Menerapkan prosedur, fungsi, trigger di dalam database",
+              "materi": [
+                {
+                  "teks": "PL/SQL: Procedure, Function (C3)"
+                },
+                {
+                  "teks": "PL/SQL: Trigger"
+                }
+              ],
+              "metode": [
+                "Kuliah",
+                "Praktikum",
+                "Tugas individu",
+                "Case Method",
+                "Tugas trigger"
+              ]
+            },
+            {
+              "teks": "Menghubungkan database dengan aplikasi menggunakan bahasa pemrograman",
+              "materi": [
+                {
+                  "teks": "Database Connectivity (C4)"
+                },
+                {
+                  "teks": "CRUD App (lanjutan) (C5)"
+                }
+              ],
+              "metode": [
+                "Kuliah",
+                "Praktikum",
+                "Tugas CRUD",
+                "Tugas GUI",
+                "Studi kasus"
+              ]
+            }
+          ]
+        },
+        {
+          "teks": "Membangun aplikasi CRUD sederhana dengan koneksi database",
+          "sub_cpmk": [
+            {
+              "teks": "Menghubungkan database dengan aplikasi menggunakan bahasa pemrograman",
+              "materi": [
+                {
+                  "teks": "Database Connectivity (C4)"
+                },
+                {
+                  "teks": "CRUD App (lanjutan) (C5)"
+                }
+              ],
+              "metode": [
+                "Kuliah",
+                "Praktikum",
+                "Tugas CRUD",
+                "Tugas GUI",
+                "Studi kasus"
+              ]
+            },
+            {
+              "teks": "Merancang dan mengimplementasikan aplikasi berbasis database secara tim",
+              "materi": [
+                {
+                  "teks": "Perancangan proyek (ERD, skema)"
+                },
+                {
+                  "teks": "Implementasi tahap awal proyek"
+                },
+                {
+                  "teks": "Pembangunan Proyek (C6)"
+                }
+              ],
+              "metode": [
+                "PBL",
+                "Diskusi tim",
+                "Penyusunan desain database",
+                "Praktikum kelompok",
+                "Presentasi awal"
+              ]
+            },
+            {
+              "teks": "Mengevaluasi dan mendemonstrasikan proyek database mini",
+              "materi": [
+                {
+                  "teks": "Penyusunan laporan proyek"
+                },
+                {
+                  "teks": "Presentasi Proyek"
+                },
+                {
+                  "teks": "Refleksi pembelajaran"
+                },
+                {
+                  "teks": "Refleksi Pembelajaran dan Evaluasi Diri"
+                }
+              ],
+              "metode": [
+                "Review proyek",
+                "Bimbingan proyek",
+                "Presentasi dan diskusi kelas",
+                "Evaluasi kursus",
+                "Diskusi terbuka dan refleksi"
+              ]
+            }
+          ]
+        },
+        {
+          "teks": "Menyusun solusi berbasis proyek database terintegrasi dengan antarmuka",
+          "sub_cpmk": [
+            {
+              "teks": "Merancang dan mengimplementasikan aplikasi berbasis database secara tim",
+              "materi": [
+                {
+                  "teks": "Perancangan proyek (ERD, skema)"
+                },
+                {
+                  "teks": "Implementasi tahap awal proyek"
+                },
+                {
+                  "teks": "Pembangunan Proyek (C6)"
+                }
+              ],
+              "metode": [
+                "PBL",
+                "Diskusi tim",
+                "Penyusunan desain database",
+                "Praktikum kelompok",
+                "Presentasi awal"
+              ]
+            },
+            {
+              "teks": "Mengevaluasi dan mendemonstrasikan proyek database mini",
+              "materi": [
+                {
+                  "teks": "Penyusunan laporan proyek"
+                },
+                {
+                  "teks": "Presentasi Proyek"
+                },
+                {
+                  "teks": "Refleksi pembelajaran"
+                },
+                {
+                  "teks": "Refleksi Pembelajaran dan Evaluasi Diri"
+                }
+              ],
+              "metode": [
+                "Review proyek",
+                "Bimbingan proyek",
+                "Presentasi dan diskusi kelas",
+                "Evaluasi kursus",
+                "Diskusi terbuka dan refleksi"
+              ]
+            },
+            {
+              "teks": "",
+              "materi": [],
+              "metode": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nama": "Sistem Database I",
+      "universitas": "Universitas Padjadjaran",
+      "cpmk": [
+        {
+          "teks": "Mahasiswa mampu merancang dan memodelkan basis data dalam ERD.",
+          "sub_cpmk": [
+            {
+              "teks": "Mampu menjelaskan basic file system, konsep sistem basis data, dan DBMS",
+              "materi": [
+                {
+                  "teks": "Basic file"
+                },
+                {
+                  "teks": "Konsep Basis Data"
+                },
+                {
+                  "teks": "DBMS (Database Management System)"
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Praktikum"
+              ]
+            },
+            {
+              "teks": "Mampu memahami relational database, SQL (DDL-DML), dan Formal Relasional Bahasa Query",
+              "materi": [
+                {
+                  "teks": "Model Database Relasional"
+                },
+                {
+                  "teks": "Pengenalan SQL, Intermediate SQL dan Advanced SQL"
+                },
+                {
+                  "teks": "Formal Relational Query Lang."
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Demonstrasi",
+                "Diskusi Kelompok",
+                "Praktikum",
+                "Tugas Kelompok"
+              ]
+            },
+            {
+              "teks": "Mampu merancang dan memodelkan basis data dalam ERD",
+              "materi": [
+                {
+                  "teks": "Desain database dan model ERD"
+                },
+                {
+                  "teks": "Relational Database Desain"
+                },
+                {
+                  "teks": "Desain dan Pengembangan Aplikasi"
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Diskusi Kelompok",
+                "Praktikum"
+              ]
+            },
+            {
+              "teks": "Menerapkan struktur penyimpanan, indexing dan hashing pada database relasional; mengimplementasikan query processing dan optimasi query.",
+              "materi": [
+                {
+                  "teks": "Desain DBMS"
+                },
+                {
+                  "teks": "Teknik Normalisasi"
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Tutorial/Responsi",
+                "Diskusi Kelompok",
+                "Praktikum"
+              ]
+            }
+          ]
+        },
+        {
+          "teks": "Mahasiswa mampu menggunakan bahasa query dan menjelaskan konsep pemrosesan query.",
+          "sub_cpmk": [
+            {
+              "teks": "Menerapkan manajemen transaksi, mendesain concurrency control dan menerapkan system recovery.",
+              "materi": [
+                {
+                  "teks": "Structured Query Language"
+                },
+                {
+                  "teks": "Data Definition Language"
+                },
+                {
+                  "teks": "Data Manipulation Language"
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Diskusi Kelompok",
+                "Praktikum"
+              ]
+            },
+            {
+              "teks": "Memahami arsitektur sistem database, parallel database dan distributed database.",
+              "materi": [
+                {
+                  "teks": "Structured Query Language"
+                },
+                {
+                  "teks": "Data Definition Language"
+                },
+                {
+                  "teks": "Data Manipulation Language"
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Diskusi Kelompok",
+                "Praktikum"
+              ]
+            }
+          ]
+        },
+        {
+          "teks": "Mahasiswa mampu menjelaskan konsep dasar optimisasi dan transaksi dalam basis data.",
+          "sub_cpmk": [
+            {
+              "teks": "Memahami dan menjelaskan data warehouse dan data mining, serta menerapkan temu kembali informasi.",
+              "materi": [
+                {
+                  "teks": "Kontrol Transaksi Konkuren"
+                },
+                {
+                  "teks": "Teori serialibilitas"
+                },
+                {
+                  "teks": "Taksonomi mekanisme kontrol konkurensi"
+                },
+                {
+                  "teks": "Algoritma control konkurensi"
+                },
+                {
+                  "teks": "Manajemen deadlock"
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Diskusi Kelompok",
+                "Praktikum"
+              ]
+            },
+            {
+              "teks": "Memahami object-based database dan XML.",
+              "materi": [
+                {
+                  "teks": "Reliabilitas DBMS"
+                },
+                {
+                  "teks": "Konsep reliability"
+                },
+                {
+                  "teks": "Fault tolerance pada DBMS"
+                },
+                {
+                  "teks": "Kegagalan pada DBMS"
+                },
+                {
+                  "teks": "Protokol reliability lokal"
+                },
+                {
+                  "teks": "Protokol reliability terdistribusi"
+                },
+                {
+                  "teks": "Partisi jaringan"
+                },
+                {
+                  "teks": "Pertimbangan arsitektur"
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Tutorial/Responsi",
+                "Diskusi Kelompok",
+                "Praktikum"
+              ]
+            }
+          ]
+        },
+        {
+          "teks": "Mahasiswa mampu menjelaskan jenis lain dari basis data relasional.",
+          "sub_cpmk": [
+            {
+              "teks": "Mendesain dan membuat pengembangan aplikasi database; memahami spatial, temporal data dan mobile; menerapkan transaksi proses lanjut.",
+              "materi": [
+                {
+                  "teks": "Sistem Multi DBMS"
+                },
+                {
+                  "teks": "Integrasi basis data"
+                },
+                {
+                  "teks": "Pemrosesan query"
+                },
+                {
+                  "teks": "Manajemen transaksi"
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Praktikum"
+              ]
+            },
+            {
+              "teks": "Mahasiswa mampu menerapkan database relational pada berbagai DBMS (mysql, oracle, postgresql)",
+              "materi": [
+                {
+                  "teks": "Perkembangan Basis Data Terdistribusi"
+                },
+                {
+                  "teks": "Alternatif pengantaran data"
+                },
+                {
+                  "teks": "Data warehousing dan data mining"
+                },
+                {
+                  "teks": "World wide web"
+                },
+                {
+                  "teks": "Teknologi push-based"
+                },
+                {
+                  "teks": "Basis data mobile"
+                }
+              ],
+              "metode": [
+                "Tatap muka",
+                "Diskusi Kelompok"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

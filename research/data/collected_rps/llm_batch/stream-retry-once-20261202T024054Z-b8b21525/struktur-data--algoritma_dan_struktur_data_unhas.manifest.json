@@ -1,0 +1,26 @@
+{
+  "file": "grouped/struktur-data/algoritma_dan_struktur_data_unhas.pdf",
+  "sha256": "458c857e2fc3db09aab4fb2c6b832719078b7ccc431c03f52f92a3b785ec01d8",
+  "source_url": null,
+  "provenance": "unknown",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\struktur-data--algoritma_dan_struktur_data_unhas.json",
+  "status": "partial_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 0,
+  "error": null,
+  "chunks": [
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    }
+  ]
+}

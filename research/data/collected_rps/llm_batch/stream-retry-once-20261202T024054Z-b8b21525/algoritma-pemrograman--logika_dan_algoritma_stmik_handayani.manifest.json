@@ -1,0 +1,31 @@
+{
+  "file": "grouped/algoritma-pemrograman/logika_dan_algoritma_stmik_handayani.pdf",
+  "sha256": "9144faa7145930160305d766cd42fc3e9b1a04a39539e4af28f951511d7c5f83",
+  "source_url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Dasar-Algoritma-dan-Pemrograman.pdf",
+  "provenance": "known_url",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\algoritma-pemrograman--logika_dan_algoritma_stmik_handayani.json",
+  "status": "draft_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 21,
+  "error": null,
+  "chunks": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ]
+}

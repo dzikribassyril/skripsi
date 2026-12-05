@@ -1,0 +1,28 @@
+{
+  "file": "grouped/basis-data/praktik_basis_data_polmed.pdf",
+  "sha256": "009a8d367951f6b9d11777d23e6aceadaece623fee5e4e98009a8ddb25967e42",
+  "source_url": "https://trmg.polmed.ac.id/wp-content/uploads/sites/22/2022/08/RPS-Praktik-Basis-Data.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "partial_requires_manual_review"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261201T142826Z-8072c0bc\\basis-data--praktik_basis_data_polmed.json",
+  "candidate_count": 0,
+  "chunk_status": [
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

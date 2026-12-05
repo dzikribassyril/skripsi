@@ -1,0 +1,22 @@
+{
+  "status": "not_ready_for_training",
+  "note": "Candidate staging only. User reports candidates accurate; independent completeness, rights, and training labels have not been verified. No automatic fine-tuning examples or labels are inferred.",
+  "documents": [
+    {
+      "source_url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/01/RPS_OBE-Kecerdasan-Buatan.pdf",
+      "sha256": "17cb811c8f6a73ce7821bc0d4b001b41b5583ed3e9a58e3f5d1f536597477fcb",
+      "candidate_file": "ai-undip-llm-v2.json",
+      "user_review": "User reports candidates accurate against source",
+      "reuse_permission": "training_restricted_by_site_content_signal",
+      "rights_evidence": "https://tekkom.undip.ac.id/robots.txt: Content-Signal ai-train=no, checked 2026-12-01; site-specific permission may require separate verification",
+      "training_eligibility": "excluded_pending_explicit_permission"
+    },
+    {
+      "source_url": "https://www.its.ac.id/komputer/wp-content/uploads/sites/28/2018/03/Sistem-Operasi.pdf",
+      "sha256": "8724016cdf9c0cc100cb177c816f50fd2c838619482b2d254b5ada36b093df7b",
+      "candidate_file": "so-its-llm-v2.json",
+      "training_eligibility": "excluded_by_user",
+      "reason": "User excludes document because its Sub-CPMK wording does not match the desired format; exclusion does not establish absence of Sub-CPMK."
+    }
+  ]
+}

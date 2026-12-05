@@ -1,0 +1,18 @@
+{
+  "file": "grouped/jaringan-komputer/praktik_jaringan_komputer_uny.pdf",
+  "previous_status": "parsial",
+  "output": "llm_batch\\retry-partial-20261202T030509Z\\jaringan-komputer--praktik_jaringan_komputer_uny.json",
+  "model": "skripsi",
+  "timeout_seconds_per_chunk": 120,
+  "attempts": 1,
+  "status": "partial_requires_manual_review",
+  "error": null,
+  "candidate_count": 0,
+  "chunks": [
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 401: Unauthorized",
+      "item_errors": []
+    }
+  ]
+}

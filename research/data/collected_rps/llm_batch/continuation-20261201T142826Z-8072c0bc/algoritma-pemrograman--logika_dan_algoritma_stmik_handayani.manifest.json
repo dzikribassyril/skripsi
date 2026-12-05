@@ -1,0 +1,33 @@
+{
+  "file": "grouped/algoritma-pemrograman/logika_dan_algoritma_stmik_handayani.pdf",
+  "sha256": "9144faa7145930160305d766cd42fc3e9b1a04a39539e4af28f951511d7c5f83",
+  "source_url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Dasar-Algoritma-dan-Pemrograman.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "partial_requires_manual_review"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261201T142826Z-8072c0bc\\algoritma-pemrograman--logika_dan_algoritma_stmik_handayani.json",
+  "candidate_count": 0,
+  "chunk_status": [
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "TimeoutError: timed out",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

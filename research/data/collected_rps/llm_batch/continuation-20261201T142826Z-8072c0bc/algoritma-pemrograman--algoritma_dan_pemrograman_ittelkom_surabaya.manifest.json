@@ -1,0 +1,13 @@
+{
+  "file": "grouped/algoritma-pemrograman/algoritma_dan_pemrograman_ittelkom_surabaya.pdf",
+  "sha256": "acc2789e980a4d56358be6b9edb4e0cbfd534a487498d0d892553b30fa490859",
+  "source_url": "https://bif-sby.telkomuniversity.ac.id/wp-content/uploads/2023/11/RPS-Algoritma-dan-Pemrograman-RPS-.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "draft_requires_manual_review"
+  ],
+  "status": "previously_completed",
+  "note": "Prior draft still requires manual review"
+}

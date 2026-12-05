@@ -1,0 +1,41 @@
+{
+  "file": "grouped/jaringan-komputer/jaringan_komputer_dasar_gunadarma.pdf",
+  "sha256": "cbbcf77f9775a162f005263c79856e1cb590e6420403bbe6a0ad500ff9528442",
+  "source_url": "https://fikti.gunadarma.ac.id/siskom/wp-content/uploads/2025/08/MK34.-Jaringan-Komputer-Dasar.pdf",
+  "provenance": "known_url",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\jaringan-komputer--jaringan_komputer_dasar_gunadarma.json",
+  "status": "partial_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 25,
+  "error": null,
+  "chunks": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    }
+  ]
+}

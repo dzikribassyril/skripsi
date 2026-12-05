@@ -1,0 +1,19 @@
+{
+  "sha256": "17cb811c8f6a73ce7821bc0d4b001b41b5583ed3e9a58e3f5d1f536597477fcb",
+  "source_file": "17cb811c8f6a73ce7821bc0d4b001b41b5583ed3e9a58e3f5d1f536597477fcb.pdf",
+  "status": "draft_requires_manual_review",
+  "completeness": {
+    "cpmk_detected": false,
+    "sub_cpmk_detected": false
+  },
+  "completeness_note": "Detection only; absent candidates do not establish absence in source.",
+  "text_extraction_status": "text_extracted",
+  "warnings": [
+    "Sub-CPMK belum terpetakan; relasi induk harus ditinjau manual.",
+    "Candidate text may combine or truncate lines; verify against original. DOCX page positions are not provided."
+  ],
+  "candidates": [],
+  "source_url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/01/RPS_OBE-Kecerdasan-Buatan.pdf",
+  "course_group_candidate": "ai",
+  "reuse_permission": "unknown"
+}

@@ -1,0 +1,580 @@
+﻿course_group,university,type,text,source_file
+ai,Universitas Gunadarma,CPMK,"Kemampuan menunjukkan kinerja mandiri, bermutu, terukur mencakup kecerdasan buatan dan fuzzy logic.",kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,CPMK,"Kemampuan memahami konsep sistem cerdas yang mencakup machine learning, deep learning dan data analyst.",kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan Konsep Dasar Kecerdasan Buatan (Artificial Intelligence atau AI),kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Masalah dan Penyelesaiaan Masalah,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Teknik Pencarian,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Pengetahuan dan Penalaran : Logika,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Pengetahuan dan Penalaran: Logika Orde Pertama,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Representasi Pengetahuan,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Penalaran Ketidakpastian,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Pembelajaran (Learning),kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Game berbasis AI,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Teknik Pembangunan Game AI,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan membuat program sederhana Board Game,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami perancangan Game AI,kecerdasan_buatan_gunadarma.pdf
+ai,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan konsep Genre Game berbasis AI,kecerdasan_buatan_gunadarma.pdf
+ai,Telkom University,SUB-CPMK,Mahasiswa dapat menyelesaikan masalah learning dengan teknik AG,kecerdasan_buatan_telkom_university.pdf
+ai,Telkom University,SUB-CPMK,Mahasiswa mampu memahami motivasi atau latar belakang teknik dasar dan metode kecerdasan mesin,kecerdasan_buatan_telkom_university.pdf
+ai,Telkom University,SUB-CPMK,Mahasiswa dapat memahami teknik-teknik dalam kecerdasan buatan,kecerdasan_buatan_telkom_university.pdf
+ai,Telkom University,SUB-CPMK,Mahasiswa dapat memahami setiap algoritma untuk setiap teknik,kecerdasan_buatan_telkom_university.pdf
+ai,Telkom University,SUB-CPMK,"Mahasiswa mampu menganalisis permasalahan yang diberikan, serta merancang solusi",kecerdasan_buatan_telkom_university.pdf
+ai,Universitas Negeri Surabaya,CPMK,"Mampu menjelaskan konsep, algoritma, dan penerapan kecerdasan buatan.",kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,CPMK,"Mampu menjelaskan konsep, algoritma, dan penerapan machine learning.",kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,CPMK,"Mampu menjelaskan konsep, algoritma, dan penerapan deep learning.",kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,CPMK,Mampu merumuskan pemilihan teknik kecerdasan buatan yang sesuai untuk menyelesaikan permasalahan serta menguasai penggunaan tool dan framework pengembangan AI.,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,CPMK,"Mampu merancang dan membangun sistem kecerdasan buatan, machine learning, dan deep learning untuk menyelesaikan permasalahan nyata.",kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu memahami dan menjelaskan sejarah dan definisi kecerdasan buaan dan konsep dasar AI,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,"Mampu menjelaskan berbagai jenis algoritma yang digunakan dalam kecerdasan buatan, termasuk algoritma pencarian, optimasi dan logika fuzzy",kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,"Mampu memahami dan mengidentifikasi serta menjelaskan berbagai aplikasi kecerdasan buatan dalam berbagai industri seperti kesehatan, keuangan dan teknologi",kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu memahami konsep dasar machine learning,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu memahami dam menjelaskan algoritma dasar machine learning,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu memahami dan menjelaskan bagaimana cara maschine learning diterapkan dalam berbagai kasus,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu memahami dan menjelaskan konsep dasar deep learning termasuk network dan backpropagation,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu memahami dan menjelaskan berbagai jenis algoritma deep learning,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,"Mampu memahami dan menjelaskan aplikasi deep learning dalam pengenalan gambar, pemrosesan Bahasa alami, dan pengenalan suara",kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu menganalisis masalah dan memilih teknik kecerdasan buatan yang tepat untuk menyelesaiakannya,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu memahami dan mengusasi penggunaan dan framework untuk pengembangan AI,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu memahami dan merancang sistem kecerdasan buatan sederjama untuk menyelesaikan masalah,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu merancang sistem machine leraning untuk apliaksi prediksi dan klasifikasi,kecerdasan_buatan_unesa.pdf
+ai,Universitas Negeri Surabaya,SUB-CPMK,Mampu merancang sistem deep learning dengan kompleks untuk aplikasi pengenalan gambar aau pemrosesan Bahasa alamai,kecerdasan_buatan_unesa.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,CPMK,Menjelaskan read file dalam pemrograman,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,SUB-CPMK,Menjelaskan write file dalam pemrograman,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,SUB-CPMK,Menerapkan read dan write file dalam bahasa C,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,CPMK,Menjelaskan konsep linear search,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,SUB-CPMK,Menjelaskan konsep binary search,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,SUB-CPMK,Menerapkan linear dan binary search dalam bahasa C,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,CPMK,Menjelaskan konsep Selection Sort,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,SUB-CPMK,Menjelaskan konsep Bubble Sort,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,SUB-CPMK,Menjelaskan konsep insertion Sort,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,SUB-CPMK,Menjelaskan konsep quick Sort,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,SUB-CPMK,Menerapkan algoritma pengurutan dalam bahasa C,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,CPMK,Menjelaskan konsep algoritma rekursif,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Institut Teknologi Telkom Surabaya,SUB-CPMK,Menerapkan algortima rekursif dalam bahasa C,algoritma_dan_pemrograman_ittelkom_surabaya.pdf
+algoritma-pemrograman,Universitas Negeri Yogyakarta,CPMK,Menunjukkan sikap kolaboratif dan kemandirian dalam melaksanakan tugas individu maupun tugas kelompok,algoritma_dan_pemrograman_uny.pdf
+algoritma-pemrograman,Universitas Negeri Yogyakarta,CPMK,Menguasai konsep dan dasar Algoritma Pemrograman Komputer,algoritma_dan_pemrograman_uny.pdf
+algoritma-pemrograman,Universitas Negeri Yogyakarta,CPMK,"Mampu menganalisis suatu program computer dari asspek input, output dan prosesnya",algoritma_dan_pemrograman_uny.pdf
+algoritma-pemrograman,Universitas Negeri Yogyakarta,CPMK,Mampu membuat algoritma dan program komputer dengan konsep Bahasa pemrograman computer untuk memecahkan masalah.,algoritma_dan_pemrograman_uny.pdf
+algoritma-pemrograman,Universitas Negeri Yogyakarta,CPMK,Mampu membuat suatu proyek program sederhana.,algoritma_dan_pemrograman_uny.pdf
+algoritma-pemrograman,STMIK Handayani,CPMK,Mahasiswa dapat memahami tentang teks algoritma.,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,CPMK,Mampu memahami tipe dasar dan tipe bentukan dan menguasai penggunaannya,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,CPMK,"Mahasiswa Mampu memahami dan menggunakan konsep, harga, assignment, input/output, dan ekspresi",logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,CPMK,Mampu memahami konsep dan membuat algoritma searching pada array,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami pengertian algoritma,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami paradigma pemrograman,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami skema dasar algoritma,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mahasiswa mampu menuliskan algoritma dalam struktur teks algoritma yang standar.,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mahasiswa Mampu memahami tipe dasar dan tipe bentukan dan menguasai penggunaannya,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,"Mahasiswa Mampu memahami dan menggunakan konsep, harga, assignment, input/output, dan ekspresi.",logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mahasiswa mampu memahami dan mengimplementasika n materi pada pertemuan ke 2 s.d 3,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami dan menggunakan pemilihan/ analisa kasus dengan tepat,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami dan membuat Prosedur dengan tepat,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu menggunakan Prosedur dengan tepat,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami dan menggunakan skema pengulangan dengan tepat,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami dan menggunakan skema pemrosesan sekuensial dengan tepat.,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mahasiswa mampu memahami dan menggunakan array,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami dan melakukan pemrosesan terhadap array,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami konsep dan membuat algoritma searching pada array,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami dan membuat algoritm berdasarkan konsep mesin abstrak,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,STMIK Handayani,SUB-CPMK,Mampu memahami dan membuat algoritma berdasarkan konsep rekursif,logika_dan_algoritma_stmik_handayani.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,CPMK,Mahasiswa memahami bahwa JAVA adalah bahasa pemrograman yang berorientasi objek,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,CPMK,Mahasiswa mampu membuatkan class dan objek dalam program JAVA yang sederhana,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,CPMK,Mahasiswa mampu memahami fitur dasar dan konsep pewarisan,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,CPMK,Mahasiswa mampu memahami konsep polymorphism dan konsep interface,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,CPMK,CPMK 5 Mahasiswa mampu memahami konsep exception handling,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu mengetahui garis besar pembelajaran,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,"Mampu menggunakan fitur-fitur teknologi Java seperti, Java Virtual Machine(JVM), garbage collection, dan code security.",praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu menerapkan fase-fase pada program Java.,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Implementasi program java pada NetBeans,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,menggunakan dasar-dasar program Java,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,"Mampu membedakan beberapa hal yang penting pada Java seperti, Java literal",praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,"Mampu menerapkan tipe data primitif, tipe variabel, identifier dan operator.",praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu membuat program Java sederhana dengan menggunakan konsep-konsep yang ada pada bab ini.,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Membuat program Java interaktif dengan menggunakan input dari keyboard,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Menggunakan class BufferedReader untuk mendapatkan input dari keyboard melalui console,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Menggunakan class JOptionPane untuk mendapatkan input dari keyboard melalui GUI (Graphical User Interface),praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,"Mampu menggunakan struktur kontrol keputusan, untuk memilih bagian dari program yang akan dieksekusi.",praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,"Mampu menggunakan struktur kontrol pengulangan, untuk melakukan pengulangan eksekusi program atau code, sejumlah yang telah ditentukan.",praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu menggunakan branching statement untuk mengarahkan alur program atau code.,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu mendeklarasika n dan membuat array,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu engakses elemen-elemen di dalam array,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu menentukan jumlah elemen dalam sebuah array,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu mendeklarasika n dan membuat array multidimensi,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu membedakan antara Class dan Object,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu membedakan antara instance variable/method dengan Class(static) variable/method,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu menjelaskan tentang method serta cara untuk memanggil dan memberikan parameter pada method,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu mengidentifikasi jangkauan variabel,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu membandingkan object dan menentukan class dari sebuah object,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu membuat class,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu mendeklarasika n atribut dan method untuk class,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu menggunakan reference this untuk mengakses data instance,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu membuat dan memanggil method overload,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu meng- import dan membuat package,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mampu menggunakan access modifier untuk mengatur akses ke anggota class,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Mendeskripsikan superclass dan subclass,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Melakukan override method dari superclass,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,Membuat final method dan final class,praktik_pemrograman_berbasis_komponen_polmed.pdf
+algoritma-pemrograman,Politeknik Negeri Medan,SUB-CPMK,"Polymorphism (abstract class, interface)",praktik_pemrograman_berbasis_komponen_polmed.pdf
+basis-data,Universitas Brawijaya,CPMK,"Mahasiswa memahami konsep basis data",basis_data_ub.pdf
+basis-data,Universitas Brawijaya,CPMK,"Mahasiswa mampu memodelkan sistem basis data",basis_data_ub.pdf
+basis-data,Universitas Brawijaya,CPMK,"Mahasiswa mampu membuat bentuk normal desain logika relasi basis data",basis_data_ub.pdf
+basis-data,Universitas Brawijaya,CPMK,"Mahasiswa mampu merancang sistem",basis_data_ub.pdf
+basis-data,Universitas Brawijaya,CPMK,"Mahasiswa mampu membuat laporan di sistem dan mengexportnya",basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mahasiswa mampu memahami definisi Basis Data dan Sistem Basis Data,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,"Mampu memahami konsep normalisasi, denormalisasi dan Pemodelan ER",basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu Menyiapkan Akun Pengguna MySQL dan memahami Tipe Data,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,"Mampu merancang, membuat desain basis data serta Membuat tabel",basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu melakukan manajemen tabel,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu melakukan Join Tabel dan Aliasing,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu merancang fungsi agregat dan menggunakan klausa,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu merancang penggunaan User,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu merancang hak akses User,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Introduction to Data Analyst & BigQuery,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu memahami cara import dan ekspor database,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Team Based: Mampu mendapatkan Ide dan Data Final Project,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu menyampaikan hasil diskusi,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu menyampaikan hasil diskusi,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,SUB-CPMK,Mampu menyampaikan hasil diskusi,basis_data_ub.pdf
+basis-data,Universitas Brawijaya,CPMK,"M1 Mahasiswa memahami konsep basis data (ILO2,ILO6, ILO8, ILO11)",basis_data_ub_2.pdf
+basis-data,Universitas Brawijaya,CPMK,"M2 Mahasiswa mampu memodelkan sistem basis data (ILO3, ILO4, ILO6, ILO8, ILO11)",basis_data_ub_2.pdf
+basis-data,Universitas Brawijaya,CPMK,"M3 Mahasiswa mampu membuat bentuk normal desain logika relasi basis data (ILO3, ILO4, ILO6, ILO7, ILO8, ILO9, ILO11)",basis_data_ub_2.pdf
+basis-data,Universitas Brawijaya,CPMK,"M4 Mahasiswa mampu merancang sistem (ILO3, ILO4, ILO6, ILO7, ILO8, ILO9, ILO11)",basis_data_ub_2.pdf
+basis-data,Universitas Brawijaya,CPMK,"M5 Mahasiswa mampu membuat laporan di sistem dan mengexportnya (ILO6, ILO7, ILO8, ILO9, ILO11)",basis_data_ub_2.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-1 Menjelaskan konsep pemrograman basis data dan peranannya dalam sistem informasi,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-2 Menerapkan sintaks SQL dasar dan lanjutan untuk pengolahan data,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-3 Menggunakan pemrograman prosedural dalam RDBMS (misalnya PL/SQL),database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-4 Membangun aplikasi CRUD sederhana dengan koneksi database,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-5 Menyusun solusi berbasis proyek database terintegrasi dengan antarmuka,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK-1 Menyebutkan pengertian dan tujuan database programming,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK-2 Menjelaskan dan menerapkan query SQL dasar,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,"Sub-CPMK-3 Menggunakan SQL lanjutan seperti JOIN, nested query",database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,"Sub-CPMK-4 Menerapkan prosedur, fungsi, trigger di dalam database",database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK-5 Menghubungkan database dengan aplikasi menggunakan bahasa pemrograman,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK-6 Merancang dan mengimplementasikan aplikasi berbasis database secara tim,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK-7 Mengevaluasi dan mendemonstrasikan proyek database min,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-1,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-2,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-3,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-4,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,CPMK,CPMK-5,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Mahasiswa menyempurnakan fitur aplikasi,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK7 Mahasiswa menyiapkan laporan proyek akhir,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK7 Mahasiswa mendemokan aplikasi proyek akhir,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK7 Mahasiswa mengevaluasi hasil belajar,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK7 Mahasiswa melakukan evaluasi diri terhadap ketercapaian pembelajaran dan kontribusi dalam proyek,database_programming_unima.pdf
+basis-data,Universitas Negeri Manado,SUB-CPMK,Sub-CPMK7,database_programming_unima.pdf
+basis-data,,CPMK,"M1 Mahasiswa mampu memodelkan data dan informasi dalam bentuk diagram konsep dan diagaram fisik serta menerapkannya ke dalam basis data dalam suatu DBMS, baik secara individual maupun kerjasama tim (KU.2, KU.3,",perancangan_basis_data_telkom.pdf
+basis-data,,CPMK,"M2 Mahasiswa mampu menerapkan konsep aljabar relasional, DDL, dan DML untuk mengelola data dan informasi dalam basis data (P.1)",perancangan_basis_data_telkom.pdf
+basis-data,,CPMK,"M3 Mahasiswa mampu membuat aplikasi basis data untuk memanipulasi data dalam basis data (P.2 , KK.2)",perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,L1 Memahami konsep basis data dan DBMS (M1),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,L2 Memodelkan data dalam bentuk diagram (M1),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,L3 Memodelkan data dalam bentuk diagram fisik dan menerapkan ke dalam DBMS (M1),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,L4 Menerapkan konsep operasi aljabar relasional ke dalam database (M2),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,"L5 Melakukan normalisasi data (M1,M2)",perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,L6 Menerapkan DDL dan DML dalam basis data (M2),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,L7 Menerapkan SQL Query (Nested Query) dan View (M2),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,L8 Menerapkan SQL Programming pada basis data (M2),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,L9 Menerapkan fungsi-fungsi SQL pada basis data (M2),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,L10 Merancang dan membuat aplikasi menggunakan basis data (M3),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.2. Menguraikan perbedaan pendekatan database dan pendekatan tradisional,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.3. Menjelaskan Pengertian Basis Data,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.4. Menyebutkan Jenis Basis Data noSQL,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.5. Menguraikan manfaat basis data,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.6. Menjelaskan Pengertian Basis Data noSQL,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.7. Menyebutkan Jenis Basis Data noSQL,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.8. Menjelaskan Pengertian DBMS,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.9. Menyebutkan Jenis DBMS,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.10. Menguraikan Fungsi DBMS,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,1.11. Melakukan instalasi DBMS,perancangan_basis_data_telkom.pdf
+basis-data,,CPMK,Menjelaskan Pemodelan Data,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,2.1. Menjelaskan definisi pemodelan data,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,2.2. menguraikan manfaat pemodelan data,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,2.3. Menyebutkan jenis pemodelan data,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,2.4. Merancang pemodelan data dengan model basis data hirarki,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,2.5. Merancang pemodelan data dengan model basis data jaringan,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,2.6. Merancang pemodelan data dengan model basis data relasi,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,2.7. Merancang pemodelan data dengan model basis data object oriented,perancangan_basis_data_telkom.pdf
+basis-data,,CPMK,Merancang pemodelan basis data dengan model entity relationship,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,"3.1. Menjelaskan Konsep pemodelan dan penggunaan notasi pemodelan (ERD , UML)",perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,3.2. Menjelaskan model data relasional,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,3.3. Menjelaskan prinsip dasar model data relasional,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,3.4. Menjelaskan konsep pemodelan dan notasi dari model data relasional,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,3.5. Menguraikan Langkah- langkah membuat ERD,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,3.6. Melakukan Transformasi ER ke Skema Relasional,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,3.7. Database Relasional,perancangan_basis_data_telkom.pdf
+basis-data,,CPMK,menerapkan basis data dengan aljabar relasional,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,"4.1. Implementasi teori set matematika (union , intersection, difference) di database",perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,"4.2. Implementasi operasi aljabar relasional (select restric, project, join, division) di database",perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,4.3. implementasi query berdasarkan permasalahan aljabar relasional,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,"4.4. Menjelaskan Konsep Functional Depedency : Super key, candidate key, primary key, partial Depedency, fully depedency",perancangan_basis_data_telkom.pdf
+basis-data,,CPMK,Memahami konsep normalisasi data pada basis data,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,5.1. Menjelaskan pengertian normalisasi data,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,5.2. Menguraikan aturan-aturan normalisasi,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,5.3. Menjabarkan bentuk-bentuk normalisasi,perancangan_basis_data_telkom.pdf
+basis-data,,CPMK,Mengimplementasikan DDL dan DML pada basis data,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,6.1. Mengimplementasikan DDL,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,6.2. Mengimplementasikan DML,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,6.3. Mengimplementasikan Query SQL untuk soal sederhana,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,6.4. mengimplementasikan SQL Query dengan operator set comparison,perancangan_basis_data_telkom.pdf
+basis-data,,CPMK,Mengimplementasikan SQL Nested Query dan View,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,7.1. Mengimplementasikan Nested Query SQL berdasarkan persoalan,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,7.2. Mengimplementasikan SQL Query dengan Fungsi EXIST & NOT EXISTS,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,7.3. Mengimplementasikan SQL Query dengan Eksplisit Set dan NULL,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,7.4. Mengimplementasikan SQL Query dengan Penamaan Kembali (ALIAS),perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,7.5. Mengimplementasikan SQL Query dengan Fungsi Aggregate & Grouping,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,7.6. Mengimplementasikan SQL Query dengan Fungsi substring,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,7.7. Mengimplementasikan SQL Query dengan Arithmatic Operator & Ordering,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,"Mengimplementasikan SQL Programming (Trigger, Procedure, Function, Index)",perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,8.1. Mengimplementasikan Trigger pada database SQL,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,8.2. Mengimplementasikan Stored Procedure pada database SQL,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,8.3. Mengimplementasikan Function pada database SQL,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,8.4. Mengimplementasikan Clustered & Unclustered Indexs pada database SQL,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,Mengimplementasikan fungsi-fungsi dalam SQL yang Sering Digunakan,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,9.1. mengimplementasikan SQL String Function,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,9.2. mengimplementasikan SQL Numeric Function,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,9.3. mengimplementasikan SQL Date Function,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,Merancang dan mengimplementasikan Pysical Design SQL menjadi aplikasi,perancangan_basis_data_telkom.pdf
+basis-data,,SUB-CPMK,10.1. Merancang dan mengimplementasikan Aplikasi menggunakan Basis Data SQL,perancangan_basis_data_telkom.pdf
+basis-data,Politeknik Negeri Medan,CPMK,"CPMK1 Mahasiswa mampu memahami pembuatan tabel dan relasinya, setting properti field, setting kunci primer, Relasional Integrity Rules, merelasikan antar tabel.",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,CPMK,CPMK2 Mahasiswa mampu memahami relasi dan dapat memecahkan relasi.,praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,CPMK,"CPMK3 Mahasiswa mampu mendeskripsikan teknik Normalisasi, dan melakukan normalisasi.",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,CPMK,"CPMK4 Mahasiswa mampu menjelaskan perintah-perintah dasar SQL dan kelompok pernyataan SQL, teknik manipulasi data, modifikasi tabel.",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,CPMK,"CPMK5 Mahasiswa mampu menjelaskan perintah-perintah dasar QUEL dan kelompok pernyataan QUEL, teknik manipulasi data, modifikasi tabel.",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,CPMK,"CPMK6 Mahasiswa mampu menjelaskan perintah-perintah dasar QBE dan kelompok pernyataan QBE, teknik manipulasi data, modifikasi table.",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,CPMK,"CPMK7 Mahasiswa mampu menjelaskan konsep,definisi, operasi dan implementasi Concurency dan Recovery Control.",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,CPMK,"CPMK8 Mahasiswa mampu menjelaskan definisi, konsep Integrity Data & Data Security dan implementasinya",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,Mahasiswa mampu: 1. Menjelaskan umum gambaran mata kuliah basis data 2. Menjelaskan perbedaan antara file tradisional dan file manajemen basis data 3. Menjelaskan konsep dari basis data dan istilah yang termasuk di dalamnya 4. Menjelaskan keuntungan dan kerugian apabila menggunakan file manajemen basis data 5. Menyebutkan para pengguna basis data,praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,1. Mahasiswa mampu menjelaskan konsep Lingkungan Sistem Basis Data 2. Model Relasional RDBMS 3. OODB,praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,Mahasiswa mampu menjelaskan konsep Model Data,praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,Mahasiswa mampu,praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,"Mahasiswa mampu memahami pembuatan tabel dan relasinya, setting properti field, setting kunci primer, Relasional Integrity Rules, merelasikan antar tabel.",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,Mahasiswa mampu memahami relasi dan dapat memecahkan relasi.,praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,"Melakukan Evalusi Tengah Semester: Melakukan validasi hasil penilaian, evaluasi dan perbaikan proses pembelajaran berikutnya",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,"Mahasiswa mampu mendeskripsikan teknik Normalisasi, dan melakukan normalisasi.",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,"Mahasiswa mampu menjelaskan perintah- perintah dasar SQL dan kelompok pernyataan SQL, teknik manipulasi data, modifikasi tabel",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,"Mahasiswa mampu menjelaskan perintah- perintah dasar QUEL dan kelompok pernyataan QUEL, teknik manipulasi data, modifikasi tabel.",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,"Mahasiswa mampu menjelaskan perintah- perintah dasar QBE dan kelompok pernyataan QBE, teknik manipulasi data, modifikasi table",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,"Mahasiswa mampu menjelaskan konsep, definisi, operasi dan implementasi Concurency dan Recovery Control",praktik_basis_data_polmed.pdf
+basis-data,Politeknik Negeri Medan,SUB-CPMK,"Mahasiswa mampu menjelaskan definisi, konsep Integrity Data & Data Security dan implementasinya.",praktik_basis_data_polmed.pdf
+basis-data,Universitas Padjadjaran,CPMK,CPMK1 Mahasiswa mampu merancang dan memodelkan basis data dalam ERD.,sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,CPMK2 Mahasiswa mampu menggunakan bahasa query dan menjelaskan konsep pemrosesan query.,sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,CPMK3 Mahasiswa mampu menjelaskan konsep dasar optimisasi dan transaksi dalam basis data.,sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,CPMK4 Mahasiswa mampu menjelaskan jenis lain dari basis data relasional.,sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK1-1: Mampu menjelaskan basic file system, konsep sistem basis data, dan DBMS (C2,A3)",sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK1-2: Mampu memahami relational database, SQL (DDL-DML), dan Fprmal Relasional Bahasa Query (C3,A4,P3)",sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK1-3: Mampu merancang dan memodelkan basis data dalam ERD (C4,A5,P1)",sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK1-4: 1. Mampu menerapkan struktur penyimpanan, indexing dan hashing pada Database relasional 2. Mampu mengimple- mentasikan query prosesing dan query optimasi (C6,A4,P4)",sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK2-2: 1. Mahasiswa dapat memahami arsitektur system database, 2. Mahasiswa dapat memahami parallel database 3. Mahasiswa dapat memahami distributed database",sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,Sub-CPMK3-1: 1. Mahasiswa memahami dan menjelaskan data warehouse dan data mining 2. Mahasiswa mampu menerapakan temu kembali informasi,sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,Sub-CPMK3-2: 1. Mahasiswa memahami tentang Object-based database 2. Mahasiswa memahami tentang XML,sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK4-1: 1. Mahasiswa dapat mendesain dan membuat pengembangan aplikasi database 2. Mahasiswa memahami spatial, temporal data dan mobile 3. Mahasiswa mampu menerapkan traksaksi proses lanjut",sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK4-2: Mahasiswa mampu menerapkan database relational pada berbagai DBMS (mysql, oracle, postgresql)",sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,"Mahasiswa mampu menjelaskan konsep concurrency control, menerapkan prosedur recovery, mirroring, membuat database link dan pengaturan keamanan database terdistribusi.",sistem_database_i_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,CPMK1 Mahasiswa mampu memahami konsep perancangan dan implementasi system basis data terdistribusi.,sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,"CPMK2 Mahasiswa mampu merancang dan menerapkan desain DDBMS, query pada database terdistribusi.",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,"CPMK3 Mahasiswa mampu menjelaskan konsep concurrency control, menerapkan prosedur recovery, mirroring, membuat replication dan pengaturan keamanan database terdistribusi.",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,"CPMK4 Mahasiswa mampu merancang integrasi query, dan menerapkan data warehouse, data mining, push- based dan mobile database terdistribusi pada dunia nyata",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,Sub-CPMK1-1 : Mahasiswa dapat memahami dan menunjukkan Basis Data Terdistribusi serta keuntungan dan kerugiannya (C2. A3),sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK1-2 : 1. Mahasiswa dapat menunjukkan fungsi dan arsitektur Sistem Manajemen DDBMS (C3, A3) 2. Mahasiswa dapat menunjukkan relasional sistem manajemen DBMS dan DDBMS (C4, A5, P3)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK1-3 : Mahasiswa dapat menunjukkan Transparasi DDBMS dan Standarisasi (C4, A5, P1)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK2-1 : Mampu merancang dan dapat membuat disain DDBMS (C6, A4, P4)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK2-2 : 1. Mahasiswa dapat membuat dan mempraktekkan input optimasi query (C6, A5, P3)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK2-2 : 2. Mahasiswa dapat menerapkan algoritma optimasi query (C3, A5, P3)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK3-1 : 1. Mahasiswa mampu menerapkan teori seriabilitas, taksonomi (C3, A5)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK3-1 : 2. Mahasiswa mampu menganalisis dan mengevaluasi algoritma kontrol konkuransi (C4, A4, P4)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK3-1 : 3. Mahasiswa dapat menggambarkan manajemen deadlock (C5, A5)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK3-2 : 1. Mahasiswa dapat menjelaskan tentang konsep reliability (C5, A3)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK3-2 : 2. Mahasiswa dapat mengevaluasi tentang fault tolerance pada sistem terdistribusi (C5, A3)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK3-2 : 3. Mahasiswa menunjukkan kegagalan yang terjadi pada DDBMS (C3, A5, P3)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK3-2 : 4. Mahasiswa dapat membedakan Protokol reliability lokal, dan protocol reliability terdistribusi (C5, A3)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK3-2 : 5. Mahasiswa dapat merancang partisi jaringan dengan pertimbangan arsitektur (C6, A4)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK4-1 : Mahasiswa dapat merancang integrasi basis data, pemrosesan query dan manajemen transaksi (C6, A4, P2)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK4-2: 1. Mahasiswa dapat mengetahui dan memahami alternatif pengantaran Database (C4, A3)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK4-2: 2. Mahasiswa dapat memahami dan memperlihatkan data warehousing (C2, A5, P1)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK4-2: 3. Mahasiswa dapat membuat www DDBMS (C6, A5, P2)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,SUB-CPMK,"Sub-CPMK4-2: 4. Mahasiswa dapat mendesain teknologi push-based dan basis data mobile (C6, A4, P3)",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,"Mahasiswa mampu menjelaskan konsep concurrency control, menerapkan prosedur recovery, mirroring, membuat database link dan pengaturan keamanan database terdistribusi.",sistem_database_ii_unpad.pdf
+basis-data,Universitas Padjadjaran,CPMK,"Mahasiswa mampu merancang integrasi query, dan menerapkan data warehouse, data mining, push-based dan mobile database terdistribusi pada dunia nyata",sistem_database_ii_unpad.pdf
+jaringan-komputer,Universitas Gunadarma,CPMK,CPMK021 Mampu menguasai konsep-konsep bidang sistem komputer dalam berbagai produk piranti berbasis digital untuk penyelesaikan masalah pada dunia usaha dan dunia industri.,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,CPMK,"CPMK032 Mampu menelaah permasalahan di bidang dunia usaha dan dunia industri yang meliputi jaringan komputer dan internet of things (IoT) dengan pemodelan, simulasi komputer maupun prototipe.",jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,CPMK,CPMK062 Mampu merancang inovasi perangkat berbasis komputer yang meliputi jaringan komputer maupun internet of things (IoT) untuk menghasilkan fungsi terbaru yang dibutuhan olehi bidang dunia usaha dan dunia industri.,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami konsep metode desain jaringan serta mampu menganalisis tujuan dan kendala dalam proyek rancang-bangun jaringan,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami konsep dan menganalisis tujuan teknis proyek rancang-bangun jaringan,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami konsep dan mengidentifikasi kebutuhan teknis proyek rancang-bangun jaringan,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami konsep dan menganalisis kondisi jaringan yang ada saat ini,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami konsep trafik jaringan dan menganalisis trafik jaringan,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami konsep QoS dan persyaratannya,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa memahami konsep desain jaringan hirarki,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa memahami konsep desain jaringan kampus (Campus Area Network),jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa memahami konsep desain jaringan enterprise,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa memahami konsep pengalamatan IP,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa memahami konsep penetapan alamat IP dengan model hierarki,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa memahami konsep protokol switching,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa memahami konsep protocol routing,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,Mahasiswa memahami konsep strategi keamanan jaringan,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,CPMK,CPMK021 : Mampu menguasai konsep-konsep bidang sistem komputer dalam berbagai produk piranti berbasis digital untuk penyelesaikan masalah pada dunia usaha dan dunia industri.,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,CPMK,"CPMK032 : kemampuan menelaah permasalahan di bidang dunia usaha dan dunia industri yang meliputi jaringan komputer dan internet of things (IoT) dengan pemodelan, simulasi komputer maupun prototipe.",jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,CPMK,CPMK062 : kemampuan menganalisis dan mendesain Solusi untuk proyek terkait analisis jejaring social dengan benar,jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,Universitas Gunadarma,SUB-CPMK,"Mampu menjelaskan dan mmemahami metode yang diterapkan di beberapa penelitian terkait Social Network Analysis (CPMK081, CPMK082)",jaringan_komputer_dasar_gunadarma.pdf
+jaringan-komputer,STMIK Handayani,CPMK,1. Mahasiswa mampu menjelaskan dasar konfigurasi dan kebutuhan tools dalam jaringan komputer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,"2. Mahasiswa mampu mempratikkan pengkabelan Stright, Cross, dan Rollover Jaringan Komputer",jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,3. Mahasiswa mampu menjelaskan dan mempratikkan konsep subnetting dalam jaringan komputer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,4. Mahasiswa mampu menjelaskan dan mempratikkan konsep OSI Layer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,5. Mahasiswa mampu mempraktikkan dasar routing dalam jaringan komputer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,6. Mahasiswa mampu mempraktikkan membangun jaringan hotspot,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,7. Mahasiswa mampu mempraktikkan routing OSPF,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,8. Mahaiswa mampu mempraktikan routing RIP,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,1. Mahasiswa mampu menjelaskan dasar konfigurasi dan kebutuhan tools dalam jaringan komputer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,"2. Mahasiswa mampu mempratikkan pengkabelan Stright, Cross, dan Rollover Jaringan Komputer",jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,3. Mahasiswa mampu menjelaskan dan mempratikkan konsep subnetting dalam jaringan komputer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,4. Mahasiswa mampu menjelaskan dan mempratikkan konsep OSI Layer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,5. Mahasiswa mampu mempraktikkan dasar routing dalam jaringan komputer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,6. Mahasiswa mampu mempraktikkan membangun jaringan hotspot,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,7. Mahasiswa mampu mempraktikkan routing OSPF,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,CPMK,8. Mahaiswa mampu mempraktikan routing RIP,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,SUB-CPMK,Mahasiswa mampu menjelaskan dasar konfigurasi dan kebutuhan tools dalam jaringan komputer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,SUB-CPMK,"Mahasiswa mampu mempratikkan pengkabelan Stright, Cross, dan Rollover Jaringan Komputer",jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,SUB-CPMK,Mahasiswa mampu menjelaskan dan mempratikkan konsep subnetting dalam jaringan komputer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,SUB-CPMK,1. Mahasiswa mampu menjelaskan dan mempratikkan konsep OSI Layer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,SUB-CPMK,2. Mahasiswa mampu mempraktikka n dasar routing dalam jaringan komputer,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,SUB-CPMK,Mahasiswa mampu mengaplikasikan jaringan komputer ke dunia usaha maupun dunia industri,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,SUB-CPMK,Mahasiswa mampu mempraktikkan membangun jaringan hotspot,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,SUB-CPMK,"Mahasiswa mampu mempraktikkan routing OSPF, RIP, EIGRP",jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,STMIK Handayani,SUB-CPMK,Mahasiswa mampu mengaplikasikan Jaringan Komputer ke dunia usaha maupun dunia industri,jaringan_komputer_stmik_handayani.pdf
+jaringan-komputer,,CPMK,"M1 Menganalisis konsep dasar jaringan komputer dalam transmisi data (S09, P07, KU01)",jaringan_komputer_telkom.pdf
+jaringan-komputer,,CPMK,"M2 Merancang jaringan komputer yang aman (S09, P07, P08, KU08, KK05)",jaringan_komputer_telkom.pdf
+jaringan-komputer,,CPMK,"M3 Mengelola manajemen jaringan komputer secara mandiri (S09, P07, KU08, KK05)",jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,"L1 Menjelaskan konsep dasar jaringan komputer, internet (M1)",jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,L2 Menjelaskan perangkat keras dan perangkat lunak jaringan (M1),jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,L3 Menguraikan Layer Aplikasi dalam protokol jaringan komputer(M1),jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,L4 Menguraikan Layer Transport dalam protokol jaringan komputer(M1),jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,L5 Menguraikan Layer Network dalam protokol jaringan komputer(M1),jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,L6 Menguraikan Layer Datalink dalam protokol jaringan komputer(M1),jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,"L7 Merancang jaringan komputer(M1, M2)",jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,"L8 Menerapkan subneting dan routing pada jaringan komputer (M1,M2)",jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,"L9 Menganalisis konsep manajemen pada jaringan komputer(M1, M3)",jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,"L10 Menerapkan keamanan pada jaringan komputer(M1, M2)",jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,L11 Menjelaskan pengiriman data pada jaringan komputer (M1),jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,Menguraikan Layer Aplikasi dalam protokol jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,Menguraikan Layer Transport dalam protokol jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,Menguraikan Layer Network dalam protokol jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,Menguraikan Layer Link dalam protokol jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,Merancang jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,Menerapkan subnetting dan routing pada jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,Menganalisis konsep manajemen pada jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,CPMK,Menerapkan konsep keamanan jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,10.1. Menganalisis pengamanan perangkat keras jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,10.2. Menganalisis pengamanan perangkat lunak jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,10.3. menjelaskan konsep dasar firewall,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,10.4. menerapkan konfigurasi dasar firewall,jaringan_komputer_telkom.pdf
+jaringan-komputer,,CPMK,Menjelaskan konsep pengiriman data pada jaringan komputer,jaringan_komputer_telkom.pdf
+jaringan-komputer,,SUB-CPMK,"11.1. Menjelaskan konsep Unicast, Broadcast dan Multicast",jaringan_komputer_telkom.pdf
+jaringan-komputer,Universitas Hasanuddin,CPMK,CPMK-1.1: Mahasiswa mampu menjelaskan pengetahuan dasar jaringan komputer.,jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,CPMK,CPMK-4.1: Mahasiswa mampu mengevaluasi jaringan komputer dan peranannya dalam kehidupan manusia.,jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,CPMK,CPMK-7.1: Mahasiswa mampu mengutarakan ide dan menghasilkan solusi berbasis jaringan komputer.,jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-1.1.1: Mahasiswa mampu mengaplikasikan konsep dan pengetahuan dasar jaringan komputer. (IK 1.1),jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-1.1.2: Mahasiswa mampu mengaplikasikan komponen pembentuk jaringan komputer serta menjelaskan kegunaannya dalam kehidupan sehari-hari. (IK 1.1),jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,"SUB-CPMK-4.1.1: Mahasiswa mampu mendesain model referensi OSI dan TCP/IP serta mengevaluasi peranan setiap lapisan (application, transport, network, data link, dan physical) pada jaringan komputer. (IK 4.2)",jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-4.1.2: Mahasiswa mampu mendesain konsep switching dan routing serta perannya dalam proses komunikasi data pada jaringan komputer. (IK 4.2),jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-7.1.1: Mahasiswa mampu mengutarakan ide dan merancang solusi berbasis arsitektur jaringan komputer pada berbagai kebutuhan organisasi/profesional. (IK 7.1),jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-7.1.2: Mahasiswa mampu memilih dan mengintegrasikan komponen pembentuk jaringan komputer untuk menghasilkan solusi yang sesuai dengan konteks profesional. (IK 7.2),jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-1.1.1: Mahasiswa mampu mengaplikasikan konsep dan pengetahuan dasar jaringan komputer.,jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-1.1.2: Mahasiswa mampu mengaplikasikan komponen pembentuk jaringan komputer serta menjelaskan kegunaannya dalam kehidupan sehari-hari.,jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,"SUB-CPMK-4.1.1: Mahasiswa mampu mendesain model referensi OSI dan TCP/IP serta mengevaluasi peranan setiap lapisan (application, transport, network, data link, dan physical) pada jaringan komputer.",jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-4.1.2: Mahasiswa mampu mendesain konsep switching dan routing serta perannya dalam proses komunikasi data pada jaringan komputer.,jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-7.1.1: Mahasiswa mampu mengutarakan ide dan merancang solusi berbasis arsitektur jaringan komputer pada berbagai kebutuhan organisasi/profesional.,jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-7.1.2: Mahasiswa mampu memilih dan mengintegrasikan komponen pembentuk jaringan komputer untuk menghasilkan solusi yang sesuai dengan konteks profesional.,jaringan_komputer_unhas.pdf
+jaringan-komputer,Universitas Negeri Yogyakarta,CPMK,(CPMK1) Mampu menunjukkan sikap bertanggungjawab atas pekerjaan di bidang keahliannya secara mandiri,praktik_jaringan_komputer_uny.pdf
+jaringan-komputer,Universitas Negeri Yogyakarta,CPMK,(CPMK2) Mampu merancang dan merealisasikan sistem simulasi dan pengendalian jaringan komputer,praktik_jaringan_komputer_uny.pdf
+jaringan-komputer,Universitas Negeri Yogyakarta,CPMK,(CPMK3) Mahasiswa mampu merancang dan merealisasikan desain jaringan komputer sesuai dengan perkembangan IPTEK dengan memperhatikan Kesehatan Keselamatan Kerja dan Lingkungan Hidup,praktik_jaringan_komputer_uny.pdf
+jaringan-komputer,Universitas Negeri Yogyakarta,CPMK,"(CPMK4) Mampu menerapkan pemikiran logis, kritis, sistematis, dan inovatif bermutu dan terukur dalam melakukan pekerjaan yang spesifik di bidang keahliannya serta sesuai dengan standar kompetensi kerja bidang yang bersangkutan",praktik_jaringan_komputer_uny.pdf
+jaringan-komputer,Universitas Negeri Yogyakarta,CPMK,"(CPMK5) Mampu menunjukkan kinerja mandiri, bermutu, dan terukur",praktik_jaringan_komputer_uny.pdf
+jaringan-komputer,Universitas Negeri Yogyakarta,CPMK,"(CPMK6) Mampu merancang, membuat pemodelan & simulasi, dan menguji desain jaringan komputer untuk penyelesaian kontekstual",praktik_jaringan_komputer_uny.pdf
+jaringan-komputer,Universitas Negeri Yogyakarta,CPMK,(CPMK7) Mampu menerapkan pengetahuan konsep jaringan komputer dalam merancang dan merealisasikan sistem simulasi & pengendalian jaringan komputer,praktik_jaringan_komputer_uny.pdf
+pbo,,CPMK,1. Memahami konsep dan teknik pemrograman berorientasi objek,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,CPMK,2. Memahami prinsip rekayasa perangkat lunak pada Object Oriented Language,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,CPMK,3. Memahami fundamentals of programming in Java,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,CPMK,4. Mampu mendesain dan menerapkan Object-Oriented software untuk memberikan solusi dunia nyata,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mahasiswa memahami dan menjelaskan serta menggunakan Java untuk menyelesaikan masalah- masalah yang bersifat sederhana.,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mahasiswa memahami dan menjelaskan serta menerapkan konsep-konsep dasar pada pemrograman berorientasi objek dan Java,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mampu menjelaskan dan mengimplementasikan konsep hubungan antar kelas (Agregasi dan Komposisi) pada Java,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mahasiswa mampu menjelaskan dan mengimplementasikan konsep Inheritance dan Polimorfisme pada Java,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mahasiswa mampu menjelaskan dan mengimplementasikan konsep Interface dan Abstract pada Java,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mampu menjelaskan dan mengimplementasikan Exception Handling pada Java,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mampu menjelaskan dan menerapkan penggunaan Stream dan Operasi File pada Java,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mahasiswa mampu menjelaskan dan menerapkan penggunaan Multithreading,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mampu menjelaskan dan menerapkan penggunaan JDBC pada Java,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,"Mahasiswa mampu memahami, menjelaskan dan menerapka GUI pada Java",pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mahasiswa membangun program berbasis Java berdasarkan konsep-konsep pemrograman berorientasi obyek,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,,SUB-CPMK,Mahasiswa membangun program berbasis Java berdasarkan konsep-konsep pemrograman berorientasi obyek,pemrograman_berorientasi_objek_darmajaya.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mengetahui sejarah OOP.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,"Mahasiswa memahami perlunya OOP untuk menyelesaikan permasalahan, yang kurang tepat jika procedural oriented diterapkan.",pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mengetahui bahasa pemrograman Java yang akan digunakan untuk mempelajari OOP.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa memahami perbedaan antara kelas dan object.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu membuat kelas (sederhana) dan object dalam bahasa Java.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,"Mahasiswa memahami penggunaan serta dapat membuat program sederhana menggunakan tipe primitif, array, keyword, reference variable, deklarasi dan assignment objek,",pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa memahami dan mengimplementasikan dalam prograam tentang siklus objek (penggunaan constructor dan garbage collector),pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa memahami makna dan perlunya enkapsulasi.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa memahami dan dapat mengimplementasikan enkapsulasi dalam suatu program sederhana.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa memahami diagram kelas beserta makna simbol relasi yang terdap at pada diagram kelas.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa memahami makna dan perlunya inheritance dan 4olymorphism.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa memahami dan dapat mengimplementasikan inheritance dan 4olymorphism dalam suatu program sederhana.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa memahami perlunya dan,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,mengimplementasikan interface dan abstract classess dalam suatu program sederhana.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa memahami perlunya dan mengimplementasikan static & final variabel dan method dalam suatu program sederhana.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu memahami dan menggunakan Exception Handling.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa dapat membuat kelas Exception sendiri.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu memahami dan mengimplementasikan Persistensi Objek dalam file.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu memahami dan mengimplementasikan konsep sinkronisasi menggunakan thread,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu menggunakan Java API untuk membantu membuat aplikasi.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu menggunakan struktur data yang telah terdefinisi dalam Collections untuk membuat aplikasi,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu membuat koneksi dari aplikasi berbasis java ke DBMS,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu membuat aplikasi berbasis GUI/Swing.,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu mengorganisasikan dan men-deploy aplikasi,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu mengidentifikasi dan menjelaskan kembali materi yang diberikan,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu untuk mengimplementasikan konsep yang disampaikan di kelas ke dalam kode program,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Telkom University,SUB-CPMK,Mahasiswa mampu membuat aplikasi menggunakan konsep pemrograman berorientasi obyek,pemrograman_berorientasi_objek_telkom_university.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu memahami Konsep OOP digunakan untuk penyelesaian masalah (minggu ke 1),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,"Mahasiswa mampu menjelaskan Perbedaan antara Class dan object, implementasi class dan object, method dalam bahasa Java serta type data nya. (minggu ke 2 dan 3)",pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu mejelaskan konsep Enkapsulasi dan implementasinya dalam PBO. (minggu ke 4),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiwa mampu merancang Diagram Class (Class Relationship) (minggu ke 5 dan 6),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan Konsep Inheritance dalam PBO (minggu ke 7),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan Konsep Polymorps dalam PBO (minggu ke 9),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan Konsep Interface dan Abstract Class dalam PBO (minggu ke 10 dan 11),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan dan Implementasi Static & final method & variables (minggu ke 12),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan Exception Hadling dan Class Exception Handling (minggu ke 13 dan 14),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan konsep Multithreading pada java (minggu ke 15),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,1. Mampu menjelaskan konsep pemrograman Berorientasi Objek,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,2. Mampu menjelaskan Konsesp Class dan Object Java,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,3. Mampu menjelaskan dan menganalisa abstract data type pada Java,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,4. Mampu menjelaskan konsep encapsulasi,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,5. Mampu menjelaskan dan menganalisa Class diagram,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,6. Mampu menjelaskan Inheritance & polymorphism,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,7. Mampu menjelaskan Interface & abstract classes,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,8. Mampu menjelaskan dan menganalisa Static & final method & variables,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,9. Mampu menjelaskan dan menganalisa Exception handling dan Multithreading,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,1. Mampu menjelaskan konsep pemrograman Berorientasi Objek,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,2. Mampu menjelaskan Konsesp Class dan Object Java,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,3. Mampu menjelaskan dan menganalisa abstract data type pada Java,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,4. Mampu menjelaskan konsep encapsulasi,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,5. Mampu menjelaskan dan menganalisa Class diagram,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,6. Mampu menjelaskan Inheritance & polymorphism,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,7. Mampu menjelaskan Interface & abstract classes,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,8. Mampu menjelaskan dan menganalisa Static & final method & variables,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,CPMK,9. Mampu menjelaskan dan menganalisa Exception handling dan Multithreading,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu memahami Konsep OOP digunakan untuk penyelesaian masalah,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,"Mahasiswa mampu menjelaskan Perbedaan antara Class dan object, implementasi class dan object, method dalam bahasa Java serta type data nya.",pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu mejelaskan konsep Enkapsulasi dan implementasinya dalam PBO.,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiwa mampu merancang Diagram Class (Class Relationship),pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan Konsep Inheritance dalam PBO,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan Konsep Polymorps dalam PBO,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan Konsep Interface dan Abstract Class dalam PBO,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan danImplementasi Static & finalmethod & variables,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan Exception Hadling dan Class Exception Handling,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Medan Area,SUB-CPMK,Mahasiswa mampu menjelaskan konsep Multithreading pada java,pemrograman_berorientasi_obyek_uma.pdf
+pbo,Universitas Negeri Surabaya,CPMK,"CPMK-1 Mengembangkan pemikiran logis, kritis, sistematis, dan kreatif dalam pengembangan aplikasi berorientasi objek",pemrograman_berorientasi_obyek_unesa.pdf
+pbo,Universitas Negeri Surabaya,CPMK,CPMK-2 Mampu melakukan pekerjaan yang spesifik di bidang keahliannya serta sesuai dengan standar kompetensi kerja dalam pengembangan aplikasi berorientasi objek,pemrograman_berorientasi_obyek_unesa.pdf
+pbo,Universitas Negeri Surabaya,SUB-CPMK,Mahasiswa mampu memahami perancangan dengan pendekatan berorientasi obyek menggunakan notasi UML,pemrograman_berorientasi_obyek_unesa.pdf
+pbo,Universitas Negeri Surabaya,SUB-CPMK,Mahasiswa mampu mendesain kelas diagram sesuai dengan studi kasus pemrograman dengan pendekatan berorientasi objek,pemrograman_berorientasi_obyek_unesa.pdf
+pbo,Universitas Negeri Surabaya,SUB-CPMK,Mahasiswa mampu memahami dan mengimplemntasikan konsep kelas Interface pada pendekatan PBO,pemrograman_berorientasi_obyek_unesa.pdf
+pbo,Universitas Negeri Surabaya,SUB-CPMK,Mahasiswa mampu memahami konsep Optimasi Source Code dengan pendekatan Pemrograman Berorientasi Objek,pemrograman_berorientasi_obyek_unesa.pdf
+pbo,Universitas Negeri Surabaya,SUB-CPMK,Mahasiswa mampu memahami organisasi source code dengan pendekatan PBO,pemrograman_berorientasi_obyek_unesa.pdf
+pbo,Universitas Hasanuddin,CPMK,CPMK-1.1 : Mahasiswa mampu menerapkan dan menganalisis konsep dasar pemrograman berorientasi objek sebagai landasan abstraksi dan penyelesaian permasalahan komputasi.,pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,CPMK,CPMK-4.1 : Mahasiswa mampu menganalisis dan mengevaluasi desain perangkat lunak berorientasi objek menggunakan prinsip dan metode pengembangan perangkat lunak.,pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,CPMK,"CPMK-6.1 : Mahasiswa mampu bekerja secara efektif dalam tim pengembangan perangkat lunak berorientasi objek dengan menjalankan peran sebagai anggota maupun pemimpin, serta bertanggung jawab atas pengembangan komponen front-end dan/atau back-end dalam proyek tim.",pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,"SUB-CPMK-1.1.1: Mahasiswa mampu menerapkan dan menganalisis konsep dasar pemrograman berorientasi objek yang meliputi class, object, encapsulation, inheritance, dan polymorphism dalam penyusunan solusi permasalahan komputasi terstruktur secara tepat. (IK 1.1)",pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-1.1.2: Mahasiswa mampu memodelkan sistem berorientasi objek menggunakan Unified Modeling Language (UML) (IK 1.3),pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-4.1.1: Mahasiswa mampu merancang struktur perangkat lunak dengan menerapkan prinsip SOLID dan common class untuk menghasilkan desain yang modular dan berkelanjutan. (IK 4.1),pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,"SUB-CPMK-4.1.2: Mahasiswa mampu memverifikasi kualitas perangkat lunak melalui testing, debugging, unit testing, dan automation. (IK 4.3)",pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-6.1.1: Mahasiswa mampu berkolaborasi dalam tim untuk mengintegrasikan komponen front-end dan back-end serta mengevaluasi kinerja kolaboratif dalam proyek pemrograman berorientasi objek. (IK 6.1),pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,"CPL 1 : Mahasiswa memperoleh konsep dasar pemrograman berorientasi obyek yaitu class, object, encapsulation, inheritance, dan polymorphism (Sub-CPMK 1.1.1)",pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,CPL 1 : Mahasiswa mampu memodelkan sistem berorientasi objek menggunakan Unified Modeling Language (UML) (Sub-CPMK 1.1.2),pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,CPL 4 : Mahasiswa mampu merancang struktur perangkat lunak dengan menerapkan prinsip SOLID untuk menghasilkan desain yang modular dan berkelanjutan. (Sub-CPMK 4.1.1),pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,"CPL 4 : Mahasiswa mampu menerapkan konsep unified modeling language (UML), SOLID Principles, common class, testing, debugging, unit testing, automation (Sub-CPMK 4.1.1)",pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,"CPL 4 : Mahasiswa mampu memverifikasi kualitas perangkat lunak melalui testing, debugging, unit testing, dan automation (Sub-CPMK 4.1.2)",pemrograman_berorientasi_obyek_unhas.pdf
+pbo,Universitas Hasanuddin,SUB-CPMK,CPL 6 : Mahasiswa mampu bekerjasama dalam pendelegasian tugas dalam menyelesaikan studi kasus nyata pemrograman berorientasi objek (Sub-CPMK 6.1.1),pemrograman_berorientasi_obyek_unhas.pdf
+struktur-data,Universitas Hasanuddin,CPMK,"CPMK-1.1 : Mahasiswa mampu memahami dan mengimplementasikan teori, konsep, dan prinsip dasar algoritma serta struktur data dalam penyelesaian permasalahan komputasi",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,CPMK,CPMK-3.1: Mahasiswa mampu mengaplikasikan konsep algoritma untuk menganalisis dan menyelesaikan permasalahan komputasi melalui perancangan algoritma iteratif dan rekursif.,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,CPMK,"CPMK-4.1 : Mahasiswa mampu mendesain, mengimplementasikan, dan mengevaluasi algoritma serta struktur data secara efektif dengan mempertimbangkan efisiensi dan kompleksitas.",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,CPMK,CPMK-7.1 : Mahasiswa mampu menerapkan prosedur logis dan sistematis dalam penggunaan struktur data serta mengkomunikasikan solusi algoritmik secara jelas dan meyakinkan.,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,"SUB-CPMK 1.1.1: Mahasiswa mampu menjelaskan konsep dasar algoritma, struktur data, dan karakteristik algoritma yang baik.",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK 1.1.2 : Mahasiswa mampu menuliskan algoritma dalam bentuk pseudocode serta menjelaskan konsep kompleksitas algoritma menggunakan notasi Big-O.,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK 3.1.1 : Mahasiswa mampu mengimplementasikan algoritma matematika iteratif dan rekursif untuk menyelesaikan permasalahan komputasi sederhana.,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-3.1.2 : Mahasiswa mampu mengimplementasikan dan membandingkan algoritma sorting iteratif dan rekursif berdasarkan kompleksitas waktu secara konseptual.,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-4.1.1: Mahasiswa mampu mengimplementasikan struktur data linear.,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-4.1.2: Mahasiswa mampu mengimplementasikan struktur data non-linear,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-7.1.1: Mahasiswa mampu menjelaskan hasil desain dari project dengan menggunakan standar komunikasi komputasi,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,SUB-CPMK-7.1.2: Mahasiswa mampu mengkomunikasikan hasil project dengan menggunakan secara efektif baik lisan maupun tulisan.,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,"CPL 1 :Mahasiswa mampu memahami dan menjelaskan teori, konsep, dan prinsip dasar algoritma serta struktur data (SubCPMK-1.1)",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,Mahasiswa mampu menjelaskan konsep kompleksitas algoritma dan notasi Big-O dan mengklasifikasikan algoritma sederhana ke dalam kelas kompleksitas waktu. (SubCPMK-1.1.2),algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,CPMK,Mahasiswa mampu mengaplikasikan konsep algoritma untuk menganalisis dan menyelesaikan permasalahan komputasi melalui perancangan algoritma iteratif dan rekursif.(CPMK-3.1),algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,"Mahasiswa mampu mengimplementasikan algoritma matematika iteratif untuk menyelesaikan permasalahan bilangan, deret, vektor, dan matriks. Mahasiswa mampu merancang algoritma iteratif, mengimplementasi algoritma tersebut ke dalam Bahasa Pemrograman dan menganalisis keberhasilan berdasarkan input (SubCPMK 3.1.1)",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,"Mahasiswa mampu mengimplementasikan algoritma rekursif serta menganalisis alur eksekusi dan penggunaan stack implisit. Mahasiswa mengimplementasi algoritma rekursif, menjelaskan alur pemanggilan fungsi dan memahami peran stack implisit (SubCPMK 3.1.1)",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,CPMK,"Mahasiswa mampu mendesain, mengimplementasika n, dan mengevaluasi algoritma serta struktur data secara efektif dengan mempertimbangkan efisiensi dan kompleksitas. (CPMK-3.1)",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,Mahasiswa mampu mengimplementasikan algoritma sorting iteratif dan rekursif dalam Bahasa C (SubCPMK 3.1.2),algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,"Mahasiswa mampu membandingkan performa algoritma berdasarkan kompleksitas waktu, mengevaluasi dan memilih algoritma/struktur data yang paling sesuai untuk kasus tertentu (SubCPMK 3.1.2)",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,CPMK,"Mampu mendesain, mengimplementasika n, dan mengevaluasi solusi berbasis komputasi dengan menerapkan teori Ilmu Komputer dan dasar-dasar pengembangan perangkat lunak, mencakup analisis kebutuhan, pemodelan, implementasi, dan evaluasi sistem serta komponennya. (CPMK-4.1)",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,Mahasiswa mampu mengimplementasikan struktur data linear dan non-linear SUB-CPMK-4.1.1,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,CPMK,"Mampu mendesain, mengimplementasika n, dan mengevaluasi solusi berbasis komputasi dengan menerapkan teori Ilmu Komputer dan dasar-dasar pengembangan perangkat lunak, mencakup analisis kebutuhan, pemodelan, implementasi, dan evaluasi sistem serta komponennya. (CPMK-4.1)",algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,Mahasiswa mampu mengimplementasikan struktur data linear dan non-linear SUB-CPMK-4.1.2,algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,Mahasiswa mampu menerapkan prosedur logis dan sistematis dalam penggunaan struktur data serta mengkomunikasikan solusi algoritmik secara jelas dan meyakinkan.(SubCP MK-7.1.1),algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,Mahasiswa mampu mempresentasikan salah satu tugas dari project pertemuan 12-14 berdasarkan instruksi dari tim teaching (SubCPMK-7.1.1),algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,Mahasiswa mampu menerapkan prosedur logis dan sistematis dalam penggunaan struktur data serta mengkomunikasikan solusi algoritmik secara jelas dan meyakinkan.(SubCP MK-7.1.2),algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Hasanuddin,SUB-CPMK,Mahasiswa mampu mempresentasikan salah satu tugas dari project pertemuan 12-14 berdasarkan instruksi dari tim teaching (SubCPMK-7.1.2),algoritma_dan_struktur_data_unhas.pdf
+struktur-data,Universitas Gunadarma,CPMK,"CPMK 1.2 Kemampuan menerapkan pemikiran logis, kritis, sistematis, dan inovatif.",struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,CPMK,CPMK 5.2 Kemampuan mengimplementasikan algoritma dengan bahasa pemrograman dan teknologi Informatika.,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,CPMK,CPMK 8.2 Kemampuan membangun aplikasi perangkat lunak untuk pengorganisasian data dan penjaminan keamanan akses data.,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,CPMK,"1. Kemampuan menerapkan pemikiran logis, kritis, sistematis, dan inovatif.",struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,CPMK,2. Kemampuan mengimplementasikan algoritma dengan bahasa pemrograman dan teknologi Informatika.,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,CPMK,3. Kemampuan membangun aplikasi perangkat lunak untuk pengorganisasian data dan penjaminan keamanan akses data.,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,"Mahasiswa dapat memahami, mengerti, menjelaskan dan mendefinisikan tentang filosofi Struktur Data",struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan jenis- jenis data dan contohnya dengan tepat dan benar,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami dan menjelaskan jenis- jenis data dan contohnya dengan tepat dan benar,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu menjabarkan Array dan record serta dapat mendeklarasikan kedalam bahasa pemrograman,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu menjabarkan Array dan record serta dapat mendeklarasikan kedalam bahasa pemrograman,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami apa yang dimaksud dengan stack dan aplikasinya,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami cara kerja queue dan menerapakanny a kedalam aplikasinya,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami cara kerja queue dan menerapakanny a kedalam aplikasinya,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami cara kerja linklist dan aplikasinya.,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami cara kerja linklist dan aplikasinya.,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami jenis- jenis tree dan penyelesaiannya,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa mampu memahami macam- macam graph dan penerapannya.,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiswa dapat memahami dan menjelaskan tentang berbagai jenis sort dan membandingkan kinerjanya dengan menggunakan Big-Oh,struktur_data_gunadarma.pdf
+struktur-data,Universitas Gunadarma,SUB-CPMK,Mahasiwa mampu Memahami sistem pencarian data,struktur_data_gunadarma.pdf
+struktur-data,STMIK Handayani,CPMK,"1. Mampu mengimplementasikan konsep dan teori dasar matematika dengan cara menerapkannya dalam berbagai area yang berkaitan dengan sistem komputasi untuk mendukung, memodelkan, dan mengatasi berbagai masalah yang berkaitan dengan logika.",struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,CPMK,"2. Mampu mengembangkan sistem dengan cara melakukan perencanaan, analisis, desain, penerapan, pengujian, dan pemeliharaan sistem untuk menghasilkan sebuah solusi yang relevan, akurat, dan tepat sesuai dengan kebutuhan pengguna.",struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,CPMK,"3. Mampu menguasai algoritma dan kompleksitas dengan cara mempelajari konsep-konsep sentral dan kecakapan yang dibutuhkan untuk merancang, menerapkan, dan menganalisis algoritma yang digunakan untuk pemodelan dan desain sistem berbasis komputer",struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,CPMK,"4. Mampu memanfaatkan pengetahuan dibidang sistem cerdas yang dimiliki terkait dengan pengembangan sistem cerdas yang dapat mempelajari pola data, mengekstrak informasi, kemampuan belajar, dengan tujuan untuk menghasilkan solusi yang dapat diterima secara optimal.",struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,CPMK,5. Mampu merancang dan membangun suatu sistem dengan menggunakan pemrograman procedural dan berorientasi objek untuk menyelesaikan masalah.,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,CPMK,"6. Memiliki pengetahuan terhadap alat bantu, pre-processing, pemrosesan dan post-processing terhadap data dengan melakukan analisis, memodelkan masalah dan mengimplementasikan solusi yang tepat terkait dengan pemrosesan data berbasis sistem cerdas untuk menghasilkan sistem cerdas yang adaptable, efektif, efisien, aman, dan optimal.",struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu memahami konsep dasar dari struktur data dan terbiasa dengan bahasa pemrogramaan C++,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu memahami tipe data bentukan dan mampu menerapkanny a pada program,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu memahami penggunaan seleksi kondisi dan perulangan serta mampu menerapkanny a pada program,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu penggunaan Array dan Larik (linked List) serta mampu menerapkanny a pada program,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu memahami konsep dari sebuah rekursi serta menerapkanya ke dalam program,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu menerapkan teknik search ke dalam program,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu menerapkan teknik sort lanjut ke dalam program,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu memahami konsep Linked List non circular dan mampu menerapkannya dalam program,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu memahami konsep dan penerapan Stack (tumpukan ) dalam mengorganisir data dalam program,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu memahami konsep Queue ( Antrian) dalam mengorganisir data dalam program,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu memahami dan menjelaskan konsep Tree,struktur_data_stmik_handayani.pdf
+struktur-data,STMIK Handayani,SUB-CPMK,Mampu memahami dan menjelaskan konsep graph,struktur_data_stmik_handayani.pdf
+struktur-data,Universitas Sumatera Utara,CPMK,"Mahasiswa mampu menjelaskan konsep, karakteristik, operasi, dan representasi struktur data linier dan nonlinier serta keterkaitannya dengan algoritme pemrograman (C2-C3).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,CPMK,"Mahasiswa mampu menerapkan dan mengimplementasikan array, linked list, stack, queue, tree, graph, serta algoritme searching dan sorting menggunakan C++ atau bahasa pemrograman yang ditetapkan (C3).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,CPMK,"Mahasiswa mampu menganalisis efisiensi, kompleksitas, dan kesesuaian pemilihan struktur data serta membandingkan alternatif algoritme berdasarkan karakteristik masalah (C4-C5).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,CPMK,"Mahasiswa mampu merancang, menguji, mendokumentasikan, dan mengomunikasikan solusi berbasis struktur data melalui Case Method dan Project Based Learning secara kolaboratif, dengan penggunaan AI generatif secara kritis, transparan, etis, dan terverifikasi (C5-C6).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,"Mampu menjelaskan konsep dasar struktur data, array, fungsi, array sebagai parameter/fungsi, serta prinsip representasi data dalam memori untuk pemecahan masalah komputasional (C2-C3).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,"Mampu menerapkan dan menganalisis algoritme pencarian linier dan biner serta algoritme pengurutan Bubble Sort, Insertion Sort, Quick Sort, dan Exchange Sort berdasarkan ketepatan dan efisiensinya (C3-C4).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,"Mampu membangun dan memanipulasi linked list menggunakan struct, pointer, dan array of struct serta menjelaskan operasi penyisipan, penghapusan, pencarian, dan traversal (C3-C4).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,Mampu menerapkan struktur data Stack dan Queue berbasis array maupun linked list untuk menyelesaikan kasus komputasional dan membandingkan karakteristik implementasinya (C3-C5).,struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,"Mampu menerapkan doubly linked list dan struktur Tree, termasuk representasi, operasi dasar, serta traversal, dan mengevaluasi kesesuaiannya untuk suatu masalah (C3-C5).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,Mampu merepresentasikan Graph menggunakan adjacency list dan adjacency matrix serta menerapkan Breadth First Search (BFS) dan Depth First Search (DFS) dengan perangkat lunak; AI generatif dapat digunakan sebagai alat bantu yang wajib diverifikasi (C3-C5).,struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,"Mampu mengintegrasikan struktur data linier dan nonlinier dalam proyek berbasis kasus nyata, melakukan pengujian dan analisis efisiensi, serta mendokumentasikan dan mempresentasikan solusi secara ilmiah, kolaboratif, dan bertanggung jawab (C4-C6).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,"Sub-CPMK 1: Mampu menjelaskan konsep dasar struktur data, array, fungsi, dan representasi data untuk pemecahan masalah komputasional (C2-C3).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,Sub-CPMK 2: Mampu menerapkan dan menganalisis algoritme pencarian linier dan biner berdasarkan karakteristik data dan efisiensinya (C3-C4).,struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,Sub-CPMK 2: Mampu menerapkan dan membandingkan algoritme pengurutan untuk menentukan metode yang sesuai dengan karakteristik data (C3-C4).,struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,Sub-CPMK 3: Mampu membangun dan memanipulasi linked list menggunakan struct dan pointer serta menganalisis operasi dasarnya (C3-C4).,struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,Sub-CPMK 4: Mampu menerapkan Stack dan Queue berbasis array maupun linked list untuk menyelesaikan kasus komputasional dan membandingkan implementasinya (C3-C5).,struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,Sub-CPMK 5: Mampu menerapkan doubly linked list dan Tree serta mengevaluasi kesesuaiannya untuk pengelolaan data (C3-C5).,struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,"Sub-CPMK 6: Mampu merepresentasikan Graph dan menerapkan BFS serta DFS, kemudian menganalisis hasil traversal dan efisiensi implementasinya (C3-C5).",struktur_data_usu.pdf
+struktur-data,Universitas Sumatera Utara,SUB-CPMK,"Sub-CPMK 7: Mampu mengintegrasikan struktur data linier dan nonlinier dalam proyek, mendokumentasikan, mempresentasikan, dan mempertanggungjawabkan solusi secara ilmiah dan kolaboratif (C4-C6).",struktur_data_usu.pdf

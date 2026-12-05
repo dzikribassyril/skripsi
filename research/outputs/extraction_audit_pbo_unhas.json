@@ -1,0 +1,140 @@
+{
+  "document": "pbo_unhas.pdf",
+  "model": "skripsi",
+  "parser_report": {
+    "file": "pbo_unhas.pdf",
+    "format": "pdf",
+    "pages": 5,
+    "text_blocks": 0,
+    "table_cells": 199,
+    "tables": 5,
+    "pages_without_text": 0,
+    "status": "ok",
+    "warnings": []
+  },
+  "rule_counts": {
+    "Bahan Kajian": 3,
+    "CPMK": 3,
+    "Identitas": 6,
+    "Metode Pembelajaran": 3,
+    "Sub-CPMK": 8
+  },
+  "model_counts": {
+    "CPMK": 3,
+    "Sub-CPMK": 4,
+    "Identitas": 1,
+    "Bahan Kajian": 1
+  },
+  "model_verified_quote_count": 9,
+  "model_candidate_count": 9,
+  "model_sample": [
+    {
+      "block_id": "29",
+      "component": "CPMK",
+      "quote": "CPMK-1.1 : Mahasiswa mampu menerapkan dan menganalisis konsep dasar pemrograman berorientasi objek sebagai landasan abstraksi dan penyelesaian permasalahan komputasi."
+    },
+    {
+      "block_id": "31",
+      "component": "CPMK",
+      "quote": "CPMK-4.1 : Mahasiswa mampu menganalisis dan mengevaluasi desain perangkat lunak berorientasi objek menggunakan prinsip dan metode pengembangan perangkat lunak."
+    },
+    {
+      "block_id": "33",
+      "component": "CPMK",
+      "quote": "CPMK-6.1 : Mahasiswa mampu bekerja secara efektif dalam tim pengembangan perangkat lunak berorientasi objek dengan menjalankan peran sebagai anggota maupun pemimpin, serta bertanggung jawab atas pengembangan komponen front-end dan/atau back-end dalam proyek tim ."
+    },
+    {
+      "block_id": "36",
+      "component": "Sub-CPMK",
+      "quote": "SUB-CPMK-1.1.1: Mahasiswa mampu menerapkan dan menganalisis konsep dasar pemrograman berorientasi objek yang meliputi class, object, encapsulation, inheritance, dan polymorphism dalam penyusunan solusi permasalahan komputasi terstruktur secara tepat. (IK 1.1)"
+    },
+    {
+      "block_id": "37",
+      "component": "Sub-CPMK",
+      "quote": "SUB-CPMK-1.1.2: Mahasiswa mampu memodelkan sistem berorientasi objek menggunakan Unified Modeling Language (UML) (IK 1.3)"
+    },
+    {
+      "block_id": "39",
+      "component": "Sub-CPMK",
+      "quote": "SUB-CPMK-4.1.1: Mahasiswa mampu merancang struktur perangkat lunak dengan menerapkan prinsip SOLID dan common class untuk menghasilkan desain yang modular dan berkelanjutan. (IK 4.1) SUB-CPMK-4.1.2: Mahasiswa mampu memverifikasi kualitas perangkat lunak melalui testing, debugging, unit testing, dan automation . (IK 4.3)"
+    },
+    {
+      "block_id": "40",
+      "component": "Sub-CPMK",
+      "quote": "SUB-CPMK-6.1.1: Mahasiswa mampu berkolaborasi dalam tim untuk mengintegrasikan komponen front-end dan back-end serta mengevaluasi kinerja kolaboratif dalam proyek pemrograman berorientasi objek. (IK 6.1)"
+    },
+    {
+      "block_id": "104",
+      "component": "Identitas",
+      "quote": "Mata kuliah ini mempelajari konsep-konsep dasar pada object oriented programming (OOP), seperti class – object, encapsulation, inheritance, polymorphism, interface, abstract class. Mahasiswa akan mempelajari bagaimana membangun program aplikasi dengan konsep pemrograman berorientasi objek, Secara spesifik konsep-konsep tersebut akan dipelajari dengan bantuan bahasa pemrograman Java. Metode Pembelajaran bauran, teori dan praktik."
+    },
+    {
+      "block_id": "106",
+      "component": "Bahan Kajian",
+      "quote": "1. Pengenalan pemrograman berorientasi obyek 2. Dasar pemrograman java 3. Konsep pemrograman berorientasi obyek (class, obyek, encapsulation, inheritance, polymorphism) 4. Unified Modeling Language (UML) 5. Common class 6. Testing, Debugging, Unit Testing, Automation 7. Studi kasus"
+    }
+  ],
+  "rule_parent_audit": {
+    "subs_total": 8,
+    "code_based_parent_matches": 7,
+    "examples": [
+      {
+        "sub_code": "SUB-CPMK-1.1.1",
+        "parent_candidate": "CPMK-1.1",
+        "source_page": 1,
+        "rule": "inline_code",
+        "text": "Mahasiswa mampu menerapkan dan menganalisis konsep dasar pemrograman berorientasi objek yang meliputi class, object, encapsulation, inheritance, dan polymorphism dalam penyusunan solusi permasalahan komputasi terstruktur secara tepat. (IK 1.1)"
+      },
+      {
+        "sub_code": "SUB-CPMK-1.1.2",
+        "parent_candidate": "CPMK-1.1",
+        "source_page": 2,
+        "rule": "inline_code",
+        "text": "Mahasiswa mampu memodelkan sistem berorientasi objek menggunakan Unified Modeling Language (UML) (IK 1.3)"
+      },
+      {
+        "sub_code": "SUB-CPMK-4.1.1",
+        "parent_candidate": "CPMK-4.1",
+        "source_page": 2,
+        "rule": "inline_code",
+        "text": "Mahasiswa mampu merancang struktur perangkat lunak dengan menerapkan prinsip SOLID dan common class untuk menghasilkan desain yang modular dan berkelanjutan. (IK 4.1)"
+      },
+      {
+        "sub_code": "SUB-CPMK-4.1.2",
+        "parent_candidate": "CPMK-4.1",
+        "source_page": 2,
+        "rule": "inline_code",
+        "text": "Mahasiswa mampu memverifikasi kualitas perangkat lunak melalui testing, debugging, unit testing, dan automation . (IK 4.3)"
+      },
+      {
+        "sub_code": "SUB-CPMK-6.1.1",
+        "parent_candidate": "CPMK-6.1",
+        "source_page": 2,
+        "rule": "inline_code",
+        "text": "Mahasiswa mampu berkolaborasi dalam tim untuk mengintegrasikan komponen front-end dan back-end serta mengevaluasi kinerja kolaboratif dalam proyek pemrograman berorientasi objek. (IK 6.1)"
+      },
+      {
+        "sub_code": "Sub-CPMK 1",
+        "parent_candidate": null,
+        "source_page": 3,
+        "rule": "weekly_table",
+        "text": "2"
+      },
+      {
+        "sub_code": "Sub -CPMK- 1.1.1",
+        "parent_candidate": "CPMK-1.1",
+        "source_page": 3,
+        "rule": "weekly_table",
+        "text": "Mahasiswa memperoleh konsep dasar pemrograman berorientasi obyek yaitu class, object, encapsulation, inheritance, dan polymorphism"
+      },
+      {
+        "sub_code": "Sub-CPMK 4.1.1",
+        "parent_candidate": "CPMK-4.1",
+        "source_page": 5,
+        "rule": "code_pair",
+        "text": "common class (Generics,Exception, input/output stream, Datetime, Casting)"
+      }
+    ]
+  },
+  "model_relationships": "not requested by current extraction_candidates contract"
+}

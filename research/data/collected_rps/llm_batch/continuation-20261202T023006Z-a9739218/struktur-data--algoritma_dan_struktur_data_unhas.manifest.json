@@ -1,0 +1,28 @@
+{
+  "file": "grouped/struktur-data/algoritma_dan_struktur_data_unhas.pdf",
+  "sha256": "458c857e2fc3db09aab4fb2c6b832719078b7ccc431c03f52f92a3b785ec01d8",
+  "source_url": null,
+  "provenance": "unknown",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261202T023006Z-a9739218\\struktur-data--algoritma_dan_struktur_data_unhas.json",
+  "candidate_count": 12,
+  "chunk_status": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "TimeoutError: timed out",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

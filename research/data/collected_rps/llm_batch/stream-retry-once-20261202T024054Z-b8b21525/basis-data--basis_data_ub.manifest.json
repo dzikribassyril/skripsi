@@ -1,0 +1,31 @@
+{
+  "file": "grouped/basis-data/basis_data_ub.pdf",
+  "sha256": "05266386b778723121fce361e47dd29140f137ab694a74b4fd5083afb5944ce4",
+  "source_url": "https://statistika.ub.ac.id/wp-content/uploads/2024/01/RPS-OBE-Basis-Data.pdf",
+  "provenance": "known_url",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\basis-data--basis_data_ub.json",
+  "status": "partial_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 13,
+  "error": null,
+  "chunks": [
+    {
+      "status": "failed",
+      "error": "ValueError: model response was incomplete",
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ]
+}

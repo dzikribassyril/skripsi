@@ -1,0 +1,31 @@
+{
+  "file": "grouped/ai/kecerdasan_buatan_unesa.pdf",
+  "sha256": "2e95e81a4344d50026d6012a56b2c8e13ca3c28956c20541fc1e1a51c38618b7",
+  "source_url": null,
+  "provenance": "unknown",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\ai--kecerdasan_buatan_unesa.json",
+  "status": "partial_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 15,
+  "error": null,
+  "chunks": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Extra data: line 26 column 1 (char 6979)",
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ]
+}

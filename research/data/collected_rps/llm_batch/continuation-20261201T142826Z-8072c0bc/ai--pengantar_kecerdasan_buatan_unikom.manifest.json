@@ -1,0 +1,13 @@
+{
+  "file": "grouped/ai/pengantar_kecerdasan_buatan_unikom.pdf",
+  "sha256": "f3fd24cc48785d4a14cc888a40ccc6040b95a251676801779057e002ca78c38b",
+  "source_url": "https://repository.unikom.ac.id/51404/1/TK36301_Pengantar%20Kecerdasan%20Buatan.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "draft_requires_manual_review"
+  ],
+  "status": "previously_completed",
+  "note": "Prior draft still requires manual review"
+}

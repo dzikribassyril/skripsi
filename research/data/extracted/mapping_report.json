@@ -1,0 +1,1237 @@
+{
+ "summary": {
+  "files": 13,
+  "components": 501,
+  "per_file": {
+   "ai_gunadarma.pdf": {
+    "Bahan Kajian": 22,
+    "CPMK": 7,
+    "Identitas": 7,
+    "Metode Pembelajaran": 13,
+    "Pertemuan": 13,
+    "Sub-CPMK": 20
+   },
+   "ai_unesa.pdf": {
+    "Bahan Kajian": 40,
+    "CPMK": 7,
+    "Identitas": 2,
+    "Metode Pembelajaran": 11,
+    "Pertemuan": 16,
+    "Sub-CPMK": 14
+   },
+   "bd_telkom.pdf": {
+    "Bahan Kajian": 3,
+    "CPMK": 3,
+    "Identitas": 7,
+    "Metode Pembelajaran": 2,
+    "Pertemuan": 3,
+    "Sub-CPMK": 13
+   },
+   "bd_unima.pdf": {
+    "Bahan Kajian": 15,
+    "CPMK": 6,
+    "Identitas": 5,
+    "Metode Pembelajaran": 15,
+    "Pertemuan": 16,
+    "Sub-CPMK": 22
+   },
+   "jk_telkom.pdf": {
+    "Bahan Kajian": 7,
+    "CPMK": 3,
+    "Identitas": 7,
+    "Metode Pembelajaran": 3,
+    "Pertemuan": 2,
+    "Sub-CPMK": 13
+   },
+   "jk_unhas.pdf": {
+    "Bahan Kajian": 7,
+    "CPMK": 3,
+    "Identitas": 6,
+    "Metode Pembelajaran": 8,
+    "Pertemuan": 7,
+    "Sub-CPMK": 14
+   },
+   "pbo_darmajaya.pdf": {
+    "Identitas": 2
+   },
+   "pbo_polmed.pdf": {
+    "Bahan Kajian": 13,
+    "CPMK": 5,
+    "Identitas": 6,
+    "Metode Pembelajaran": 4,
+    "Pertemuan": 2,
+    "Sub-CPMK": 2
+   },
+   "pbo_uma.pdf": {
+    "Bahan Kajian": 11,
+    "CPMK": 9,
+    "Identitas": 6,
+    "Metode Pembelajaran": 11,
+    "Pertemuan": 12,
+    "Sub-CPMK": 22
+   },
+   "pbo_unesa.pdf": {
+    "CPMK": 4,
+    "Identitas": 1,
+    "Pertemuan": 3,
+    "Sub-CPMK": 4
+   },
+   "pbo_unhas.pdf": {
+    "Bahan Kajian": 3,
+    "CPMK": 3,
+    "Identitas": 6,
+    "Metode Pembelajaran": 3,
+    "Pertemuan": 3,
+    "Sub-CPMK": 8
+   },
+   "sd_gunadarma.pdf": {
+    "Bahan Kajian": 16,
+    "CPMK": 4,
+    "Identitas": 7,
+    "Metode Pembelajaran": 6,
+    "Pertemuan": 6,
+    "Sub-CPMK": 12
+   },
+   "sd_unhas.pdf": {
+    "Bahan Kajian": 1,
+    "CPMK": 6,
+    "Identitas": 6,
+    "Pertemuan": 1,
+    "Sub-CPMK": 15
+   }
+  }
+ },
+ "evaluation": {
+  "catatan": "Kecocokan teks heuristik, bukan validasi manual; hasil bergantung ambang dan urutan pencocokan.",
+  "documents": 10,
+  "expected_items": 132,
+  "matched_items": 124,
+  "recall": 0.939,
+  "per_file": {
+   "pbo_unhas.pdf": {
+    "CPMK": {
+     "expected": 3,
+     "extracted": 3,
+     "matched": 3,
+     "recall": 1.0,
+     "precision": 1.0,
+     "details": [
+      {
+       "expected": "A - CPMK-1.1",
+       "text": "Mahasiswa mampu menerapkan dan menganalisis konsep dasar pemrograman berorientasi objek sebagai landasan abstraksi dan penyelesaian permasalahan komputasi.",
+       "matched_code": "CPMK-1.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - CPMK-4.1",
+       "text": "Mahasiswa mampu menganalisis dan mengevaluasi desain perangkat lunak berorientasi objek menggunakan prinsip dan metode pengembangan perangkat lunak.",
+       "matched_code": "CPMK-4.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - CPMK-6.1",
+       "text": "Mahasiswa mampu bekerja secara efektif dalam tim pengembangan perangkat lunak berorientasi objek dengan menjalankan peran sebagai anggota maupun pemimpin, serta bertanggung jawab atas pengembangan komponen front-end dan/atau back-end dalam proyek tim.",
+       "matched_code": "CPMK-6.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 5,
+     "extracted": 8,
+     "matched": 5,
+     "recall": 1.0,
+     "precision": 0.625,
+     "details": [
+      {
+       "expected": "A - SUB-1.1.1",
+       "text": "Mahasiswa mampu menerapkan dan menganalisis konsep dasar pemrograman berorientasi objek yang meliputi class, object, encapsulation, inheritance, dan polymorphism dalam penyusunan solusi permasalahan komputasi terstruktur secara tepat.",
+       "matched_code": "SUB-CPMK-1.1.1",
+       "score": 0.98,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-1.1.2",
+       "text": "Mahasiswa mampu memodelkan sistem berorientasi objek menggunakan Unified Modeling Language (UML).",
+       "matched_code": "SUB-CPMK-1.1.2",
+       "score": 0.95,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-4.1.1",
+       "text": "Mahasiswa mampu merancang struktur perangkat lunak dengan menerapkan prinsip SOLID dan common class untuk menghasilkan desain yang modular dan berkelanjutan.",
+       "matched_code": "SUB-CPMK-4.1.1",
+       "score": 0.97,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-4.1.2",
+       "text": "Mahasiswa mampu memverifikasi kualitas perangkat lunak melalui testing, debugging, unit testing, dan automation.",
+       "matched_code": "SUB-CPMK-4.1.2",
+       "score": 0.96,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-6.1.1",
+       "text": "Mahasiswa mampu berkolaborasi dalam tim untuk mengintegrasikan komponen front-end dan back-end serta mengevaluasi kinerja kolaboratif dalam proyek pemrograman berorientasi objek.",
+       "matched_code": "SUB-CPMK-6.1.1",
+       "score": 0.97,
+       "rule": "inline_code"
+      }
+     ]
+    }
+   },
+   "pbo_uma.pdf": {
+    "CPMK": {
+     "expected": 9,
+     "extracted": 9,
+     "matched": 9,
+     "recall": 1.0,
+     "precision": 1.0,
+     "details": [
+      {
+       "expected": "B - CPMK 1",
+       "text": "Mampu menjelaskan konsep pemrograman Berorientasi Objek.",
+       "matched_code": "CPMK 1",
+       "score": 1.0,
+       "rule": "numbered"
+      },
+      {
+       "expected": "B - CPMK 2",
+       "text": "Mampu menjelaskan Konsep Class dan Object Java.",
+       "matched_code": "CPMK 2",
+       "score": 0.75,
+       "rule": "numbered"
+      },
+      {
+       "expected": "B - CPMK 3",
+       "text": "Mampu menjelaskan dan menganalisa abstract data type pada Java.",
+       "matched_code": "CPMK 3",
+       "score": 1.0,
+       "rule": "numbered"
+      },
+      {
+       "expected": "B - CPMK 4",
+       "text": "Mampu menjelaskan konsep encapsulasi.",
+       "matched_code": "CPMK 4",
+       "score": 1.0,
+       "rule": "numbered"
+      },
+      {
+       "expected": "B - CPMK 5",
+       "text": "Mampu menjelaskan dan menganalisa Class diagram.",
+       "matched_code": "CPMK 5",
+       "score": 1.0,
+       "rule": "numbered"
+      },
+      {
+       "expected": "B - CPMK 6",
+       "text": "Mampu menjelaskan Inheritance & polymorphism.",
+       "matched_code": "CPMK 6",
+       "score": 1.0,
+       "rule": "numbered"
+      },
+      {
+       "expected": "B - CPMK 7",
+       "text": "Mampu menjelaskan Interface & abstract classes.",
+       "matched_code": "CPMK 7",
+       "score": 1.0,
+       "rule": "numbered"
+      },
+      {
+       "expected": "B - CPMK 8",
+       "text": "Mampu menjelaskan dan menganalisa Static & final method & variables.",
+       "matched_code": "CPMK 8",
+       "score": 1.0,
+       "rule": "numbered"
+      },
+      {
+       "expected": "B - CPMK 9",
+       "text": "Mampu menjelaskan dan menganalisa Exception handling dan Multithreading.",
+       "matched_code": "CPMK 9",
+       "score": 1.0,
+       "rule": "numbered"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 9,
+     "extracted": 22,
+     "matched": 9,
+     "recall": 1.0,
+     "precision": 0.409,
+     "details": [
+      {
+       "expected": "B - Sub-CPMK 1",
+       "text": "Mahasiswa mampu memahami Konsep OOP digunakan untuk penyelesaian masalah.",
+       "matched_code": "Sub-CPMK 1",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-CPMK 2",
+       "text": "Mahasiswa mampu menjelaskan perbedaan antara Class dan object, implementasi class dan object, method dalam bahasa Java serta tipe datanya.",
+       "matched_code": "Sub-CPMK 2",
+       "score": 0.74,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-CPMK 3",
+       "text": "Mahasiswa mampu menjelaskan konsep Enkapsulasi dan implementasinya dalam PBO.",
+       "matched_code": "Sub-CPMK 3",
+       "score": 0.8,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-CPMK 4",
+       "text": "Mahasiswa mampu menjelaskan Konsep Inheritance dalam PBO.",
+       "matched_code": "Sub-CPMK 5",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-CPMK 5",
+       "text": "Mahasiswa mampu menjelaskan Konsep Polymorphism dalam PBO.",
+       "matched_code": "Sub-CPMK 7",
+       "score": 0.75,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-CPMK 6",
+       "text": "Mahasiswa mampu menjelaskan Konsep Interface dan Abstract Class dalam PBO.",
+       "matched_code": "Sub-CPMK 8",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-CPMK 7",
+       "text": "Mahasiswa mampu menjelaskan dan mengimplementasikan Static & final method & variables.",
+       "matched_code": "Sub-CPMK 8",
+       "score": 0.62,
+       "rule": "mindmap"
+      },
+      {
+       "expected": "B - Sub-CPMK 8",
+       "text": "Mahasiswa mampu menjelaskan Exception Handling dan Class Exception Handling.",
+       "matched_code": "Sub-CPMK 10",
+       "score": 0.88,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-CPMK 9",
+       "text": "Mahasiswa mampu menjelaskan konsep Multithreading pada Java.",
+       "matched_code": "Sub-CPMK 11",
+       "score": 1.0,
+       "rule": "weekly_table"
+      }
+     ]
+    }
+   },
+   "bd_telkom.pdf": {
+    "CPMK": {
+     "expected": 3,
+     "extracted": 3,
+     "matched": 3,
+     "recall": 1.0,
+     "precision": 1.0,
+     "details": [
+      {
+       "expected": "A - M1",
+       "text": "Mahasiswa mampu memodelkan data dan informasi dalam bentuk diagram konsep dan diagram fisik serta menerapkannya ke dalam basis data dalam suatu DBMS, baik secara individual maupun kerjasama tim.",
+       "matched_code": "M1",
+       "score": 0.96,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - M2",
+       "text": "Mahasiswa mampu menerapkan konsep aljabar relasional, DDL, dan DML untuk mengelola data dan informasi dalam basis data.",
+       "matched_code": "M2",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - M3",
+       "text": "Mahasiswa mampu membuat aplikasi basis data untuk memanipulasi data dalam basis data.",
+       "matched_code": "M3",
+       "score": 1.0,
+       "rule": "inline_code"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 10,
+     "extracted": 13,
+     "matched": 10,
+     "recall": 1.0,
+     "precision": 0.769,
+     "details": [
+      {
+       "expected": "A - L1",
+       "text": "Memahami konsep basis data dan DBMS.",
+       "matched_code": "L1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - L2",
+       "text": "Memodelkan data dalam bentuk diagram.",
+       "matched_code": "L2",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - L3",
+       "text": "Memodelkan data dalam bentuk diagram fisik dan menerapkan ke dalam DBMS.",
+       "matched_code": "L3",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - L4",
+       "text": "Menerapkan konsep operasi aljabar relasional ke dalam database.",
+       "matched_code": "L4",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - L5",
+       "text": "Melakukan normalisasi data.",
+       "matched_code": "L5",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - L6",
+       "text": "Menerapkan DDL dan DML dalam basis data.",
+       "matched_code": "L6",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - L7",
+       "text": "Menerapkan SQL Query (Nested Query) dan View.",
+       "matched_code": "L7",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - L8",
+       "text": "Menerapkan SQL Programming pada basis data.",
+       "matched_code": "L8",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - L9",
+       "text": "Menerapkan fungsi-fungsi SQL pada basis data.",
+       "matched_code": "L9",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - L10",
+       "text": "Merancang dan membuat aplikasi menggunakan basis data.",
+       "matched_code": "L10",
+       "score": 1.0,
+       "rule": "inline_code"
+      }
+     ]
+    }
+   },
+   "bd_unima.pdf": {
+    "CPMK": {
+     "expected": 5,
+     "extracted": 6,
+     "matched": 5,
+     "recall": 1.0,
+     "precision": 0.833,
+     "details": [
+      {
+       "expected": "B - CPMK-1",
+       "text": "Menjelaskan konsep pemrograman basis data dan peranannya dalam sistem informasi.",
+       "matched_code": "CPMK-1",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - CPMK-2",
+       "text": "Menerapkan sintaks SQL dasar dan lanjutan untuk pengolahan data.",
+       "matched_code": "CPMK-2",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - CPMK-3",
+       "text": "Menggunakan pemrograman prosedural dalam RDBMS (misalnya PL/SQL).",
+       "matched_code": "CPMK-3",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - CPMK-4",
+       "text": "Membangun aplikasi CRUD sederhana dengan koneksi database.",
+       "matched_code": "CPMK-4",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - CPMK-5",
+       "text": "Menyusun solusi berbasis proyek database terintegrasi dengan antarmuka.",
+       "matched_code": "CPMK-5",
+       "score": 1.0,
+       "rule": "code_pair"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 7,
+     "extracted": 22,
+     "matched": 7,
+     "recall": 1.0,
+     "precision": 0.318,
+     "details": [
+      {
+       "expected": "B - Sub-CPMK-1",
+       "text": "Menyebutkan pengertian dan tujuan database programming.",
+       "matched_code": "Sub-CPMK-1",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - Sub-CPMK-2",
+       "text": "Menjelaskan dan menerapkan query SQL dasar.",
+       "matched_code": "Sub-CPMK-2",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - Sub-CPMK-3",
+       "text": "Menggunakan SQL lanjutan seperti JOIN dan nested query.",
+       "matched_code": "Sub-CPMK-3",
+       "score": 0.88,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - Sub-CPMK-4",
+       "text": "Menerapkan prosedur, fungsi, dan trigger di dalam database.",
+       "matched_code": "Sub-CPMK-4",
+       "score": 0.88,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - Sub-CPMK-5",
+       "text": "Menghubungkan database dengan aplikasi menggunakan bahasa pemrograman.",
+       "matched_code": "Sub-CPMK-5",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - Sub-CPMK-6",
+       "text": "Merancang dan mengimplementasikan aplikasi berbasis database secara tim.",
+       "matched_code": "Sub-CPMK-6",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - Sub-CPMK-7",
+       "text": "Mengevaluasi dan mendemonstrasikan proyek database.",
+       "matched_code": "Sub-CPMK-7",
+       "score": 0.94,
+       "rule": "code_pair"
+      }
+     ]
+    }
+   },
+   "jk_unhas.pdf": {
+    "CPMK": {
+     "expected": 3,
+     "extracted": 3,
+     "matched": 3,
+     "recall": 1.0,
+     "precision": 1.0,
+     "details": [
+      {
+       "expected": "A - CPMK-1.1",
+       "text": "Mahasiswa mampu menjelaskan pengetahuan dasar jaringan komputer.",
+       "matched_code": "CPMK-1.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - CPMK-4.1",
+       "text": "Mahasiswa mampu mengevaluasi jaringan komputer dan peranannya dalam kehidupan manusia.",
+       "matched_code": "CPMK-4.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - CPMK-7.1",
+       "text": "Mahasiswa mampu mengutarakan ide dan menghasilkan solusi berbasis jaringan komputer.",
+       "matched_code": "CPMK-7.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 5,
+     "extracted": 14,
+     "matched": 4,
+     "recall": 0.8,
+     "precision": 0.286,
+     "details": [
+      {
+       "expected": "A - SUB-1.1.1",
+       "text": "Mahasiswa mampu mengaplikasikan konsep dan pengetahuan dasar jaringan komputer.",
+       "matched_code": "SUB-CPMK-1.1.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-1.1.2",
+       "text": "Mahasiswa mampu mengaplikasikan komponen pembentuk jaringan komputer serta menjelaskan kegunaannya dalam kehidupan sehari-hari.",
+       "matched_code": "SUB-CPMK-1.1.2",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-4.1.1",
+       "text": "Mahasiswa mampu mendesain model referensi OSI dan TCP/IP serta mengevaluasi peranan setiap lapisan (application, transport, network, data link, dan physical) pada jaringan komputer.",
+       "matched_code": "SUB-CPMK-4.1.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-4.1.2",
+       "text": "Mahasiswa mampu mendesain konsep switching dan routing serta perannya dalam proses komunikasi data pada jaringan komputer.",
+       "matched_code": "SUB-CPMK-4.1.2",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - SUB-7.1.1",
+       "text": "Mahasiswa mampu mengutarakan ide dan merancang solusi jaringan komputer secara efektif baik lisan maupun tulisan.",
+       "matched_code": null,
+       "score": 0.41,
+       "rule": null
+      }
+     ]
+    }
+   },
+   "jk_telkom.pdf": {
+    "CPMK": {
+     "expected": 3,
+     "extracted": 3,
+     "matched": 3,
+     "recall": 1.0,
+     "precision": 1.0,
+     "details": [
+      {
+       "expected": "B - M1",
+       "text": "Menganalisis konsep dasar jaringan komputer dalam transmisi data.",
+       "matched_code": "M1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - M2",
+       "text": "Merancang jaringan komputer yang aman.",
+       "matched_code": "M2",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - M3",
+       "text": "Mengelola manajemen jaringan komputer secara mandiri.",
+       "matched_code": "M3",
+       "score": 1.0,
+       "rule": "inline_code"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 11,
+     "extracted": 13,
+     "matched": 11,
+     "recall": 1.0,
+     "precision": 0.846,
+     "details": [
+      {
+       "expected": "B - L1",
+       "text": "Menjelaskan konsep dasar jaringan komputer dan internet.",
+       "matched_code": "Sub-CPMK 1",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - L2",
+       "text": "Menjelaskan perangkat keras dan perangkat lunak jaringan.",
+       "matched_code": "L2",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - L3",
+       "text": "Menguraikan Layer Aplikasi dalam protokol jaringan komputer.",
+       "matched_code": "L3",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - L4",
+       "text": "Menguraikan Layer Transport dalam protokol jaringan komputer.",
+       "matched_code": "L4",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - L5",
+       "text": "Menguraikan Layer Network dalam protokol jaringan komputer.",
+       "matched_code": "L5",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - L6",
+       "text": "Menguraikan Layer Datalink dalam protokol jaringan komputer.",
+       "matched_code": "L6",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - L7",
+       "text": "Merancang jaringan komputer.",
+       "matched_code": "L7",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - L8",
+       "text": "Menerapkan subnetting dan routing pada jaringan komputer.",
+       "matched_code": "L8",
+       "score": 0.75,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - L9",
+       "text": "Menganalisis konsep manajemen pada jaringan komputer.",
+       "matched_code": "L9",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - L10",
+       "text": "Menerapkan keamanan pada jaringan komputer.",
+       "matched_code": "L10",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - L11",
+       "text": "Menjelaskan pengiriman data pada jaringan komputer.",
+       "matched_code": "L11",
+       "score": 1.0,
+       "rule": "inline_code"
+      }
+     ]
+    }
+   },
+   "sd_unhas.pdf": {
+    "CPMK": {
+     "expected": 4,
+     "extracted": 6,
+     "matched": 4,
+     "recall": 1.0,
+     "precision": 0.667,
+     "details": [
+      {
+       "expected": "A - CPMK-1.1",
+       "text": "Mahasiswa mampu memahami dan mengimplementasikan teori, konsep, dan prinsip dasar algoritma serta struktur data dalam penyelesaian permasalahan komputasi.",
+       "matched_code": "CPMK-1.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - CPMK-3.1",
+       "text": "Mahasiswa mampu mengaplikasikan konsep algoritma untuk menganalisis dan menyelesaikan permasalahan komputasi melalui perancangan algoritma iteratif dan rekursif.",
+       "matched_code": "CPMK-3.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - CPMK-4.1",
+       "text": "Mahasiswa mampu mendesain, mengimplementasikan, dan mengevaluasi algoritma serta struktur data secara efektif dengan mempertimbangkan efisiensi dan kompleksitas.",
+       "matched_code": "CPMK-4.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - CPMK-7.1",
+       "text": "Mahasiswa mampu menerapkan prosedur logis dan sistematis dalam penggunaan struktur data serta mengkomunikasikan solusi algoritmik secara jelas dan meyakinkan.",
+       "matched_code": "CPMK-7.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 8,
+     "extracted": 15,
+     "matched": 8,
+     "recall": 1.0,
+     "precision": 0.533,
+     "details": [
+      {
+       "expected": "A - SUB-1.1.1",
+       "text": "Mahasiswa mampu menjelaskan konsep dasar algoritma, struktur data, dan karakteristik algoritma yang baik.",
+       "matched_code": "SUB-CPMK 1.1.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-1.1.2",
+       "text": "Mahasiswa mampu menuliskan algoritma dalam bentuk pseudocode serta menjelaskan konsep kompleksitas algoritma menggunakan notasi Big-O.",
+       "matched_code": "SUB-CPMK 1.1.2",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-3.1.1",
+       "text": "Mahasiswa mampu mengimplementasikan algoritma matematika iteratif dan rekursif untuk menyelesaikan permasalahan komputasi.",
+       "matched_code": "SUB-CPMK 3.1.1",
+       "score": 0.92,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-3.1.2",
+       "text": "Mahasiswa mampu mengimplementasikan dan membandingkan algoritma sorting iteratif dan rekursif berdasarkan kompleksitas waktu.",
+       "matched_code": "SUB-CPMK-3.1.2",
+       "score": 0.88,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-4.1.1",
+       "text": "Mahasiswa mampu mengimplementasikan struktur data linear.",
+       "matched_code": "SUB-CPMK-4.1.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-4.1.2",
+       "text": "Mahasiswa mampu mengimplementasikan struktur data non-linear.",
+       "matched_code": "SUB-CPMK-4.1.2",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-7.1.1",
+       "text": "Mahasiswa mampu menjelaskan hasil desain dari project dengan menggunakan standar komunikasi komputasi.",
+       "matched_code": "SUB-CPMK-7.1.1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "A - SUB-7.1.2",
+       "text": "Mahasiswa mampu mengkomunikasikan hasil project secara efektif baik lisan maupun tulisan.",
+       "matched_code": "SUB-CPMK-7.1.2",
+       "score": 0.85,
+       "rule": "inline_code"
+      }
+     ]
+    }
+   },
+   "sd_gunadarma.pdf": {
+    "CPMK": {
+     "expected": 3,
+     "extracted": 4,
+     "matched": 3,
+     "recall": 1.0,
+     "precision": 0.75,
+     "details": [
+      {
+       "expected": "B - CPMK 1.2",
+       "text": "Kemampuan menerapkan pemikiran logis, kritis, sistematis, dan inovatif.",
+       "matched_code": "CPMK 1.2",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - CPMK 5.2",
+       "text": "Kemampuan mengimplementasikan algoritma dengan bahasa pemrograman dan teknologi Informatika.",
+       "matched_code": "CPMK 5.2",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "B - CPMK 8.2",
+       "text": "Kemampuan membangun aplikasi perangkat lunak untuk pengorganisasian data dan penjaminan keamanan akses data.",
+       "matched_code": "CPMK 8.2",
+       "score": 1.0,
+       "rule": "code_pair"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 10,
+     "extracted": 12,
+     "matched": 4,
+     "recall": 0.4,
+     "precision": 0.333,
+     "details": [
+      {
+       "expected": "B - Sub-1",
+       "text": "Mahasiswa dapat memahami, mengerti, menjelaskan dan mendefinisikan tentang filosofi Struktur Data.",
+       "matched_code": "Sub-CPMK 1",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-2",
+       "text": "Mahasiswa mampu memahami dan menjelaskan jenis-jenis data dan contohnya dengan tepat dan benar.",
+       "matched_code": "Sub-CPMK 2",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-3",
+       "text": "Mahasiswa mampu menjabarkan Array dan record serta dapat mendeklarasikannya ke dalam bahasa pemrograman.",
+       "matched_code": null,
+       "score": 0.21,
+       "rule": null
+      },
+      {
+       "expected": "B - Sub-4",
+       "text": "Mahasiswa mampu menjelaskan dan mengerti apa yang dimaksud dengan stack dan aplikasinya.",
+       "matched_code": null,
+       "score": 0.14,
+       "rule": null
+      },
+      {
+       "expected": "B - Sub-5",
+       "text": "Mahasiswa mampu menjabarkan cara kerja queue dan menerapkannya ke dalam aplikasinya.",
+       "matched_code": null,
+       "score": 0.15,
+       "rule": null
+      },
+      {
+       "expected": "B - Sub-6",
+       "text": "Mahasiswa mampu menjelaskan dan mengetahui cara kerja linklist dan aplikasinya.",
+       "matched_code": "Sub-CPMK 4",
+       "score": 0.91,
+       "rule": "mindmap"
+      },
+      {
+       "expected": "B - Sub-7",
+       "text": "Mahasiswa mampu menjelaskan jenis-jenis tree dan penyelesaiannya.",
+       "matched_code": null,
+       "score": 0.11,
+       "rule": null
+      },
+      {
+       "expected": "B - Sub-8",
+       "text": "Mahasiswa mampu menjelaskan dan mengetahui macam-macam graph dan penerapannya.",
+       "matched_code": "Sub-CPMK 3",
+       "score": 0.92,
+       "rule": "mindmap"
+      },
+      {
+       "expected": "B - Sub-9",
+       "text": "Mahasiswa mampu menjelaskan dan membandingkan berbagai jenis sort dan mengukur kinerjanya menggunakan Big-Oh.",
+       "matched_code": null,
+       "score": 0.09,
+       "rule": null
+      },
+      {
+       "expected": "B - Sub-10",
+       "text": "Mahasiswa mampu memahami sistem pencarian data.",
+       "matched_code": null,
+       "score": 0.07,
+       "rule": null
+      }
+     ]
+    }
+   },
+   "ai_gunadarma.pdf": {
+    "CPMK": {
+     "expected": 2,
+     "extracted": 7,
+     "matched": 2,
+     "recall": 1.0,
+     "precision": 0.286,
+     "details": [
+      {
+       "expected": "A - CPMK 9.1",
+       "text": "Kemampuan menunjukkan kinerja mandiri, bermutu, terukur mencakup kecerdasan buatan dan fuzzy logic.",
+       "matched_code": "CPMK 9.1",
+       "score": 1.0,
+       "rule": "code_pair"
+      },
+      {
+       "expected": "A - CPMK 9.2",
+       "text": "Kemampuan memahami konsep sistem cerdas yang mencakup machine learning, deep learning dan data analyst.",
+       "matched_code": "CPMK 9.2",
+       "score": 1.0,
+       "rule": "code_pair"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 13,
+     "extracted": 20,
+     "matched": 12,
+     "recall": 0.923,
+     "precision": 0.6,
+     "details": [
+      {
+       "expected": "A - Sub-1",
+       "text": "Mahasiswa mampu memahami dan menjelaskan Konsep Dasar Kecerdasan Buatan (Artificial Intelligence atau AI).",
+       "matched_code": "Sub-CPMK 1",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-2",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Masalah dan Penyelesaian Masalah.",
+       "matched_code": "Sub-CPMK 2",
+       "score": 0.78,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-3",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Teknik Pencarian Buta (Blind Search).",
+       "matched_code": "Sub-CPMK 3",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-4",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Teknik Pencarian Terinformasi (Heuristic).",
+       "matched_code": "Sub-CPMK 5",
+       "score": 0.94,
+       "rule": "mindmap"
+      },
+      {
+       "expected": "A - Sub-5",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Pengetahuan dan Penalaran: Logika.",
+       "matched_code": "Sub-CPMK 5",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-6",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Pengetahuan dan Penalaran: Logika Orde Pertama.",
+       "matched_code": "Sub-CPMK 6",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-7",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Representasi Pengetahuan.",
+       "matched_code": "Sub-CPMK 7",
+       "score": 0.75,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-8",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Penalaran Ketidakpastian.",
+       "matched_code": "Sub-CPMK 8",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-9",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Pembelajaran (Learning).",
+       "matched_code": "Sub-CPMK 9",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-10",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Game berbasis AI.",
+       "matched_code": "Sub-CPMK 10",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-11",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Teknik Pembangunan Game AI.",
+       "matched_code": "Sub-CPMK 2",
+       "score": 0.92,
+       "rule": "mindmap"
+      },
+      {
+       "expected": "A - Sub-12",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep perancangan Game AI.",
+       "matched_code": "Sub-CPMK 13",
+       "score": 0.73,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "A - Sub-13",
+       "text": "Mahasiswa mampu memahami dan menjelaskan konsep Genre Game berbasis AI.",
+       "matched_code": null,
+       "score": 0.5,
+       "rule": null
+      }
+     ]
+    }
+   },
+   "ai_unesa.pdf": {
+    "CPMK": {
+     "expected": 5,
+     "extracted": 7,
+     "matched": 5,
+     "recall": 1.0,
+     "precision": 0.714,
+     "details": [
+      {
+       "expected": "B - CPMK-1",
+       "text": "Mampu menjelaskan konsep, algoritma, dan penerapan kecerdasan buatan.",
+       "matched_code": "CPMK - 1",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - CPMK-2",
+       "text": "Mampu menjelaskan konsep, algoritma, dan penerapan machine learning.",
+       "matched_code": "CPMK - 2",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - CPMK-3",
+       "text": "Mampu menjelaskan konsep, algoritma, dan penerapan deep learning.",
+       "matched_code": "CPMK - 3",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - CPMK-4",
+       "text": "Mampu merumuskan pemilihan teknik kecerdasan buatan yang sesuai untuk menyelesaikan permasalahan serta menguasai penggunaan tool dan framework pengembangan AI.",
+       "matched_code": "CPMK - 4",
+       "score": 1.0,
+       "rule": "inline_code"
+      },
+      {
+       "expected": "B - CPMK-5",
+       "text": "Mampu merancang dan membangun sistem kecerdasan buatan, machine learning, dan deep learning untuk menyelesaikan permasalahan nyata.",
+       "matched_code": "CPMK - 5",
+       "score": 1.0,
+       "rule": "inline_code"
+      }
+     ]
+    },
+    "Sub-CPMK": {
+     "expected": 14,
+     "extracted": 14,
+     "matched": 14,
+     "recall": 1.0,
+     "precision": 1.0,
+     "details": [
+      {
+       "expected": "B - Sub-1",
+       "text": "Mampu memahami dan menjelaskan sejarah dan definisi kecerdasan buatan dan konsep dasar AI.",
+       "matched_code": "Sub-CPMK 1",
+       "score": 0.83,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-2",
+       "text": "Mampu menjelaskan berbagai jenis algoritma yang digunakan dalam kecerdasan buatan, termasuk algoritma pencarian, optimasi dan logika fuzzy.",
+       "matched_code": "Sub-CPMK 2",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-3",
+       "text": "Mampu memahami dan mengidentifikasi serta menjelaskan berbagai aplikasi kecerdasan buatan dalam berbagai industri seperti kesehatan, keuangan dan teknologi.",
+       "matched_code": "Sub-CPMK 3",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-4",
+       "text": "Mampu memahami konsep dasar machine learning.",
+       "matched_code": "Sub-CPMK 4",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-5",
+       "text": "Mampu memahami dan menjelaskan algoritma dasar machine learning.",
+       "matched_code": "Sub-CPMK 5",
+       "score": 0.78,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-6",
+       "text": "Mampu memahami dan menjelaskan bagaimana cara machine learning diterapkan dalam berbagai kasus.",
+       "matched_code": "Sub-CPMK 6",
+       "score": 0.85,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-7",
+       "text": "Mampu memahami dan menjelaskan konsep dasar deep learning termasuk neural network dan backpropagation.",
+       "matched_code": "Sub-CPMK 7",
+       "score": 0.92,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-8",
+       "text": "Mampu memahami dan menjelaskan berbagai jenis algoritma deep learning.",
+       "matched_code": "Sub-CPMK 8",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-9",
+       "text": "Mampu memahami dan menjelaskan aplikasi deep learning dalam pengenalan gambar, pemrosesan bahasa alami, dan pengenalan suara.",
+       "matched_code": "Sub-CPMK 9",
+       "score": 1.0,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-10",
+       "text": "Mampu menganalisis masalah dan memilih teknik kecerdasan buatan yang tepat untuk menyelesaikannya.",
+       "matched_code": "Sub-CPMK 10",
+       "score": 0.85,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-11",
+       "text": "Mampu memahami dan menguasai penggunaan tool dan framework untuk pengembangan AI.",
+       "matched_code": "Sub-CPMK 11",
+       "score": 0.73,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-12",
+       "text": "Mampu memahami dan merancang sistem kecerdasan buatan sederhana untuk menyelesaikan masalah.",
+       "matched_code": "Sub-CPMK 12",
+       "score": 0.83,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-13",
+       "text": "Mampu merancang sistem machine learning untuk aplikasi prediksi dan klasifikasi.",
+       "matched_code": "Sub-CPMK 13",
+       "score": 0.67,
+       "rule": "weekly_table"
+      },
+      {
+       "expected": "B - Sub-14",
+       "text": "Mampu merancang sistem deep learning untuk aplikasi pengenalan gambar atau pemrosesan bahasa alami.",
+       "matched_code": "Sub-CPMK 14",
+       "score": 0.65,
+       "rule": "weekly_table"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

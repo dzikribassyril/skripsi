@@ -1,0 +1,31 @@
+{
+  "file": "grouped/pbo/pemrograman_berorientasi_objek_darmajaya.pdf",
+  "sha256": "eaf3647a70e24af517587e969556ebde79f45925bc8b1fd3ed6ccb6b5c658785",
+  "source_url": null,
+  "provenance": "unknown",
+  "previous_status": "interrupted",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\pbo--pemrograman_berorientasi_objek_darmajaya.json",
+  "status": "partial_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 0,
+  "error": null,
+  "chunks": [
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    }
+  ]
+}

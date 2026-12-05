@@ -1,0 +1,74 @@
+{
+  "status": "manual_transcription_pending_review",
+  "source": {
+    "file": "bd_telkom.pdf",
+    "text_companion": "data/raw/rps_web/txt2/bd_telkom.txt",
+    "pages": 6
+  },
+  "method": "Transkripsi berbasis teks pendamping lokal. Teks sumber dipertahankan. Tidak mengisi bagian yang hilang dengan dugaan.",
+  "canonical": {
+    "mata_kuliah": [
+      {
+        "id": "course-01",
+        "nama": "Perancangan Basis Data",
+        "universitas": "INSTITUT TEKNOLOGI TELKOM SURABAYA",
+        "program_studi": "PROGRAM STUDI REKAYASA PERANGKAT LUNAK",
+        "kode": "IFC21B4",
+        "sks": null,
+        "semester": 3,
+        "dokumen": {
+          "judul": "RENCANA PEMBELAJARAN SEMESTER",
+          "uri": "data/raw/rps_web/pdf/bd_telkom.pdf",
+          "tanggal": "1 Desember 2022",
+          "catatan": "Bobot sumber terpisah: T=3 dan P=1. Skema hanya menyediakan satu nilai SKS; tidak digabungkan atau ditafsirkan."
+        },
+        "cpmk": [
+          {
+            "id": "M1",
+            "teks": "Mahasiswa mampu memodelkan data dan informasi dalam bentuk diagram konsep dan diagaram fisik serta menerapkannya ke dalam basis data dalam suatu DBMS, baik secara individual maupun kerjasama tim (KU.2, KU.3,",
+            "sub_cpmk": [
+              {"id":"L1","teks":"Memahami konsep basis data dan DBMS","materi":["Konsep basis data dan DBMS","Perbedaan Data, Informasi dan Pengetahuan","Karakteristik yang membedakan pendekatan database dengan pendekatan tradisional dengan pemrograman dengan file data","Pengertian Basis Data","Jenis Basis Data","Manfaat Basis Data","Pengertian Basis Data no SQL","Jenis basis data no SQL","Pengertian DBMS","Jenis DBMS","Fungsi DBMS","Instalasi DBMS"],"metode":[]},
+              {"id":"L2","teks":"Memodelkan data dalam bentuk diagram","materi":["Pemodelan Data","Definisi Pemodelan Data","Manfaat Pemodelan Data","Jenis Pemodelan Data","Model Basis Data Hirarki","Model Basis Data Jaringan","Model Basis Data Relasi","Model Basis Data Object Oriented"],"metode":[]},
+              {"id":"L3","teks":"Memodelkan data dalam bentuk diagram fisik dan menerapkan ke dalam DBMS","materi":["Model Entity Relationship","Konsep pemodelan dan penggunaan notasi pemodelan (ERD , UML)","model data relasional","prinsip dasar model data relasional","konsep pemodelan dan notasi dari model data relasional","Langkah-langkah membuat ERD","Transformasi ER ke Skema Relasional","Pembuatan Database Relasional"],"metode":[]},
+              {"id":"L5","teks":"Melakukan normalisasi data","materi":["Normalisasi Data","Pengertian Normalisasi","Aturan-aturan normalisasi","Bentuk-bentuk normal ke-1, normal ke2, normal ke-3, BCNF, normal ke-4 dan normal ke-5"],"metode":[]}
+            ]
+          },
+          {
+            "id":"M2",
+            "teks":"Mahasiswa mampu menerapkan konsep aljabar relasional, DDL, dan DML untuk mengelola data dan informasi dalam basis data (P.1)",
+            "sub_cpmk":[
+              {"id":"L4","teks":"Menerapkan konsep operasi aljabar relasional ke dalam database","materi":["Basis Data Relasional","penggunaan operasi aljabar relasional dari teori set matematika (union , intersection, difference) untuk database","dan operasi aljabar relasional untuk database ( select restric, project, join, division)","Query dalam aljabar relasional","Functional Depedency : Super key, candidate key, primary key, partial Depedency, fully depedency"],"metode":[]},
+              {"id":"L5","teks":"Melakukan normalisasi data","materi":["Normalisasi Data","Pengertian Normalisasi","Aturan-aturan normalisasi","Bentuk-bentuk normal ke-1, normal ke2, normal ke-3, BCNF, normal ke-4 dan normal ke-5"],"metode":[]},
+              {"id":"L6","teks":"Menerapkan DDL dan DML dalam basis data","materi":["DDL & DML","DDL","DML","SQL Query","Set comparison operator SQL"],"metode":[]},
+              {"id":"L7","teks":"Menerapkan SQL Query  (Nested Query) dan View","materi":["SQL (Nested Query dan View)","Nested Query","Fungsi EXIST & NOT EXISTS","Eksplisit Set dan NULL","Penamaan Kembali (ALIAS)","Fungsi Aggregate & Grouping","Substring","Arithmatic Operator & Ordering","VIEW dalam SQL"],"metode":[]},
+              {"id":"L8","teks":"Menerapkan SQL Programming pada basis data","materi":["SQL Programming (Trigger, Procedure, Function, Index)","Trigger","Stored Procedure","Function","Clustered & Unclustered Indexs"],"metode":[]},
+              {"id":"L9","teks":"Menerapkan fungsi-fungsi SQL pada basis data","materi":["Fungsi-fungsi dalam SQL yang Sering Digunakan","SQL String Function","SQL Numeric Function","SQL Date Function"],"metode":[]}
+            ]
+          },
+          {
+            "id":"M3",
+            "teks":"Mahasiswa mampu membuat aplikasi basis data untuk memanipulasi data dalam basis data (P.2 , KK.2)",
+            "sub_cpmk":[
+              {"id":"L10","teks":"Merancang dan membuat aplikasi menggunakan basis data","materi":["Pysical Design SQL","Tugas Membuat Aplikasi menggunakan Basis Data SQL"],"metode":[]}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "provenance_notes": [
+    "M1 disalin sampai karakter terakhir yang muncul pada teks sumber. Teks sumber berhenti setelah koma dan tanda kurung buka.",
+    "L5 tertulis dengan relasi (M1,M2), sehingga muncul di bawah kedua CPMK demi mempertahankan relasi many-to-many. Ini duplikasi representasional, bukan duplikasi sumber.",
+    "Metode dicantumkan per pertemuan, tidak dipetakan ke masing-masing Sub-CPMK. Nilai metode per Sub-CPMK dibiarkan kosong.",
+    "Materi mengikuti daftar topik bagian Bahan Kajian, bukan penyelarasan otomatis dengan materi mingguan yang tidak selalu konsisten.",
+    "Teks sumber memuat salah ketik dan artefak ekstraksi. Isi tidak dikoreksi diam-diam."
+  ],
+  "unresolved": [
+    "Skema tidak dapat menyimpan bobot T=3 dan P=1 secara terpisah.",
+    "M1 terpotong pada sumber teks pendamping; perlu pemeriksaan visual halaman 1 PDF.",
+    "Materi mingguan 1 mencantumkan kemampuan akhir tentang jaringan komputer dan internet, berbeda dari indikator dan materi basis data.",
+    "Teks metode pada minggu 3 rusak/terpecah dalam ekstraksi teks.",
+    "Karakter satuan waktu muncul sebagai � pada teks pendamping; perlu pemeriksaan visual PDF.",
+    "Pustaka nomor 3 terpotong pada kata Lim di teks pendamping."
+  ]
+}

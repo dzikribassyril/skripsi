@@ -1,0 +1,31 @@
+{
+  "file": "grouped/basis-data/sistem_database_i_unpad.pdf",
+  "sha256": "fd184109c3ec11362500ae0b486e7b3453823def326ad1240d7182a2b41b5123",
+  "source_url": null,
+  "provenance": "unknown",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\basis-data--sistem_database_i_unpad.json",
+  "status": "draft_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 14,
+  "error": null,
+  "chunks": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "file": "grouped/pbo/pemrograman_berorientasi_objek_darmajaya.pdf",
+  "model": "skripsi",
+  "status": "interrupted",
+  "attempts": 1,
+  "output": "data/collected_rps/llm_batch/continuation-20261201T142826Z-8072c0bc/pbo--pemrograman_berorientasi_objek_darmajaya.json",
+  "error": "Batch timed out during output write; output is truncated JSON and cannot be used as a complete result.",
+  "provenance": "unknown",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted"
+}

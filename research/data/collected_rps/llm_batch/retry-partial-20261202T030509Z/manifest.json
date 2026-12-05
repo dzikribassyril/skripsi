@@ -1,0 +1,292 @@
+{
+  "purpose": "exploratory review only; no fine-tuning rights asserted; manual review required",
+  "source_audit": "llm_batch/audit-six-folders-20261202T030353Z.json",
+  "model": "skripsi",
+  "endpoint": "http://localhost:20128/v1/chat/completions",
+  "finished_at": "2026-12-02T03:06:04.317096+00:00",
+  "records": [
+    {
+      "file": "grouped/algoritma-pemrograman/praktik_pemrograman_berbasis_komponen_polmed.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\algoritma-pemrograman--praktik_pemrograman_berbasis_komponen_polmed.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/ai/kecerdasan_buatan_unesa.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\ai--kecerdasan_buatan_unesa.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/basis-data/basis_data_ub_2.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\basis-data--basis_data_ub_2.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/basis-data/basis_data_ub.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\basis-data--basis_data_ub.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_stmik_handayani.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\jaringan-komputer--jaringan_komputer_stmik_handayani.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_dasar_gunadarma.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\jaringan-komputer--jaringan_komputer_dasar_gunadarma.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_telkom.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\jaringan-komputer--jaringan_komputer_telkom.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_unhas.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\jaringan-komputer--jaringan_komputer_unhas.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/praktik_jaringan_komputer_uny.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\jaringan-komputer--praktik_jaringan_komputer_uny.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/struktur-data/algoritma_dan_struktur_data_unhas.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\struktur-data--algoritma_dan_struktur_data_unhas.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    },
+    {
+      "file": "grouped/pbo/pemrograman_berorientasi_objek_darmajaya.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retry-partial-20261202T030509Z\\pbo--pemrograman_berorientasi_objek_darmajaya.json",
+      "model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "attempts": 1,
+      "status": "partial_requires_manual_review",
+      "error": null,
+      "candidate_count": 0,
+      "chunks": [
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        },
+        {
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 401: Unauthorized",
+          "item_errors": []
+        }
+      ]
+    }
+  ]
+}

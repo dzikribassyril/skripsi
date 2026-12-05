@@ -1,0 +1,102 @@
+{
+  "algorithm": "sha256",
+  "count": 16,
+  "files": [
+    {
+      "source": "research/data/raw/pdf/ai_gunadarma.pdf",
+      "destination": "research/data/collected_rps/grouped/ai/kecerdasan_buatan_gunadarma.pdf",
+      "source_sha256": "570a5feb71e617b8df55dbf169fa77ae3d8f5174aeb84e0bb3aa14b3b22427e6",
+      "destination_sha256": "570a5feb71e617b8df55dbf169fa77ae3d8f5174aeb84e0bb3aa14b3b22427e6"
+    },
+    {
+      "source": "research/data/raw/pdf/ai_unesa.pdf",
+      "destination": "research/data/collected_rps/grouped/ai/kecerdasan_buatan_unesa.pdf",
+      "source_sha256": "2e95e81a4344d50026d6012a56b2c8e13ca3c28956c20541fc1e1a51c38618b7",
+      "destination_sha256": "2e95e81a4344d50026d6012a56b2c8e13ca3c28956c20541fc1e1a51c38618b7"
+    },
+    {
+      "source": "research/data/raw/pdf/bd1_unpad.pdf",
+      "destination": "research/data/collected_rps/grouped/basis-data/sistem_database_i_unpad.pdf",
+      "source_sha256": "fd184109c3ec11362500ae0b486e7b3453823def326ad1240d7182a2b41b5123",
+      "destination_sha256": "fd184109c3ec11362500ae0b486e7b3453823def326ad1240d7182a2b41b5123"
+    },
+    {
+      "source": "research/data/raw/pdf/bd2_unpad.pdf",
+      "destination": "research/data/collected_rps/grouped/basis-data/sistem_database_ii_unpad.pdf",
+      "source_sha256": "ea0597f39466c97106192669d9972b9e1c35c66e844a9f15b9a9bc0b8bb8da3e",
+      "destination_sha256": "ea0597f39466c97106192669d9972b9e1c35c66e844a9f15b9a9bc0b8bb8da3e"
+    },
+    {
+      "source": "research/data/raw/pdf/bd_telkom.pdf",
+      "destination": "research/data/collected_rps/grouped/basis-data/perancangan_basis_data_telkom.pdf",
+      "source_sha256": "f65eb2103a29152c2b07f5ce4362ea8b9c12c2c4213e489585a0fb195a680671",
+      "destination_sha256": "f65eb2103a29152c2b07f5ce4362ea8b9c12c2c4213e489585a0fb195a680671"
+    },
+    {
+      "source": "research/data/raw/pdf/bd_unima.pdf",
+      "destination": "research/data/collected_rps/grouped/basis-data/database_programming_unima.pdf",
+      "source_sha256": "73e310aed68bcee7ee5ab2925aa9a3eda039fa7f5ad1901f8c7ec55a3b88f849",
+      "destination_sha256": "73e310aed68bcee7ee5ab2925aa9a3eda039fa7f5ad1901f8c7ec55a3b88f849"
+    },
+    {
+      "source": "research/data/raw/pdf/jk_telkom.pdf",
+      "destination": "research/data/collected_rps/grouped/jaringan-komputer/jaringan_komputer_telkom.pdf",
+      "source_sha256": "67b9fec9cae28a41dd9c65270dee311b344516c6d300a58297c01c9936ea80e6",
+      "destination_sha256": "67b9fec9cae28a41dd9c65270dee311b344516c6d300a58297c01c9936ea80e6"
+    },
+    {
+      "source": "research/data/raw/pdf/jk_unhas.pdf",
+      "destination": "research/data/collected_rps/grouped/jaringan-komputer/jaringan_komputer_unhas.pdf",
+      "source_sha256": "2179673f6afd182c53bcf18505fc0c4683ac9d55f858defd6f4508fc1bcdfd29",
+      "destination_sha256": "2179673f6afd182c53bcf18505fc0c4683ac9d55f858defd6f4508fc1bcdfd29"
+    },
+    {
+      "source": "research/data/raw/pdf/li_unpad.pdf",
+      "destination": "research/data/collected_rps/grouped/logika_informatika/logika_informatika_unpad.pdf",
+      "source_sha256": "e9644f13d7c517514118945d8d68cac62d1ae240162c744f54653f5f78c16995",
+      "destination_sha256": "e9644f13d7c517514118945d8d68cac62d1ae240162c744f54653f5f78c16995"
+    },
+    {
+      "source": "research/data/raw/pdf/pbo_darmajaya.pdf",
+      "destination": "research/data/collected_rps/grouped/pbo/pemrograman_berorientasi_objek_darmajaya.pdf",
+      "source_sha256": "eaf3647a70e24af517587e969556ebde79f45925bc8b1fd3ed6ccb6b5c658785",
+      "destination_sha256": "eaf3647a70e24af517587e969556ebde79f45925bc8b1fd3ed6ccb6b5c658785"
+    },
+    {
+      "source": "research/data/raw/pdf/pbo_polmed.pdf",
+      "destination": "research/data/collected_rps/grouped/pemrograman_berbasis_komponen/praktik_pemrograman_berbasis_komponen_polmed.pdf",
+      "source_sha256": "0c591a85d7651b6d6f10d881e0da19cee02cdc7f0f429f456fa400965ccfbe8c",
+      "destination_sha256": "0c591a85d7651b6d6f10d881e0da19cee02cdc7f0f429f456fa400965ccfbe8c"
+    },
+    {
+      "source": "research/data/raw/pdf/pbo_uma.pdf",
+      "destination": "research/data/collected_rps/grouped/pbo/pemrograman_berorientasi_obyek_uma.pdf",
+      "source_sha256": "fc223306514302805cc4c7472a2c4f34b4099162c04e730806160e2700cab0ef",
+      "destination_sha256": "fc223306514302805cc4c7472a2c4f34b4099162c04e730806160e2700cab0ef"
+    },
+    {
+      "source": "research/data/raw/pdf/pbo_unesa.pdf",
+      "destination": "research/data/collected_rps/grouped/pbo/pemrograman_berorientasi_obyek_unesa.pdf",
+      "source_sha256": "87135dc7193e4017334b7bae2c393c4052ed234853ee55427a1f856589d25360",
+      "destination_sha256": "87135dc7193e4017334b7bae2c393c4052ed234853ee55427a1f856589d25360"
+    },
+    {
+      "source": "research/data/raw/pdf/pbo_unhas.pdf",
+      "destination": "research/data/collected_rps/grouped/pbo/pemrograman_berorientasi_obyek_unhas.pdf",
+      "source_sha256": "1a7858846867d27e4ff163f709ff0eb3cecf878a1a0212d39d3c0ed3be0862c6",
+      "destination_sha256": "1a7858846867d27e4ff163f709ff0eb3cecf878a1a0212d39d3c0ed3be0862c6"
+    },
+    {
+      "source": "research/data/raw/pdf/sd_gunadarma.pdf",
+      "destination": "research/data/collected_rps/grouped/struktur-data/struktur_data_gunadarma.pdf",
+      "source_sha256": "83eed85dccc2a46d956da7c5c21064f54e5d56e0d870e81d68d1f04d2b0d6bbc",
+      "destination_sha256": "83eed85dccc2a46d956da7c5c21064f54e5d56e0d870e81d68d1f04d2b0d6bbc"
+    },
+    {
+      "source": "research/data/raw/pdf/sd_unhas.pdf",
+      "destination": "research/data/collected_rps/grouped/struktur-data/algoritma_dan_struktur_data_unhas.pdf",
+      "source_sha256": "458c857e2fc3db09aab4fb2c6b832719078b7ccc431c03f52f92a3b785ec01d8",
+      "destination_sha256": "458c857e2fc3db09aab4fb2c6b832719078b7ccc431c03f52f92a3b785ec01d8"
+    }
+  ]
+}

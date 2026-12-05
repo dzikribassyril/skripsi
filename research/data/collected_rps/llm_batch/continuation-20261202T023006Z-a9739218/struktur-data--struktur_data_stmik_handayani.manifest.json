@@ -1,0 +1,33 @@
+{
+  "file": "grouped/struktur-data/struktur_data_stmik_handayani.pdf",
+  "sha256": "2953d4605a91252973080b3ff7fba219952f4ab793e062eb31381186636d0267",
+  "source_url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Sturktur-Data.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "partial_requires_manual_review"
+  ],
+  "status": "draft_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261202T023006Z-a9739218\\struktur-data--struktur_data_stmik_handayani.json",
+  "candidate_count": 18,
+  "chunk_status": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

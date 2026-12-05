@@ -1,0 +1,21 @@
+{
+  "file": "grouped/jaringan-komputer/praktik_jaringan_komputer_uny.pdf",
+  "sha256": "8333b882ae9d72b9001aab1ef3dc04a5bcfec728a79cc0aa112ed59ef1cb257b",
+  "source_url": "https://d4te.fv.uny.ac.id/sites/d4te.fv.uny.ac.id/files/RPS%20-%20DKA6232.pdf",
+  "provenance": "known_url",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\jaringan-komputer--praktik_jaringan_komputer_uny.json",
+  "status": "partial_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 0,
+  "error": null,
+  "chunks": [
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    }
+  ]
+}

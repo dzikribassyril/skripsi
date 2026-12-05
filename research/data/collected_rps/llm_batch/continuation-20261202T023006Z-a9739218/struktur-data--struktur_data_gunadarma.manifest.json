@@ -1,0 +1,33 @@
+{
+  "file": "grouped/struktur-data/struktur_data_gunadarma.pdf",
+  "sha256": "83eed85dccc2a46d956da7c5c21064f54e5d56e0d870e81d68d1f04d2b0d6bbc",
+  "source_url": null,
+  "provenance": "unknown",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "draft_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261202T023006Z-a9739218\\struktur-data--struktur_data_gunadarma.json",
+  "candidate_count": 20,
+  "chunk_status": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

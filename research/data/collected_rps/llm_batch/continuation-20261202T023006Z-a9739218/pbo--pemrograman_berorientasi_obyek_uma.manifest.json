@@ -1,0 +1,38 @@
+{
+  "file": "grouped/pbo/pemrograman_berorientasi_obyek_uma.pdf",
+  "sha256": "fc223306514302805cc4c7472a2c4f34b4099162c04e730806160e2700cab0ef",
+  "source_url": null,
+  "provenance": "unknown",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "draft_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261202T023006Z-a9739218\\pbo--pemrograman_berorientasi_obyek_uma.json",
+  "candidate_count": 38,
+  "chunk_status": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

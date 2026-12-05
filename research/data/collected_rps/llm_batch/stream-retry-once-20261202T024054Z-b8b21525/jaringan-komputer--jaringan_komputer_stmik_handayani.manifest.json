@@ -1,0 +1,26 @@
+{
+  "file": "grouped/jaringan-komputer/jaringan_komputer_stmik_handayani.pdf",
+  "sha256": "aa40f6351486921bf5aaf3e7c2a8acfc726d2b6615126deae46b9bc85aad19bd",
+  "source_url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-JARINGAN-KOMPUTER.pdf",
+  "provenance": "known_url",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\jaringan-komputer--jaringan_komputer_stmik_handayani.json",
+  "status": "partial_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 0,
+  "error": null,
+  "chunks": [
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    },
+    {
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 400: Bad Request",
+      "item_errors": []
+    }
+  ]
+}

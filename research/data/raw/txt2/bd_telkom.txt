@@ -1,0 +1,680 @@
+INSTITUT TEKNOLOGI TELKOM SURABAYA
+FAKULTAS TEKNOLOGI INFORMASI DAN INDUSTRI
+PROGRAM STUDI REKAYASA PERANGKAT LUNAK
+RENCANA PEMBELAJARAN SEMESTER
+Mata Kuliah
+Kode MK
+Rumpun MK
+Semester
+Bobot (sks)
+Tgl Penyusunan
+Perancangan Basis Data
+IFC21B4
+Rekayasa Perangkat Lunak
+3
+T=3
+P=1
+1 Desember 2022
+OTORISASI
+Pengembang RPS
+Koordinator RMK
+Ketua Prodi
+Alqis Rausanfita, S.Kom., M.Kom.
+Fidi Wincoko Putro, S.ST., M.Kom.
+Muhammad Dzulfikar Fauzi, S.Kom., M.Cs.
+Capaian Pembelajaran (CP)
+CPL Prodi (Kode S, P, KU, KK)
+P.1
+Menguasai konsep dan prinsip-prinsip matematika, sains dan sistem cerdas
+P.2
+Menguasai konsep dan prinsip-prinsip rekayasa perangkat lunak
+KU.2
+Mampu bekerja secara mandiri dan bekerjasama dalam tim yang interdisiplin dan multidisiplin
+KU.3
+Mampu berkomunikasi secara efektif, kritis, dan dapat dipertanggungjawabkan
+KK.2
+Mampu merancang, membangun dan menganalisa perangkat lunak dengan menggunakan prinsip-prinsip proses rekayasa perangkat 
+lunak
+CPMK (Kode M)
+M1
+Mahasiswa mampu memodelkan data dan informasi dalam bentuk diagram konsep dan diagaram fisik serta menerapkannya ke dalam 
+basis data dalam suatu DBMS, baik secara individual maupun kerjasama tim (KU.2, KU.3, 
+M2
+Mahasiswa mampu menerapkan konsep aljabar relasional, DDL, dan DML untuk mengelola data dan informasi dalam basis data (P.1)
+M3
+Mahasiswa mampu membuat aplikasi basis data untuk memanipulasi data dalam basis data (P.2 , KK.2)
+SUB-CPMK (Kode L)
+L1
+Memahami konsep basis data dan DBMS (M1)
+L2
+Memodelkan data dalam bentuk diagram (M1)
+L3
+Memodelkan data dalam bentuk diagram fisik dan menerapkan ke dalam DBMS (M1)
+L4
+Menerapkan konsep operasi aljabar relasional ke dalam database (M2)
+L5
+Melakukan normalisasi data (M1,M2)
+L6
+Menerapkan DDL dan DML dalam basis data (M2)
+L7
+Menerapkan SQL Query  (Nested Query) dan View (M2)
+L8
+Menerapkan SQL Programming pada basis data (M2)
+L9
+Menerapkan fungsi-fungsi SQL pada basis data (M2)
+L10
+Merancang dan membuat aplikasi menggunakan basis data (M3)
+Deskripsi Singkat Mata 
+Kuliah
+Deskripsi
+Mata kuliah ini mahasiswa akan mempelajari tentang bagaimana memodelkan data dan informasi dalam bentuk diagram konsep dan diagram fisik serta 
+menerapkannya ke dalam basis data dalam suatu DBMS menggunakan DDL. Mahasiswa juga belajar tentang konsep aljabar relasional dan DML serta penerapannya 
+untuk mengelola data dan informasi dalam basis data. Selanjutnya mahasiswa akan menerapkan SQL Programming dan melakukan administrasi database untuk 
+mendapatkan performa yang optimal. Perkuliahan dan praktek dilakukan di dalam kelas maupun laboratorium secara individual dan kelompok.                                     
+
+Materi Pembelajaran/Pokok 
+Bahasan
+Bahan Kajian
+Perancangan Basis Data
+Topik Bahasan
+1. Konsep basis data dan DBMS
+1.1. Perbedaan Data, Informasi dan Pengetahuan
+1.2. Karakteristik yang membedakan pendekatan database dengan pendekatan tradisional dengan pemrograman dengan file data
+1.3. Pengertian Basis Data
+1.4. Jenis Basis Data
+1.5. Manfaat Basis Data
+1.6. Pengertian Basis Data no SQL
+1.7. Jenis basis data no SQL
+1.8. Pengertian DBMS
+1.9. Jenis DBMS
+1.10. Fungsi DBMS
+1.11. Instalasi DBMS
+2. Pemodelan Data
+2.1. Definisi Pemodelan Data
+2.2. Manfaat Pemodelan Data
+2.3. Jenis Pemodelan Data
+2.4. Model Basis Data Hirarki
+2.5. Model Basis Data Jaringan
+2.6. Model Basis Data Relasi
+2.7. Model Basis Data Object Oriented
+3. Model Entity Relationship
+3.1. Konsep pemodelan dan penggunaan notasi pemodelan (ERD , UML)
+3.2. model data relasional
+3.3. prinsip dasar model data relasional
+3.4. konsep pemodelan dan notasi dari model data relasional
+3.5. Langkah-langkah membuat ERD
+3.6. Transformasi ER ke Skema Relasional
+3.7. Pembuatan Database Relasional
+4. Basis Data Relasional
+4.1. penggunaan operasi aljabar relasional dari teori set matematika (union , intersection, difference) untuk database
+4.2. dan operasi aljabar relasional untuk database ( select restric, project, join, division)
+4.3. Query dalam aljabar relasional
+4.4. Functional Depedency : Super key, candidate key, primary key, partial Depedency, fully depedency
+5. Normalisasi Data
+5.1. Pengertian Normalisasi
+5.2. Aturan-aturan normalisasi
+
+5.3. Bentuk-bentuk normal ke-1, normal ke2, normal ke-3, BCNF, normal ke-4 dan normal ke-5
+6. DDL & DML
+6.1. DDL
+6.2. DML
+6.3. SQL Query
+6.4. Set comparison operator SQL
+7. SQL (Nested Query dan View)
+7.1. Nested Query
+7.2. Fungsi EXIST & NOT EXISTS
+7.3. Eksplisit Set dan NULL
+7.4. Penamaan Kembali (ALIAS)
+7.5. Fungsi Aggregate & Grouping
+7.6. Substring
+7.7. Arithmatic Operator & Ordering
+7.8. VIEW dalam SQL
+8. SQL Programming (Trigger, Procedure, Function, Index)
+8.1. Trigger
+8.2. Stored Procedure
+8.3. Function
+8.4. Clustered & Unclustered Indexs
+9. Fungsi-fungsi dalam SQL yang Sering Digunakan
+9.1. SQL String Function
+9.2. SQL Numeric Function
+9.3. SQL Date Function
+10. Pysical Design SQL
+10.1. Tugas Membuat Aplikasi menggunakan Basis Data SQL
+Pustaka
+Utama
+1. Henry F. Korth, Abraham Silberschatz. 2011. Database system concepts 6th Edition. McGraw-Hill.
+Pendukung
+2. Raghu Ramakrishnan and Johannes Gehrke. 2003. Database Management Systems Third Edition. McGraw-Hill.
+3. Connolly, T., & Begg, C. (2005). Database Systems, A Practical Approach to Design, Implementation, and Management. Fourth Edition. Harlow: Pearson Education Lim
+4. Jeffrey Ullman, Jennifer Widom, and Hector Garcia-Molina. 2013. Database Systems: Pearson New International Edition: The Complete Book.
+5. Johan, A. W. S. B., Maulana, R. F., & Pertiwi, K. M. D. E-Posyandu: Sistem Pengarsipan Posyandu Guna Efisiensi Pendataan Kesehatan Pasien Posyandu
+Media Pembelajaran
+Software
+Hardware
+PowerPoint, XAMPP, MySQL
+PC & LCD Projector
+Teacher/Team Teaching/Tim 
+LS
+-
+Assessment
+Pengetahuan: Tes tulis (UTS, UAS), Psikomotorik: Kinerja (Tugas). Sikap: Observasi harian
+Mata Kuliah Syarat
+#N/A
+
+Perte
+muan 
+Ke
+Kemampuan Akhir yang 
+direncanakan
+Indikator Pencapaian 
+Kompetensi
+Materi Pokok
+Bentuk dan Metode 
+Pembelajaran
+Pengalaman Belajar 
+Mahasiswa
+Estimasi 
+Waktu
+Penilaian
+Referens
+i
+Bentuk & 
+Kriteria
+Indikator 
+Penilaian
+Bobot 
+(%)
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+(10)
+(11)
+1
+Menjelaskan konsep dasar 
+jaringan komputer dan 
+internet
+1.1. Menguraikan perbedaan 
+data, informasi dan pengetahuan
+1. Konsep basis data dan DBMS
+Bentuk: Kuliah
+Metode: Ceramah, diskusi 
+kelompok/kelas, praktikum, 
+tanya jawab, presentasi
+Mendiskusikan konsep 
+basis data dan DBMS
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+Penskoran
+Ketepatan 
+menjelaskan 
+konsep Basis 
+Data dan DBMS
+10
+1
+1.2. Menguraikan perbedaan 
+pendekatan database dan 
+pendekatan tradisional
+1.1. Perbedaan Data, Informasi 
+dan Pengetahuan
+1.3. Menjelaskan Pengertian 
+Basis Data
+1.2. Karakteristik yang 
+membedakan pendekatan 
+database dengan pendekatan 
+tradisional dengan pemrograman 
+dengan file data
+1.4. Menyebutkan Jenis Basis 
+Data noSQL
+1.3. Pengertian Basis Data
+1.5. Menguraikan manfaat basis 
+data
+1.4. Jenis Basis Data
+1.6. Menjelaskan Pengertian 
+Basis Data noSQL
+1.5. Manfaat Basis Data
+1.7. Menyebutkan Jenis Basis 
+Data noSQL
+1.6. Pengertian Basis Data no 
+SQL
+1.8. Menjelaskan Pengertian 
+DBMS
+1.7. Jenis basis data no SQL
+1.9. Menyebutkan Jenis DBMS
+1.8. Pengertian DBMS
+1.10. Menguraikan Fungsi DBMS 1.9. Jenis DBMS
+1.11. Melakukan instalasi DBMS
+1.10. Fungsi DBMS
+1.11. Instalasi DBMS
+2
+Menjelaskan Pemodelan 
+Data
+2.1. Menjelaskan definisi 
+pemodelan data
+2. Pemodelan Data
+Bentuk: Kuliah
+Metode: Ceramah, diskusi 
+kelompok/kelas, praktikum, 
+tanya jawab, presentasi
+Mendiskusikan dan 
+mengimplementasikan 
+pemodelan data
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+Penskoran
+Ketepatan 
+mengimplement
+asikan 
+pemodelan 
+basis data
+10
+2
+2.2. menguraikan manfaat 
+pemodelan data
+2.1. Definisi Pemodelan Data
+2.3. Menyebutkan jenis 
+pemodelan data
+2.2. Manfaat Pemodelan Data
+2.4. Merancang pemodelan data 
+dengan model basis data hirarki
+2.3. Jenis Pemodelan Data
+2.5. Merancang pemodelan data 
+dengan model basis data 
+jaringan
+2.4. Model Basis Data Hirarki
+2.6. Merancang pemodelan data 
+dengan model basis data relasi
+2.5. Model Basis Data Jaringan
+2.7. Merancang pemodelan data 
+dengan model basis data object 
+oriented
+2.6. Model Basis Data Relasi
+2.7. Model Basis Data Object 
+Oriented
+3
+Merancang pemodelan 
+basis data dengan model 
+entity relationship
+3.1. Menjelaskan Konsep 
+pemodelan dan penggunaan 
+notasi pemodelan (ERD , UML)
+3. Model Entity Relationship
+Bentuk: Kuliah
+Metode: Ceramah, diskusi 
+k l
+k/k l
+ktik
+Mendiskusikan dan 
+mengimplementasikan 
+pemodelan data
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+P
+k
+Ketepatan 
+mengimplement
+asikan 
+d l
+10
+2
+
+3.2. Menjelaskan model data 
+relasional
+3.1. Konsep pemodelan dan 
+penggunaan notasi pemodelan 
+(ERD , UML)
+kelompok/kelas, praktikum, 
+tanya jawab, presentasi
+Penskoran
+pemodelan 
+basis data
+3.3. Menjelaskan prinsip dasar 
+model data relasional
+3.2. model data relasional
+3.4. Menjelaskan konsep 
+pemodelan dan notasi dari model 
+data relasional
+3.3. prinsip dasar model data 
+relasional
+3.5. Menguraikan Langkah-
+langkah membuat ERD
+3.4. konsep pemodelan dan 
+notasi dari model data relasional
+3.6. Melakukan Transformasi ER 
+ke Skema Relasional
+3.5. Langkah-langkah membuat 
+ERD
+3.7. Database Relasional
+3.6. Transformasi ER ke Skema 
+Relasional
+3.7. Pembuatan Database 
+Relasional
+4,5
+menerapkan basis data 
+dengan aljabar relasional
+4.1. Implementasi teori set 
+matematika (union , intersection, 
+difference) di database
+4. Basis Data Relasional
+Bentuk: Kuliah
+Metode: Ceramah, diskusi 
+kelompok/kelas, praktikum, 
+tanya jawab, presentasi
+Mendiskusikan dan 
+mengimplementasikan 
+konsep basis data 
+relasional
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+Penskoran
+Ketepatan 
+mengimplement
+asikan konsep 
+basis data 
+relasional
+10
+1,2
+4.2. Implementasi operasi aljabar 
+relasional (select restric, project, 
+join, division) di database
+4.1. penggunaan operasi aljabar 
+relasional dari teori set 
+matematika (union , intersection, 
+difference) untuk database
+4.3. implementasi query 
+berdasarkan permasalahan 
+aljabar relasional
+4.2. dan operasi aljabar 
+relasional untuk database ( select 
+restric, project, join, division)
+4.4. Menjelaskan Konsep 
+Functional Depedency : Super 
+key, candidate key, primary key, 
+partial Depedency, fully 
+depedency
+4.3. Query dalam aljabar 
+relasional
+4.4. Functional Depedency : 
+Super key, candidate key, 
+primary key, partial Depedency, 
+fully depedency
+6
+Memahami konsep 
+normalisasi data pada basis 
+data
+5.1. Menjelaskan pengertian 
+normalisasi data
+5. Normalisasi Data
+Bentuk: Kuliah
+Metode: Ceramah, diskusi 
+kelompok/kelas, praktikum, 
+tanya jawab, presentasi
+Mendiskusikan dan 
+mengimplementasikan 
+normalisasi pada basis 
+data
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+Penskoran
+Ketepatan 
+mengimplement
+asikan konsep 
+normalisasi 
+pada basis data
+10
+1,2
+5.2. Menguraikan aturan-aturan 
+normalisasi
+5.1. Pengertian Normalisasi
+5.3. Menjabarkan bentuk-bentuk 
+normalisasi
+5.2. Aturan-aturan normalisasi
+5.3. Bentuk-bentuk normal ke-1, 
+normal ke2, normal ke-3, BCNF, 
+normal ke-4 dan normal ke-5
+7
+Mengimplementasikan DDL 
+dan DML pada basis data
+6.1. Mengimplementasikan DDL 
+6. DDL & DML
+Bentuk: Kuliah
+Metode: Ceramah, diskusi 
+kelompok/kelas, praktikum, 
+tanya jawab, presentasi
+mengimplementasikan 
+DDL dan DML pada basis 
+data
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+Penskoran
+Ketepatan 
+mengimplement
+asikan DDL dan 
+DML pada basis 
+data
+10
+1,2
+6.2. Mengimplementasikan DML 
+6.1. DDL
+6.3. Mengimplementasikan 
+Query SQL untuk soal sederhana
+6.2. DML
+6.4. mengimplementasikan SQL 
+Query dengan operator set 
+comparison
+6.3. SQL Query
+6.4. Set comparison operator 
+SQL
+
+8
+UTS
+9,10, 
+11
+Mengimplementasikan SQL 
+Nested Query dan View
+7.1. Mengimplementasikan 
+Nested Query SQL berdasarkan 
+persoalan
+7. SQL (Nested Query dan View)
+Bentuk: Kuliah
+Metode: Ceramah, diskusi 
+kelompok/kelas, praktikum, 
+tanya jawab, presentasi
+Mengimplementasikan 
+SQL Nested Query dan 
+View
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+Penskoran
+Ketepatan 
+dalam 
+mengimplement
+asikan SQL 
+Nested Query 
+dan View
+10
+1,2
+7.2. Mengimplementasikan SQL 
+Query dengan Fungsi EXIST & 
+NOT EXISTS
+7.1. Nested Query
+7.3. Mengimplementasikan SQL 
+Query dengan Eksplisit Set dan 
+NULL
+7.2. Fungsi EXIST & NOT 
+EXISTS
+7.4. Mengimplementasikan SQL 
+Query dengan Penamaan 
+Kembali (ALIAS)
+7.3. Eksplisit Set dan NULL
+7.5. Mengimplementasikan SQL 
+Query dengan Fungsi Aggregate 
+& Grouping
+7.4. Penamaan Kembali (ALIAS)
+7.6. Mengimplementasikan SQL 
+Query dengan Fungsi substring
+7.5. Fungsi Aggregate & 
+Grouping
+7.7. Mengimplementasikan SQL 
+Query dengan Arithmatic 
+Operator & Ordering
+7.6. Substring
+7.8. Mengimplementasikan VIEW 
+dalam SQL
+7.7. Arithmatic Operator & 
+Ordering
+7.8. VIEW dalam SQL
+12
+Mengimplementasikan SQL 
+Programming (Trigger, 
+Procedure, Function, Index)
+8.1. Mengimplementasikan 
+Trigger pada  database SQL
+8. SQL Programming (Trigger, 
+Procedure, Function, Index)
+Bentuk: Kuliah
+Metode: Ceramah, diskusi 
+kelompok/kelas, praktikum, 
+tanya jawab, presentasi
+Mengimplementasikan 
+SQL Programming 
+(Trigger, Procedure, 
+Function, Index)
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+Penskoran
+Ketepatan 
+dalam 
+Mengimplement
+asikan SQL 
+Programming 
+(Trigger, 
+Procedure, 
+Function, Index)
+10
+1,2
+8.2. Mengimplementasikan 
+Stored Procedure pada  
+database SQL
+8.1. Trigger
+8.3. Mengimplementasikan 
+Function pada  database SQL
+8.2. Stored Procedure
+8.4. Mengimplementasikan 
+Clustered & Unclustered Indexs 
+pada database SQL
+8.3. Function
+8.4. Clustered & Unclustered 
+Indexs
+13
+Mengimplementasikan 
+fungsi-fungsi dalam SQL 
+yang Sering Digunakan
+9.1. mengimplementasikan SQL 
+String Function
+9. Fungsi-fungsi dalam SQL yang 
+Sering Digunakan
+Bentuk: Kuliah
+Metode: Ceramah, diskusi 
+kelompok/kelas, praktikum, 
+tanya jawab, presentasi
+Mengimplementasikan 
+fungsi-fungsi dalam SQL 
+yang Sering Digunakan
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+Penskoran
+Ketepatan 
+dalam 
+Mengimplement
+asikan fungsi-
+fungsi dalam 
+SQL yang 
+Sering 
+Digunakan
+10
+1,2
+9.2. mengimplementasikan SQL 
+Numeric Function
+9.1. SQL String Function
+9.3. mengimplementasikan SQL 
+Date Function
+9.2. SQL Numeric Function
+9.3. SQL Date Function
+14, 15
+Merancang dan 
+mengimplementasikan 
+Pysical Design SQL 
+menjadi aplikasi
+10.1. Merancang dan 
+mengimplementasikan Aplikasi 
+menggunakan Basis Data SQL
+10. Pysical Design SQL
+Bentuk: Responsi
+Metode:  diskusi 
+kelompok/kelas, tanya 
+jawab, presentasi
+Merancang dan 
+mengimplementasikan 
+Pysical Design SQL 
+menjadi aplikasi
+TM: 1x(3x50”)
+BT: 1x(3x60”)
+BM: 1x(3x60”)
+Tes: Tulis
+  
+ Pedoman 
+Penskoran
+Ketepatan 
+dalam 
+Merancang dan 
+mengimplement
+asikan Pysical 
+Design SQL
+10
+1,2,5
+10.1. Tugas Membuat Aplikasi 
+menggunakan Basis Data SQL
+16
+UAS

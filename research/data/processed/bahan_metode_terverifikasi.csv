@@ -1,0 +1,21 @@
+mata_kuliah,berkas,komponen,teks_sumber,halaman_pdf,status_cakupan
+PBO,pbo_unhas.pdf,Bahan kajian,"Pengenalan pemrograman berorientasi obyek; Dasar pemrograman java; Konsep pemrograman berorientasi obyek (class, obyek, encapsulation, inheritance, polymorphism); Unified Modeling Language (UML); Common class; Testing, Debugging, Unit Testing, Automation; Studi kasus",2,daftar_pokok_bahasan
+PBO,pbo_unhas.pdf,Metode pembelajaran,"Diskusi kelompok (Small Group Discussion); Studi Kasus (Case Study); Pembelajaran kolaboratif (Collaborative Learning)",4,sebagian
+PBO,pbo_uma.pdf,Bahan kajian,"Konsep OOP; Classes and Object",5,sebagian
+PBO,pbo_uma.pdf,Metode pembelajaran,"Ceramah dan Diskusi; Ceramah dan demo",7,sebagian
+BASIS_DATA,bd_telkom.pdf,Bahan kajian,Perancangan Basis Data,2,sebagian
+BASIS_DATA,bd_telkom.pdf,Metode pembelajaran,"Ceramah, diskusi",4,sebagian
+BASIS_DATA,bd_unima.pdf,Bahan kajian,"Jenis-jenis bahasa basis data (DDL, DML, DCL, TCL); Sintaks dasar SQL (SELECT, INSERT, UPDATE, DELETE, WHERE, ORDER BY, GROUP BY); SQL lanjutan (JOIN, SUBQUERY, UNION, VIEW, INDEX, CONSTRAINT); Pemrograman prosedural dalam basis data (Stored Procedure, Function, Trigger); Pengenalan dan penggunaan PL/SQL atau procedural SQL lainnya; Studi kasus pembuatan prosedur dan trigger dalam sistem informasi sederhana; Konsep dan praktik koneksi database dengan bahasa pemrograman (PHP, Python, Java); Perancangan aplikasi CRUD dengan antarmuka pengguna (GUI/web-based); Studi kasus pemrograman aplikasi berbasis database; Perancangan skema database dan ERD (Entity Relationship Diagram) untuk proyek; Praktik pengembangan proyek aplikasi database secara tim; Dokumentasi dan pelaporan proyek pemrograman basis data; Presentasi dan evaluasi proyek akhir berbasis database; Refleksi dan evaluasi hasil belajar terkait pemrograman basis data",2,daftar_bahan_kajian
+BASIS_DATA,bd_unima.pdf,Metode pembelajaran,Tanya jawab,2,sebagian
+JARKOM,jk_unhas.pdf,Bahan kajian,"Protocol dan Model; Layer fisik; Data Link; Network Layer; Transport Layer; Application Layer; Routing (Static Routing, Dynamic Routing); Switching (VLAN, dll)",3,sebagian
+JARKOM,jk_unhas.pdf,Metode pembelajaran,"Studi Kasus (Case Study); Pembelajaran Berbasis Proyek (Project-based Learning)",4,sebagian
+JARKOM,jk_telkom.pdf,Bahan kajian,"Konsep dasar jaringan komputer dan internet; Perangkat keras dan perangkat lunak jaringan",2,sebagian
+JARKOM,jk_telkom.pdf,Metode pembelajaran,"Ceramah, diskusi",3,sebagian
+STRUKTUR_DATA,sd_unhas.pdf,Bahan kajian,"Algoritma dan Struktur Data; Pseudocode dan Flowchart; Kompleksitas Algoritma (Big-O); Algoritma Iteratif dan Rekursif; Sorting; Evaluasi Algoritma; Struktur Data Linear dan Non-Linear; Tree dan Graf",3,sebagian
+STRUKTUR_DATA,sd_unhas.pdf,Metode pembelajaran,"Studi Kasus (Case Study); Discovery Learning; Pembelajaran Berbasis Masalah (Problem-based Learning)",6,sebagian
+STRUKTUR_DATA,sd_gunadarma.pdf,Bahan kajian,"Pengantar Struktur Data; Bit; Byte; Field/Atribut; Record; Data File; Database/ Basis data; Data Bank",5,sebagian
+STRUKTUR_DATA,sd_gunadarma.pdf,Metode pembelajaran,"Ceramah, Problem Based Learning, Diskusi Kelompok",5,sebagian
+AI,ai_gunadarma.pdf,Bahan kajian,"Pengertian Kecerdasan Buatan; Cakupan Bidang Ilmu AI; Berbagai sudut pandang AI; Komponen utama AI di komputer; Lingkup aplikasi AI (Soft Computing); Definisi Masalah dan Ruang Masalah; Mendefinisikan Suatu Masalah Sebagai Suatu Ruang keadaan; Representasi Ruang Masalah: Graph Keadaan, Pohon Pelacakan, Pohon AND/OR",5,sebagian
+AI,ai_gunadarma.pdf,Metode pembelajaran,"Ceramah, Discovery Learning",5,sebagian
+AI,ai_unesa.pdf,Bahan kajian,"Sejarah dan definisi kecerdasan buatan, serta konsep dasar AI",2,sebagian
+AI,ai_unesa.pdf,Metode pembelajaran,Ceramah dan Diskusi,2,sebagian

@@ -1,0 +1,91 @@
+{
+  "A": {
+    "university": "UNIVERSITAS SIMULASI NUSANTARA",
+    "course": "Pemrograman Berorientasi Objek",
+    "CPMK": [
+      "CPMK-1 Mahasiswa mampu menjelaskan prinsip dasar pemrograman berorientasi objek.",
+      "CPMK-2 Mahasiswa mampu mengimplementasikan enkapsulasi, pewarisan, dan polimorfisme menggunakan Java.",
+      "CPMK-3 Mahasiswa mampu merancang struktur kelas untuk aplikasi sederhana menggunakan UML.",
+      "CPMK-4 Mahasiswa mampu menguji dan mengevaluasi kualitas program berorientasi objek."
+    ],
+    "Sub-CPMK": [
+      "Sub-CPMK 1.1: Menjelaskan perbedaan paradigma prosedural dan berorientasi objek.",
+      "Sub-CPMK 1.2: Mengidentifikasi class, object, atribut, dan method.",
+      "Sub-CPMK 2.1: Membuat kelas dengan access modifier serta enkapsulasi.",
+      "Sub-CPMK 2.2: Mengimplementasikan inheritance dan polymorphism.",
+      "Sub-CPMK 3.1: Mendesain class diagram UML dari studi kasus.",
+      "Sub-CPMK 4.1: Menulis unit test dan memperbaiki kesalahan program."
+    ],
+    "Bahan Kajian": [
+      "Paradigma pemrograman, class, object, atribut dan method",
+      "Konstruktor, enkapsulasi dan access modifier",
+      "Inheritance, polymorphism, abstract class, interface",
+      "UML class diagram dan relasi antarkelas",
+      "Exception handling dan unit testing"
+    ],
+    "Metode Pembelajaran": [
+      "Ceramah interaktif",
+      "Demonstrasi kode",
+      "Praktikum terarah",
+      "Project-based learning",
+      "Diskusi studi kasus"
+    ]
+  },
+  "B": {
+    "university": "UNIVERSITAS SIMULASI TEKNOLOGI",
+    "course": "Object-Oriented Programming",
+    "CPMK": [
+      "CLO 1: Mahasiswa dapat menerapkan konsep class, object, dan encapsulation dalam Java.",
+      "CLO 2: Mahasiswa dapat mendesain arsitektur kelas aplikasi menggunakan relasi inheritance dan interface.",
+      "CLO 3: Mahasiswa dapat mengembangkan aplikasi berbasis objek secara kolaboratif.",
+      "CLO 4: Mahasiswa dapat mengevaluasi fungsi program melalui pengujian otomatis."
+    ],
+    "Sub-CPMK": [
+      "Kemampuan Akhir 1: Menggunakan konstruktor dan akses anggota kelas dengan benar.",
+      "Kemampuan Akhir 2: Menerapkan pewarisan dan overriding method.",
+      "Kemampuan Akhir 3: Membuat diagram kelas dan implementasinya.",
+      "Kemampuan Akhir 4: Menulis pengujian unit menggunakan framework pengujian."
+    ],
+    "Bahan Kajian": [
+      "Class dan Object",
+      "Constructor dan Encapsulation",
+      "Inheritance dan Method Overriding",
+      "Interface, UML, Design Principles",
+      "Testing, Git, Refactoring"
+    ],
+    "Metode Pembelajaran": [
+      "Case-based learning",
+      "Pair programming",
+      "Praktikum laboratorium",
+      "Project kolaboratif",
+      "Peer review"
+    ]
+  },
+  "C": {
+    "university": "UNIVERSITAS SIMULASI PERTIWI",
+    "course": "Pemrograman Berbasis Objek",
+    "CPMK": [
+      "Setelah mengikuti mata kuliah ini, mahasiswa mampu menerapkan konsep objek, kelas, dan metode dalam pembangunan program sederhana.",
+      "Mahasiswa mampu mengorganisasi kode melalui inheritance, polymorphism, serta pemakaian antarmuka.",
+      "Mahasiswa mampu menyusun rancangan kelas dan menghasilkan prototipe aplikasi berorientasi objek."
+    ],
+    "Sub-CPMK": [
+      "Mahasiswa dapat menjelaskan konsep dasar objek dan kelas.",
+      "Mahasiswa dapat mempraktikkan implementasi enkapsulasi dan konstruktor.",
+      "Mahasiswa dapat mengintegrasikan pewarisan dan antarmuka ke dalam aplikasi.",
+      "Mahasiswa dapat mendemonstrasikan prototipe aplikasi pada akhir perkuliahan."
+    ],
+    "Bahan Kajian": [
+      "Pengenalan paradigma objek, dasar Java, konsep state dan behavior",
+      "Enkapsulasi, konstruktor, pewarisan, polymorphism",
+      "Diagram UML, rancangan antarmuka aplikasi, praktik debugging",
+      "Pengembangan mini-proyek dan dokumentasi kode"
+    ],
+    "Metode Pembelajaran": [
+      "Penjelasan interaktif dan latihan singkat",
+      "Demonstrasi langsung dengan IDE",
+      "Pembelajaran berbasis proyek",
+      "Umpan balik antarkelompok"
+    ]
+  }
+}

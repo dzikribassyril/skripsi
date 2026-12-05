@@ -1,0 +1,28 @@
+{
+  "file": "grouped/pbo/pemrograman_berorientasi_obyek_unesa.pdf",
+  "sha256": "87135dc7193e4017334b7bae2c393c4052ed234853ee55427a1f856589d25360",
+  "source_url": null,
+  "provenance": "unknown",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "draft_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261202T023006Z-a9739218\\pbo--pemrograman_berorientasi_obyek_unesa.json",
+  "candidate_count": 7,
+  "chunk_status": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

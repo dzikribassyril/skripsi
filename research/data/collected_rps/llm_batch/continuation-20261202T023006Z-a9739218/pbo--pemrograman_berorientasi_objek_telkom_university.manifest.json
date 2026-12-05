@@ -1,0 +1,33 @@
+{
+  "file": "grouped/pbo/pemrograman_berorientasi_objek_telkom_university.pdf",
+  "sha256": "4c528e71fba1ad1533cbb90f38080f4fdc468fc783fecc94ca19596b4e672647",
+  "source_url": "https://sonia.soc.telkomuniversity.ac.id/cdn/rps/S1%20Teknik%20Informatika/MK%20Wajib/Semester%204/CSG2H3%20Pemrograman%20Berorientasi%20Objek.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "partial_requires_manual_review"
+  ],
+  "status": "draft_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261202T023006Z-a9739218\\pbo--pemrograman_berorientasi_objek_telkom_university.json",
+  "candidate_count": 27,
+  "chunk_status": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

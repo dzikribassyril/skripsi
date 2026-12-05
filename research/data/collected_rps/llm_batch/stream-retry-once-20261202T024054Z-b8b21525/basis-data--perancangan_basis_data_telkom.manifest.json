@@ -1,0 +1,31 @@
+{
+  "file": "grouped/basis-data/perancangan_basis_data_telkom.pdf",
+  "sha256": "f65eb2103a29152c2b07f5ce4362ea8b9c12c2c4213e489585a0fb195a680671",
+  "source_url": null,
+  "provenance": "unknown",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\basis-data--perancangan_basis_data_telkom.json",
+  "status": "draft_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 72,
+  "error": null,
+  "chunks": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ]
+}

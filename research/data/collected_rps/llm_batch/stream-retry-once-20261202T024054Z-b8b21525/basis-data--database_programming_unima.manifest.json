@@ -1,0 +1,26 @@
+{
+  "file": "grouped/basis-data/database_programming_unima.pdf",
+  "sha256": "73e310aed68bcee7ee5ab2925aa9a3eda039fa7f5ad1901f8c7ec55a3b88f849",
+  "source_url": null,
+  "provenance": "unknown",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\basis-data--database_programming_unima.json",
+  "status": "draft_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 23,
+  "error": null,
+  "chunks": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ]
+}

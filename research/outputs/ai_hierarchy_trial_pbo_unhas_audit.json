@@ -1,0 +1,88 @@
+{
+  "document": "pbo_unhas.pdf",
+  "model": "skripsi",
+  "candidate_counts": {
+    "cpmk": 3,
+    "sub_cpmk": 8,
+    "materials": 3
+  },
+  "response_keys": [
+    "sub_links",
+    "material_links",
+    "issues"
+  ],
+  "link_counts": {
+    "sub_links": 7,
+    "material_links": 2
+  },
+  "exact_quote_edges": 9,
+  "edges": [
+    {
+      "type": "sub_links",
+      "child": "S01",
+      "parent": "C01",
+      "quote_exact_in_source": true,
+      "quote": "konsep dasar pemrograman berorientasi objek"
+    },
+    {
+      "type": "sub_links",
+      "child": "S02",
+      "parent": "C01",
+      "quote_exact_in_source": true,
+      "quote": "sistem berorientasi objek"
+    },
+    {
+      "type": "sub_links",
+      "child": "S03",
+      "parent": "C02",
+      "quote_exact_in_source": true,
+      "quote": "prinsip SOLID"
+    },
+    {
+      "type": "sub_links",
+      "child": "S04",
+      "parent": "C02",
+      "quote_exact_in_source": true,
+      "quote": "menganalisis dan mengevaluasi desain perangkat lunak"
+    },
+    {
+      "type": "sub_links",
+      "child": "S05",
+      "parent": "C03",
+      "quote_exact_in_source": true,
+      "quote": "komponen front-end dan back-end"
+    },
+    {
+      "type": "sub_links",
+      "child": "S07",
+      "parent": "C01",
+      "quote_exact_in_source": true,
+      "quote": "konsep dasar pemrograman berorientasi obyek"
+    },
+    {
+      "type": "sub_links",
+      "child": "S08",
+      "parent": "C02",
+      "quote_exact_in_source": true,
+      "quote": "common class"
+    },
+    {
+      "type": "material_links",
+      "child": "M02",
+      "parent": "S07",
+      "quote_exact_in_source": true,
+      "quote": "Konsep OOP"
+    },
+    {
+      "type": "material_links",
+      "child": "M03",
+      "parent": "S07",
+      "quote_exact_in_source": true,
+      "quote": "Konsep kelas,obyek"
+    }
+  ],
+  "issues": [
+    "S06, M01: standalone numeric artifacts; not linked."
+  ],
+  "warning": "Exploratory single-model proposal; not independently validated."
+}

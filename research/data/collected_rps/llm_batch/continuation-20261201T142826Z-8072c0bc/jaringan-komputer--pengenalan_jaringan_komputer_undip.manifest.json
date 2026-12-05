@@ -1,0 +1,27 @@
+{
+  "file": "grouped/jaringan-komputer/pengenalan_jaringan_komputer_undip.pdf",
+  "sha256": "c1f66df60fe72be3fac4fea554d7a6f7e2ef9b2f8adc920bfcbdd0b276ee46ad",
+  "source_url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/05/RPS_OBE-Pengenalan-Jaringan-Komputer.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "skipped"
+  ],
+  "status": "skipped_known_restriction",
+  "restriction_evidence": [
+    {
+      "file": "grouped/jaringan-komputer/pengenalan_jaringan_komputer_undip.pdf",
+      "model": "skripsi",
+      "status": "skipped",
+      "error": "robots content signal restricts or makes full AI input uncertain",
+      "candidate_count": 0,
+      "url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/05/RPS_OBE-Pengenalan-Jaringan-Komputer.pdf",
+      "sha256": "c1f66df60fe72be3fac4fea554d7a6f7e2ef9b2f8adc920bfcbdd0b276ee46ad",
+      "robots_url": "https://tekkom.undip.ac.id/robots.txt",
+      "robots_content_signals": [
+        "Content-Signal: search=yes,ai-train=no,use=reference"
+      ]
+    }
+  ]
+}

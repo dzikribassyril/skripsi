@@ -1,0 +1,48 @@
+{
+  "file": "grouped/struktur-data/struktur_data_usu.pdf",
+  "sha256": "1188b5181d8df3b34099cc7584cd6f8506768cd34225b36b0b7882b23e3f6081",
+  "source_url": "https://konten.usu.ac.id/storage/year/2026-09/satker/21/statis/prodi/3Jh4hSGV_rps-struktur-datadocx.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "partial_requires_manual_review"
+  ],
+  "status": "draft_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261202T023006Z-a9739218\\struktur-data--struktur_data_usu.json",
+  "candidate_count": 19,
+  "chunk_status": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

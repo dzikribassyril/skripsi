@@ -1,0 +1,23 @@
+{
+  "file": "grouped/jaringan-komputer/praktik_jaringan_komputer_uny.pdf",
+  "sha256": "8333b882ae9d72b9001aab1ef3dc04a5bcfec728a79cc0aa112ed59ef1cb257b",
+  "source_url": "https://d4te.fv.uny.ac.id/sites/d4te.fv.uny.ac.id/files/RPS%20-%20DKA6232.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "partial_requires_manual_review"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261201T142826Z-8072c0bc\\jaringan-komputer--praktik_jaringan_komputer_uny.json",
+  "candidate_count": 0,
+  "chunk_status": [
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}

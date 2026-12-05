@@ -1,0 +1,20 @@
+{
+  "file": "grouped/jaringan-komputer/praktik_jaringan_komputer_uny.pdf",
+  "previous_status": "parsial",
+  "output": "llm_batch\\retest-partial-20261202T031401Z\\jaringan-komputer--praktik_jaringan_komputer_uny.json",
+  "requested_model": "skripsi",
+  "timeout_seconds_per_chunk": 120,
+  "document_attempts": 1,
+  "status": "draft_requires_manual_review",
+  "error": null,
+  "candidate_count": 7,
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "status": "ok",
+      "error": null,
+      "item_errors": [],
+      "response_model": "gemini-4-hydrogen"
+    }
+  ]
+}

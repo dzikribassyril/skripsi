@@ -1,0 +1,1131 @@
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+ 
+ 
+POLITEKNIK NEGERI MEDAN 
+JURUSAN TEKNIK KOMPUTER DAN INFORMATIKA 
+PROGRAM STUDI TEKNOLOGI REKAYASA MULTIEDIA 
+GRAFIS 
+RENCANA PEMBELAJARAN SEMESTER (RPS) 
+Nama Mata Kuliah 
+Kode Mata 
+Kuliah 
+Bobot (sks) 
+Semester 
+Tgl Penyusunan 
+Praktik Pemrograman Berbasis Komponen 
+TRMGMKB407 
+2 
+II 
+09/08/2021 
+Otorisasi 
+Nama Koordinator 
+Pengembang 
+RPS 
+Koordinator Bidang Keahlian 
+(Jika Ada) 
+Ka PRODI 
+ 
+Yulia Fatmi, S.Kom., M.Kom 
+ 
+Yulia Fatmi, S.Kom., M.Kom 
+ 
+Yulia Fatmi, S.Kom., M.Kom 
+Capaian 
+Pembelajaran (CP) 
+CPL-PRODI (Capaian Pembelajaran Lulusan Program Studi) Yang Dibebankan Pada Mata Kuliah 
+SIKAP DAN TATA NILAI 
+S9 
+Menunjukkan sikap bertanggungjawab atas pekerjaan di bidang keahliannya secara mandiri 
+PENGUASAAN PENGETAHUAN 
+PP9 
+Menguasai pengetahuan tentang algoritma fundamental didasarkan pada pemikiran logis yang berkaitan dengan struktur data dan 
+manipulasinya, bahasa-bahasa pemrograman, arsitektur dan organisasi komputer, sistem operasi komputer, serta jaringan komputer. 
+KETERAMPILAN UMUM 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+KU2 
+KU3 
+KU4 
+KU5 
+KU6 
+KU7 
+Mampu menunjukkan kinerja bermutu dan terukur 
+Mampu memecahkan masalah pekerjaan dengan sifat dan konteks yang sesuai dengan bidang keahlian terapannya didasarkan pada 
+pemikiran logis, inovatif, dan bertanggung jawab atas hasilnya secara mandiri 
+Mampu menyusun laporan hasil dan proses kerja secara akurat dan sahih sertamengkomunikasikannya secara efektif kepada pihak 
+lain yang membutuhkan 
+Mampu bekerja sama, berkomunikasi, dan berinovatif dalam pekerjaannya 
+Mampu bertanggungjawab atas pencapaian hasil kerja kelompok dan melakukan supervise dan evaluasi terhadap penyelesaian 
+pekerjaan yang ditugaskan kepada pekerja yang beradadi bawah tanggungjawabnya 
+Mampu melakukan proses evaluasi diri terhadap kelompok kerja yang berada dibawah tanggung jawabnya 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+KETERAMPILAN KHUSUS 
+KK6 
+Mampu melakukan transformasi algoritma menjadi source program dengan bahasa pemrograman terkini yang sesuai dengan platform 
+teknologi yang dipersyaratkan pada Software Requirements Spesifications (SRS). 
+CPMK (Capaian Pembelajaran Mata Kuliah) 
+CPMK 1 
+Mahasiswa memahami bahwa JAVA adalah bahasa pemrograman yang berorientasi objek 
+CPMK 2 
+Mahasiswa mampu membuatkan class dan objek dalam program JAVA yang sederhana 
+CPMK 3 
+Mahasiswa mampu memahami fitur dasar dan konsep pewarisan 
+CPMK 4 
+Mahasiswa mampu memahami konsep polymorphism dan konsep interface 
+CPMK 5 
+Mahasiswa mampu memahami konsep exception handling 
+Diskripsi Singkat 
+MK 
+Mata Kuliah ini menekankan pada pengembangan skill, sehingga mahasiswa akan diuji kemampuannya menggunakan bahasa java dalam 
+mengimplementasikan setiap konsep terkait pemrograman berorientasi objek yang dibahas di kelas secara teoritis. Diharapkan dari mata kuliah ini 
+mahasiswa mampu menganalisis masalah, menawarkan solusi, dan membuat program berorientasi objek dengan bahasa java, baik secara 
+mandiri maupun berkelompok 
+Bahan Kajian / 
+Materi 
+Pembelajaran 
+1. Pengenalan Pembelajaran Pemrograman 
+2. Pengenalan Pemrograman Java 
+3. Ruang Lingkup Pemrograman 
+4. Dasar Pemrograman 
+5. Mendapatkan input dari keyboard 
+6. Struktur Kontrol 
+7. Array dalam Java 
+8. Command line argument 
+9. Java Class Library 
+10. Inheritance, Polymorphism, dan interface 
+11. Exception Handling 
+Daftar Referensi 
+Utama: 
+1. Jardiknas. VEDC, 2007, Jeni 1, VEDC Malang 
+2. Rijalul Fikri, Ipan Faudina Adam, Imam Prakoso, 2007, Pemrograman Java, Andi Yogyakarta 
+3. Adi Nugroho, 2007, Pemrograman Java Untuk APlikasi Basis Data dengan Teknik Xp Ide Eclipse, Andi Yogyakarta 
+4. Sri Hartati W., B. Hery Suharto, Matius S., 2007, Pemrograman Java Servlet & Jsp Dengan Netbeans, Andi Yogyakarta 
+Pendukung: 
+5. Benny Hermawan, 2008, Menguasai Java 2 dan Object Oriented Programming 
+6. Bambang Harianto, 2008, Esensi-Esensi Bahasa Pemrograman Java, Informatika 
+Metode 
+Pembelajaran 
+Software 
+Hardware 
+NetBeans IDE 7.1.2 keatas 
+Komputer / laptop terkoneksi data jaringan (internet) 
+LCD Projector 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+Nama Dosen 
+Pengampu 
+Yulia Fatmi, S.Kom., 
+M.Kom 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+Mata kuliah 
+prasyarat (Jika ada) 
+ 
+ 
+ 
+ 
+ 
+Minggu
+Ke- 
+Sub-CPMK 
+(Kemampuan 
+akhir yg 
+direncanakan) 
+Bahan Kajian 
+(Materi Pembelajaran) 
+Bentuk dan 
+Metode 
+Pembelajaran 
+[Media & 
+Sumber 
+Belajar] 
+Estimasi 
+Waktu 
+Pengalaman Belajar 
+Mahasiswa 
+Penilaian 
+Kriteria & 
+Bentuk 
+Indikator 
+Bobot 
+(%) 
+(1) 
+(2) 
+(3) 
+(4) 
+(5) 
+(6) 
+(7) 
+(8) 
+(9) 
+1 
+• 
+Mampu 
+mengetahui 
+garis besar 
+pembelajaran 
+• 
+Deskripisi 
+Pembelajaran 
+• 
+Ketentuan 
+Pembelajaran 
+• 
+Praktik Pemrograman 
+Komputer 
+• 
+Instalisasi software 
+IDE dan compiler 
+java 
+Bentuk : 
+Praktik 
+Aktivitas di 
+Kelas : 
+Metode : 
+(4x50”) 
+Penyelesaian soal 
+yang berkaitan dengan 
+Pemrograman 
+Berorientase Object I 
+Kriteria : 
+Penguasaan 
+Bentuk 
+Penilaian: 
+Tanya Jawab 
+• Ketepatan dan 
+penguasaan 
+dalam 
+Pengenalan 
+Pemrograman 
+Berorientasi 
+objek 
+5% 
+Praktik 
+Pemrograman 
+Berorientasi 
+Object I 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+2 
+⚫ 
+Mampu 
+menggunakan 
+fitur-fitur 
+teknologi Java 
+seperti, Java 
+Virtual 
+Machine(JVM), 
+garbage 
+collection, dan 
+• 
+Sejarah Java 
+• 
+Teknologi Java 
+• 
+Fitur Java 
+• 
+Fase Program Java 
+Bentuk : 
+Praktik 
+Aktivitas di 
+Kelas : 
+Metode : 
+Praktik 
+(4x50”) 
+Diskusi dan praktik 
+teknologi java, fitur java, 
+fase program java 
+Kriteria : 
+Penguasaan 
+Bentuk 
+Penilaian: 
+Diskusi & 
+Praktik 
+Ketepatan dan 
+penguasaan 
+dalam Praktik 
+teknologi java, 
+fitur java, fase 
+program java 
+5% 
+teknologi java, 
+fitur java, fase 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+code security. 
+⚫ 
+Mampu 
+program java 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+menerapkan 
+fase-fase pada 
+program Java. 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+3 
+• 
+Implementasi 
+program java 
+pada NetBeans 
+• 
+Penggunaan 
+NetBeans 
+• 
+Penulisan Program 
+• 
+Menjalankan 
+Program 
+Bentuk : 
+Praktik 
+Aktivitas di 
+Kelas : 
+Metode : 
+Praktik 
+Penggunaan 
+NetBeans, 
+(4x50”) 
+Diskusi dan Praktik 
+Penggunaan NetBeans 
+dan menjalankan 
+program 
+Kriteria : 
+Penguasaan 
+Bentuk 
+Penilaian: 
+Diskusi & 
+Praktik 
+Ketepatan dan 
+penguasaan 
+dalam Praktik 
+Penggunaan 
+NetBeans, 
+Penulisan 
+Program, dan 
+Menjalankan 
+Program 
+5% 
+Penulisan 
+Program, dan 
+Menjalankan 
+Program 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+4 
+• 
+Mampu 
+menggunakan 
+dasar-dasar 
+program Java 
+• 
+Mampu 
+membedakan 
+beberapa hal 
+yang penting 
+pada Java 
+seperti, Java 
+literal 
+• 
+Penulisan Program 
+• 
+Java Comment 
+• 
+Java Statement 
+• 
+Java Block 
+• 
+Java Identifier 
+• 
+Java Keyword 
+• 
+Java literal 
+Bentuk : 
+Praktik 
+Aktivitas di 
+Kelas : 
+Metode : 
+Praktik 
+Penulisan 
+Program, Java 
+(4x50”) 
+Diskusi dan praktik 
+Java Comment, Java 
+Statement, Java Block, 
+Java Identifier, Java 
+Keyword, Java literal 
+Kriteria : 
+Penguasaan 
+Bentuk 
+Penilaian: 
+Diskusi & 
+Praktik 
+Ketepatan dan 
+penguasaan 
+dalam Praktik 
+Java Comment, 
+Java Statement, 
+Java Block, Java 
+Identifier, Java 
+Keyword, Java 
+literal 
+5% 
+Comment, 
+Java 
+Statement, 
+Java Block, 
+Java Identifier, 
+Java Keyword, 
+Java literal 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+Media : 
+Projector, 
+Bukuajar, 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+Slide 
+5 
+• 
+Mampu 
+menerapkan tipe 
+data primitif, tipe 
+variabel, 
+identifier dan 
+operator. 
+• 
+Mampu 
+membuat 
+program Java 
+sederhana 
+dengan 
+menggunakan 
+konsep-konsep 
+yang ada pada 
+bab ini. 
+• 
+Reference Variable 
+vs. 
+Primitive Variable 
+• 
+Operator 
+• 
+Relational Operator 
+• 
+Logical Operator 
+• 
+Operator Precedence 
+Bentuk : 
+(4x45”) 
+Diskusi dan praktik 
+Reference Variable vs 
+Primitive Variable, 
+Operator, Relational 
+Operator, Logical 
+Operator, Operator 
+Precedence 
+Kriteria : 
+Penguasaan 
+Bentuk 
+Penilaian: 
+Diskusi & 
+Praktik 
+Ketepatan dan 
+penguasaan 
+dalam Praktik 
+Reference 
+Variable vs 
+Primitive 
+Variable, 
+Operator, 
+Relational 
+Operator, 
+Logical 
+Operator, 
+Operator 
+Precedence 
+5% 
+Praktik 
+Aktivitas di 
+Kelas : 
+Metode : 
+Praktik 
+Reference 
+Variable vs 
+Primitive 
+Variable, 
+Operator, 
+Relational 
+Operator, 
+Logical 
+Operator, 
+Operator 
+Precedence 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+6 & 7 ⚫ 
+Membuat 
+program Java 
+interaktif dengan 
+menggunakan 
+input dari 
+keyboard 
+⚫ 
+Menggunakan 
+class 
+BufferedReader 
+untuk 
+• 
+Class 
+BufferedReader 
+• 
+Class JoptionPane 
+Bentuk : 
+Praktik 
+Aktivitas di 
+Kelas : 
+Metode : 
+Praktik Class 
+(4x45”) 
+Diskusi dan praktik 
+Class BufferedReader 
+dan Class JoptionPane 
+Kriteria : 
+Penguasaan 
+Bentuk 
+Penilaian: 
+Diskusi & 
+Praktik 
+Ketepatan dan 
+penguasaan 
+dalam Praktik 
+tentang Class 
+BufferedReader 
+dan Class 
+JoptionPane 
+5% 
+BufferedRead 
+er dan Class 
+JoptionPane 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+mendapatkan 
+input dari 
+keyboard 
+melalui console 
+⚫ 
+Menggunakan 
+class 
+JOptionPane 
+untuk 
+mendapatkan 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+input dari 
+keyboard 
+melalui GUI 
+(Graphical User 
+Interface) 
+8 
+Ujian Tengah Semester (UTS) 
+9 & 10 • 
+Mampu 
+menggunakan 
+struktur kontrol 
+keputusan, 
+untuk memilih 
+bagian dari 
+program yang 
+akan dieksekusi. 
+• 
+Mampu 
+menggunakan 
+struktur kontrol 
+pengulangan, 
+untuk 
+melakukan 
+pengulangan 
+eksekusi 
+program atau 
+code, sejumlah 
+yang telah 
+ditentukan. 
+• 
+Mampu 
+menggunakan 
+branching 
+statement untuk 
+mengarahkan 
+alur program 
+atau code. 
+• 
+Struktur Kontrol 
+• 
+Statement Flowchart 
+• 
+Statement if-else- 
+else-if 
+• 
+Statement-switch 
+• 
+Branching statement 
+• 
+Labeled break 
+statement 
+• 
+Unlabeled break 
+statement 
+• 
+Return statement 
+Bentuk : 
+Praktik 
+(8x50”) 
+Diskusi dan praktik 
+Struktur Kontrol, 
+Statement Flowchart, 
+Statement if-else-else- 
+if, Statement-switch, 
+Branching statement, 
+Labeled break 
+statement, Unlabeled 
+break statement, Return 
+statement 
+Kriteria : 
+Penguasaan 
+Ketepatan dan 
+penguasaan 
+dalam Praktik 
+Struktur Kontrol, 
+Statement 
+Flowchart, 
+Statement if- 
+else-else-if, 
+Statement- 
+switch, 
+Branching 
+statement, 
+Labeled break 
+statement, 
+Unlabeled break 
+statement, 
+Return 
+statement 
+5% 
+Aktivitas di 
+Kelas : 
+Metode : 
+Praktik 
+Bentuk 
+Penilaian: 
+Diskusi & 
+Praktik 
+Struktur 
+Kontrol, 
+Statement 
+Flowchart, 
+Statement if- 
+else-else-if, 
+Statement- 
+switch, 
+Branching 
+statement, 
+Labeled break 
+statement, 
+Unlabeled 
+break 
+statement, 
+Return 
+statement 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+11 & 12 • 
+Mampu 
+mendeklarasika 
+n dan membuat 
+array 
+• 
+Mampu 
+• 
+Pengenalan array 
+• 
+Pendeklarasian array 
+• 
+Elemen array 
+• 
+Panjang array 
+• 
+Array multidimensi 
+Bentuk : 
+Praktik 
+Aktivitas di 
+Kelas : 
+(4x45”) 
+Diskusi dan praktik 
+tentang Array 
+Kriteria : 
+Penguasaan 
+Bentuk 
+Penilaian: 
+Ketepatan dan 
+penguasaan 
+dalam Praktik 
+Pengenalan 
+array , 
+5% 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+engakses 
+elemen-elemen 
+di dalam array 
+• 
+Mampu 
+menentukan 
+jumlah elemen 
+dalam sebuah 
+array 
+• 
+Mampu 
+mendeklarasika 
+n dan membuat 
+array 
+multidimensi 
+Metode : 
+Praktik 
+Pengenalan 
+array , 
+Pendeklarasia 
+Diskusi & 
+Praktik 
+Pendeklarasian 
+array, Elemen 
+array, Panjang 
+array, Array 
+multidimensi 
+n array, 
+Elemen array, 
+Panjang array, 
+Array 
+multidimensi 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+13 
+• 
+Mampu 
+membedakan 
+antara Class 
+dan Object 
+• 
+Mampu 
+membedakan 
+antara instance 
+variable/method 
+dengan 
+Class(static) 
+variable/method 
+• 
+Mampu 
+menjelaskan 
+tentang method 
+serta cara untuk 
+memanggil dan 
+memberikan 
+parameter pada 
+method 
+• 
+Enkapsulasi 
+• 
+Class dan Object 
+• 
+Class Variable 
+• 
+Instantiate Class 
+• 
+Method 
+• 
+Instance Variable 
+• 
+Parameter Passing 
+Bentuk : 
+Praktik 
+Aktivitas di 
+Kelas : 
+Metode : 
+Praktik 
+Enkapsulasi, 
+(4x45”) 
+Diskusi dan praktik 
+tentang Enkapsulasi, 
+Class dan Object, Class 
+Variable, Instantiate 
+Class, Method, Instance 
+Variable, Parameter 
+Passing 
+Kriteria : 
+Penguasaan 
+Bentuk 
+Penilaian: 
+Diskusi & 
+Praktik 
+Ketepatan dan 
+penguasaan 
+dalam praktik 
+Enkapsulasi, 
+Class dan 
+Object, Class 
+Variable, 
+Instantiate 
+Class, Method, 
+Instance 
+Variable, 
+Parameter 
+Passing 
+5% 
+Class dan 
+Object, Class 
+Variable, 
+Instantiate 
+Class, 
+Method, 
+Instance 
+Variable, 
+Parameter 
+Passing 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+• 
+Mampu 
+mengidentifikasi 
+jangkauan 
+variabel 
+• 
+Mampu 
+membandingkan 
+object dan 
+menentukan 
+class dari 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+sebuah object 
+14 
+• 
+Mampu 
+membuat class 
+• 
+Mampu 
+mendeklarasika 
+n atribut dan 
+method untuk 
+class 
+• 
+Mampu 
+menggunakan 
+reference this 
+untuk 
+mengakses data 
+instance 
+• 
+Mampu 
+membuat dan 
+memanggil 
+method 
+overload 
+• 
+Mampu meng- 
+import dan 
+membuat 
+package 
+• 
+Mampu 
+menggunakan 
+access 
+modifier untuk 
+mengatur akses 
+ke anggota class 
+• 
+Mendeklarasikan 
+Atribut 
+• 
+Mendeklarasikan 
+Method 
+• 
+Method Accessor 
+• 
+Method Mutator 
+• 
+Multiple return 
+statement 
+• 
+Method Static 
+• 
+Reference ‘this’ 
+• 
+Method Overloading 
+• 
+Constructor 
+• 
+Constructor 
+Overloading 
+• 
+Package 
+• 
+Import Package 
+• 
+Mengatur ClassPath 
+• 
+Access modifier 
+• 
+Hak akses Private 
+Bentuk : 
+Praktik 
+(4x45”) 
+Diskusi dan praktik 
+tentang 
+Mendeklarasikan 
+Atribut, 
+Mendeklarasikan 
+Method, Method 
+Accessor, Method 
+Mutator 
+, Multiple return 
+statement, Method 
+Static, Reference ‘this’, 
+Method Overloading, 
+Constructor, 
+Constructor 
+Overloading, Package, 
+Import Package, 
+Mengatur ClassPath, 
+Access modifier, Hak 
+akses Private 
+Kriteria : 
+Penguasaan 
+Ketepatan dan 
+penguasaan 
+dalam praktik 
+Mendeklarasika 
+n Atribut, 
+Mendeklarasika 
+n Method, 
+Method 
+Accessor, 
+Method Mutator 
+, Multiple return 
+statement, 
+Method Static, 
+Reference ‘this’, 
+Method 
+Overloading, 
+Constructor, 
+Constructor 
+Overloading, 
+Package, Import 
+Package, 
+Mengatur 
+ClassPath, 
+Access modifier, 
+Hak akses 
+Private 
+5% 
+Aktivitas di 
+Kelas : 
+Metode : 
+Praktik 
+Bentuk 
+Penilaian: 
+Diskusi & 
+Praktik 
+Mendeklarasik 
+an Atribut, 
+Mendeklarasik 
+an Method, 
+Method 
+Accessor, 
+Method 
+Mutator 
+, Multiple 
+return 
+statement, 
+Method Static, 
+Reference 
+‘this’, Method 
+Overloading, 
+Constructor, 
+Constructor 
+Overloading, 
+Package, 
+Import 
+Package, 
+Mengatur 
+ClassPath, 
+Access 
+modifier, Hak 
+akses Private 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+15 
+• 
+Mendeskripsikan 
+superclass dan 
+• Pewarisan (inheritance) 
+• Keyword ‘super’ 
+Bentuk : 
+Praktik 
+(4x45”) 
+Diskusi dan praktik 
+tentang Pewarisan 
+Kriteria : 
+Penguasaan 
+Ketepatan dan 
+penguasaan 
+10% 
+
+No. Dokumen: Form-3.01 
+                                                                        Revisi ke: 00                            
+                                         Tanggal Efektif: 4 Januari 2021 
+ 
+subclass 
+• 
+Melakukan 
+override method 
+dari superclass 
+• 
+Membuat final 
+method dan final 
+class 
+• 
+Polymorphism 
+(abstract class, 
+interface) 
+• Override 
+• Polymorphism 
+• Casting Object 
+• Abstract Class 
+• Interface 
+Aktivitas di 
+Kelas : 
+Metode : 
+Praktik 
+Pewarisan 
+(inheritance),K 
+eyword 
+‘super’, 
+(inheritance),Keyword 
+‘super’, Override, 
+Polymorphism, Casting 
+Object, Abstract Class, 
+Interface 
+Bentuk 
+Penilaian: 
+Diskusi & 
+Praktik 
+dalam praktik 
+Pewarisan 
+(inheritance),Ke 
+yword ‘super’, 
+Override, 
+Polymorphism, 
+Casting Object, 
+Abstract Class, 
+Interface 
+Override, 
+Polymorphism 
+, Casting 
+Object, 
+Abstract 
+Class, 
+Interface 
+Media : 
+Projector, 
+Bukuajar, 
+Slide 
+16 
+Ujian Akhir Semester 
+ 
+ 
+Catatan: 
+1. Capaian Pembelajaran Lulusan PRODI (CPL-PRODI) adalah kemampuan yang dimiliki oleh setiap lulusan PRODI yang merupakan internalisasi dari sikap, 
+penguasaan pengetahuan dan ketrampilan sesuai dengan jenjang prodinya yang diperoleh melalui proses pembelajaran. 
+2. CPL yang dibebankan pada mata kuliah adalah beberapa capaian pembelajaran lulusan program studi (CPL-PRODI) yang digunakan untuk 
+pembentukan/pengembangan sebuah mata kuliah yang terdiri dari aspek sikap, ketrampulan umum, ketrampilan khusus dan pengetahuan. 
+3. CP Mata kuliah (CPMK) adalah kemampuan yang dijabarkan secara spesifik dari CPL yang dibebankan pada mata kuliah, dan bersifat spesifik terhadap bahan 
+kajian atau materi pembelajaran mata kuliah tersebut. 
+4. Sub-CP Mata kuliah (Sub-CPMK) adalah kemampuan yang dijabarkan secara spesifik dari CPMK yang dapat diukur atau diamati dan merupakan kemampuan akhir 
+yang direncanakan pada tiap tahap pembelajaran, dan bersifat spesifik terhadap materi pembelajaran mata kuliah tersebut. 
+5. Kreteria Penilaian adalah patokan yang digunakan sebagai ukuran atau tolok ukur ketercapaian pembelajaran dalam penilaian berdasarkan indikator-indikator yang 
+telah ditetapkan. Kreteria penilaian merupakan pedoman bagi penilai agar penilaian konsisten dan tidak bias. Kreteria dapat berupa kuantitatif ataupun kualitatif. 
+6. Indikator penilaian kemampuan dalam proses maupun hasil belajar mahasiswa adalah pernyataan spesifik dan terukur yang mengidentifikasi kemampuan atau 
+kinerja hasil belajar mahasiswa yang disertai bukti-bukti. 

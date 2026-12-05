@@ -1,0 +1,14 @@
+file,format,pages,text_blocks,table_cells,tables,pages_without_text,status,warnings
+ai_gunadarma.pdf,pdf,26,210,240,9,0,ok,
+ai_unesa.pdf,pdf,6,56,217,5,0,ok,
+bd_telkom.pdf,pdf,6,3,181,6,0,ok,
+bd_unima.pdf,pdf,4,10,344,7,0,ok,
+jk_telkom.pdf,pdf,6,176,124,3,0,ok,
+jk_unhas.pdf,pdf,5,0,178,5,0,ok,
+pbo_darmajaya.pdf,pdf,20,87,137,13,0,ok,
+pbo_polmed.pdf,pdf,17,44,182,12,0,ok,
+pbo_uma.pdf,pdf,12,37,243,8,0,ok,
+pbo_unesa.pdf,pdf,8,32,366,6,0,ok,
+pbo_unhas.pdf,pdf,5,0,199,5,0,ok,
+sd_gunadarma.pdf,pdf,17,48,248,15,1,periksa,1 halaman hampir tanpa teks (cek scan/OCR)
+sd_unhas.pdf,pdf,8,7,219,8,1,periksa,1 halaman hampir tanpa teks (cek scan/OCR)

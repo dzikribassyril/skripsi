@@ -1,0 +1,349 @@
+{
+  "purpose": "exploratory review only; manual review required",
+  "source_audit": "llm_batch\\audit-six-folders-20261202T030353Z.json",
+  "previous_retry": "llm_batch/retry-partial-20261202T030509Z",
+  "requested_model": "skripsi",
+  "endpoint": "http://localhost:20128/v1/chat/completions",
+  "finished_at": "2026-12-02T03:19:51.646043+00:00",
+  "records": [
+    {
+      "file": "grouped/ai/kecerdasan_buatan_unesa.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\ai--kecerdasan_buatan_unesa.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 19,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 1,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 2,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/algoritma-pemrograman/praktik_pemrograman_berbasis_komponen_polmed.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\algoritma-pemrograman--praktik_pemrograman_berbasis_komponen_polmed.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 38,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 1,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 2,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/basis-data/basis_data_ub_2.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\basis-data--basis_data_ub_2.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 5,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/basis-data/basis_data_ub.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\basis-data--basis_data_ub.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 20,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 1,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 2,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_stmik_handayani.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\jaringan-komputer--jaringan_komputer_stmik_handayani.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 25,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 1,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_dasar_gunadarma.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\jaringan-komputer--jaringan_komputer_dasar_gunadarma.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 21,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 1,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 2,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 3,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 4,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_unhas.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\jaringan-komputer--jaringan_komputer_unhas.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 15,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 1,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/jaringan_komputer_telkom.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\jaringan-komputer--jaringan_komputer_telkom.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 28,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 1,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 2,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/jaringan-komputer/praktik_jaringan_komputer_uny.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\jaringan-komputer--praktik_jaringan_komputer_uny.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 7,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/pbo/pemrograman_berorientasi_objek_darmajaya.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\pbo--pemrograman_berorientasi_objek_darmajaya.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 16,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 1,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 2,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "file": "grouped/struktur-data/algoritma_dan_struktur_data_unhas.pdf",
+      "previous_status": "parsial",
+      "output": "llm_batch\\retest-partial-20261202T031401Z\\struktur-data--algoritma_dan_struktur_data_unhas.json",
+      "requested_model": "skripsi",
+      "timeout_seconds_per_chunk": 120,
+      "document_attempts": 1,
+      "status": "draft_requires_manual_review",
+      "error": null,
+      "candidate_count": 28,
+      "chunks": [
+        {
+          "chunk_id": 0,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        },
+        {
+          "chunk_id": 1,
+          "status": "ok",
+          "error": null,
+          "item_errors": [],
+          "response_model": "gemini-4-hydrogen"
+        }
+      ]
+    }
+  ]
+}

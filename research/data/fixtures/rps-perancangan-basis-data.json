@@ -1,0 +1,191 @@
+{
+  "mata_kuliah": [
+    {
+      "id": "course-01",
+      "nama": "Perancangan Basis Data",
+      "universitas": "Institut Teknologi Telkom Surabaya",
+      "program_studi": null,
+      "kode": null,
+      "sks": null,
+      "semester": null,
+      "dokumen": {
+        "judul": "Perancangan Basis Data",
+        "uri": null,
+        "tanggal": null,
+        "catatan": "Judul dokumen RPS, URI, tanggal, dan metadata lain tidak tersedia pada data sumber; judul diisi memakai nama mata kuliah untuk memenuhi field wajib."
+      },
+      "cpmk": [
+        {
+          "id": "CPMK-01",
+          "teks": "Mahasiswa mampu memodelkan data dan informasi dalam bentuk diagram konsep dan diagram fisik serta menerapkannya ke dalam basis data dalam suatu DBMS, baik secara individual maupun kerjasama tim",
+          "sub_cpmk": [
+            {
+              "id": "CPMK-01-SUB-01",
+              "teks": "Memahami konsep basis data dan DBMS",
+              "materi": [
+                "Konsep basis data dan DBMS: data, informasi, pengetahuan, pendekatan database, jenis dan manfaat basis data, NoSQL, fungsi dan instalasi DBMS."
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "id": "CPMK-01-SUB-02",
+              "teks": "Memodelkan data dalam bentuk diagram",
+              "materi": [
+                "Pemodelan data: definisi, manfaat dan jenis; model hierarki, jaringan, relasi dan object oriented."
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "id": "CPMK-01-SUB-03",
+              "teks": "Memodelkan data dalam bentuk diagram fisik dan menerapkan ke dalam DBMS",
+              "materi": [
+                "Model Entity Relationship: notasi ERD dan UML, model data relasional, transformasi ER ke skema relasional dan pembuatan database."
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "id": "CPMK-01-SUB-04",
+              "teks": "Melakukan normalisasi data",
+              "materi": [
+                "Normalisasi data: pengertian, aturan dan bentuk normal pertama hingga kelima serta BCNF."
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CPMK-02",
+          "teks": "Mahasiswa mampu menerapkan konsep aljabar relasional, DDL, dan DML untuk mengelola data dan informasi dalam basis data",
+          "sub_cpmk": [
+            {
+              "id": "CPMK-02-SUB-01",
+              "teks": "Menerapkan konsep operasi aljabar relasional ke dalam database",
+              "materi": [
+                "Basis data relasional: aljabar relasional, query, functional dependency dan kunci."
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "id": "CPMK-02-SUB-02",
+              "teks": "Melakukan normalisasi data",
+              "materi": [
+                "Normalisasi data: pengertian, aturan dan bentuk normal pertama hingga kelima serta BCNF."
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "id": "CPMK-02-SUB-03",
+              "teks": "Menerapkan DDL dan DML dalam basis data",
+              "materi": [
+                "DDL, DML, SQL Query dan set comparison operator SQL."
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "id": "CPMK-02-SUB-04",
+              "teks": "Menerapkan SQL Query (Nested Query) dan View",
+              "materi": [
+                "SQL nested query dan view, EXIST dan NOT EXISTS, NULL, alias, aggregate, grouping, substring, arithmetic operator dan ordering."
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "id": "CPMK-02-SUB-05",
+              "teks": "Menerapkan SQL Programming pada basis data",
+              "materi": [
+                "SQL Programming (Trigger, Procedure, Function, Index)"
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            },
+            {
+              "id": "CPMK-02-SUB-06",
+              "teks": "Menerapkan fungsi-fungsi SQL pada basis data",
+              "materi": [
+                "Fungsi SQL string, numeric dan date."
+              ],
+              "metode": [
+                "Ceramah",
+                "Diskusi kelompok/kelas",
+                "Praktikum",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CPMK-03",
+          "teks": "Mahasiswa mampu membuat aplikasi basis data untuk memanipulasi data dalam basis data",
+          "sub_cpmk": [
+            {
+              "id": "CPMK-03-SUB-01",
+              "teks": "Merancang dan membuat aplikasi menggunakan basis data",
+              "materi": [
+                "Physical Design SQL: tugas membuat aplikasi menggunakan basis data SQL."
+              ],
+              "metode": [
+                "Diskusi kelompok/kelas",
+                "Tanya jawab",
+                "Presentasi"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sha256": "8724016cdf9c0cc100cb177c816f50fd2c838619482b2d254b5ada36b093df7b",
+  "source_file": "8724016cdf9c0cc100cb177c816f50fd2c838619482b2d254b5ada36b093df7b.pdf",
+  "status": "draft_requires_manual_review",
+  "completeness": {
+    "cpmk_detected": false,
+    "sub_cpmk_detected": false
+  },
+  "completeness_note": "Detection only; absent candidates do not establish absence in source.",
+  "text_extraction_status": "text_extracted",
+  "warnings": [
+    "Sub-CPMK belum terpetakan; relasi induk harus ditinjau manual.",
+    "Candidate text may combine or truncate lines; verify against original. DOCX page positions are not provided."
+  ],
+  "candidates": [],
+  "source_url": "https://www.its.ac.id/komputer/wp-content/uploads/sites/28/2018/03/Sistem-Operasi.pdf",
+  "course_group_candidate": "sistem-operasi",
+  "reuse_permission": "unknown"
+}

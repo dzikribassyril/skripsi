@@ -1,0 +1,13 @@
+{
+  "file": "grouped/ai/kecerdasan_buatan_telkom_university.pdf",
+  "sha256": "5a26a15d10bd7f512a0875f0d7d4fc50781e4a7dd2b7277ba742b2ebb7a7f83c",
+  "source_url": "https://sonia.soc.telkomuniversity.ac.id/cdn/rps/S1%20Ilmu%20Komputasi/MK%20Wajib/Semester%204/RPS_IKG2J3_Kecerdasan%20Buatan.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "draft_requires_manual_review"
+  ],
+  "status": "previously_completed",
+  "note": "Prior draft still requires manual review"
+}

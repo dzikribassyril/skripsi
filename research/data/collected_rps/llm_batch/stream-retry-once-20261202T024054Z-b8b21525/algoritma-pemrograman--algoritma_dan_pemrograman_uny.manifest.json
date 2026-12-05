@@ -1,0 +1,26 @@
+{
+  "file": "grouped/algoritma-pemrograman/algoritma_dan_pemrograman_uny.pdf",
+  "sha256": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a",
+  "source_url": "https://pmat.fmipa.uny.ac.id/sites/pmat.fmipa.uny.ac.id/files/RPS/RPS-Algoritma%20dan%20Pemrograman.pdf",
+  "provenance": "known_url",
+  "previous_status": "partial_requires_manual_review",
+  "model": "skripsi",
+  "attempts": 1,
+  "output": "data\\collected_rps\\llm_batch\\stream-retry-once-20261202T024054Z-b8b21525\\algoritma-pemrograman--algoritma_dan_pemrograman_uny.json",
+  "status": "draft_requires_manual_review",
+  "purpose": "exploratory review only; manual review required; no fine-tuning rights asserted",
+  "candidate_count": 5,
+  "error": null,
+  "chunks": [
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    },
+    {
+      "status": "ok",
+      "error": null,
+      "item_errors": []
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-01T09:55:16.173549+00:00",
+  "records": [
+    {
+      "source": "downloads/009a8d367951f6b9d11777d23e6aceadaece623fee5e4e98009a8ddb25967e42.pdf",
+      "sha256": "009a8d367951f6b9d11777d23e6aceadaece623fee5e4e98009a8ddb25967e42",
+      "catalog_title": "RPS Praktik Basis Data - Politeknik Negeri Medan",
+      "url": "https://trmg.polmed.ac.id/wp-content/uploads/sites/22/2022/08/RPS-Praktik-Basis-Data.pdf",
+      "course_group": "basis-data",
+      "destination": "grouped/basis-data/praktik_basis_data_polmed.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/05266386b778723121fce361e47dd29140f137ab694a74b4fd5083afb5944ce4.pdf",
+      "sha256": "05266386b778723121fce361e47dd29140f137ab694a74b4fd5083afb5944ce4",
+      "catalog_title": "RPS OBE Basis Data - Universitas Brawijaya",
+      "url": "https://statistika.ub.ac.id/wp-content/uploads/2024/01/RPS-OBE-Basis-Data.pdf",
+      "course_group": "basis-data",
+      "destination": "grouped/basis-data/basis_data_ub.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/1188b5181d8df3b34099cc7584cd6f8506768cd34225b36b0b7882b23e3f6081.pdf",
+      "sha256": "1188b5181d8df3b34099cc7584cd6f8506768cd34225b36b0b7882b23e3f6081",
+      "catalog_title": null,
+      "url": "https://konten.usu.ac.id/storage/year/2026-09/satker/21/statis/prodi/3Jh4hSGV_rps-struktur-datadocx.pdf",
+      "course_group": "struktur-data",
+      "destination": "grouped/struktur-data/struktur_data_usu.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/2953d4605a91252973080b3ff7fba219952f4ab793e062eb31381186636d0267.pdf",
+      "sha256": "2953d4605a91252973080b3ff7fba219952f4ab793e062eb31381186636d0267",
+      "catalog_title": null,
+      "url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Sturktur-Data.pdf",
+      "course_group": "struktur-data",
+      "destination": "grouped/struktur-data/struktur_data_stmik_handayani.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/4c528e71fba1ad1533cbb90f38080f4fdc468fc783fecc94ca19596b4e672647.pdf",
+      "sha256": "4c528e71fba1ad1533cbb90f38080f4fdc468fc783fecc94ca19596b4e672647",
+      "catalog_title": "RPS Pemrograman Berorientasi Objek - Telkom University",
+      "url": "https://sonia.soc.telkomuniversity.ac.id/cdn/rps/S1%20Teknik%20Informatika/MK%20Wajib/Semester%204/CSG2H3%20Pemrograman%20Berorientasi%20Objek.pdf",
+      "course_group": "pbo",
+      "destination": "grouped/pbo/pemrograman_berorientasi_objek_telkom_university.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/5a26a15d10bd7f512a0875f0d7d4fc50781e4a7dd2b7277ba742b2ebb7a7f83c.pdf",
+      "sha256": "5a26a15d10bd7f512a0875f0d7d4fc50781e4a7dd2b7277ba742b2ebb7a7f83c",
+      "catalog_title": null,
+      "url": "https://sonia.soc.telkomuniversity.ac.id/cdn/rps/S1%20Ilmu%20Komputasi/MK%20Wajib/Semester%204/RPS_IKG2J3_Kecerdasan%20Buatan.pdf",
+      "course_group": "ai",
+      "destination": "grouped/ai/kecerdasan_buatan_telkom_university.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/6c5161c9ffcce491913b53e84bb6c970193a731d0c8810982d1a5abe45a05a95.pdf",
+      "sha256": "6c5161c9ffcce491913b53e84bb6c970193a731d0c8810982d1a5abe45a05a95",
+      "catalog_title": null,
+      "url": "https://statistika.ub.ac.id/wp-content/uploads/2024/01/RPS-Basis-Data.pdf",
+      "course_group": "basis-data",
+      "destination": "grouped/basis-data/basis_data_ub_2.pdf",
+      "status": "copied",
+      "note": "Judul dan institusi berdasarkan URL katalog; teks PDF tidak menampilkan header"
+    },
+    {
+      "source": "downloads/8333b882ae9d72b9001aab1ef3dc04a5bcfec728a79cc0aa112ed59ef1cb257b.pdf",
+      "sha256": "8333b882ae9d72b9001aab1ef3dc04a5bcfec728a79cc0aa112ed59ef1cb257b",
+      "catalog_title": "Praktik Jaringan Komputer UNY",
+      "url": "https://d4te.fv.uny.ac.id/sites/d4te.fv.uny.ac.id/files/RPS%20-%20DKA6232.pdf",
+      "course_group": "jaringan-komputer",
+      "destination": "grouped/jaringan-komputer/praktik_jaringan_komputer_uny.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/aa40f6351486921bf5aaf3e7c2a8acfc726d2b6615126deae46b9bc85aad19bd.pdf",
+      "sha256": "aa40f6351486921bf5aaf3e7c2a8acfc726d2b6615126deae46b9bc85aad19bd",
+      "catalog_title": null,
+      "url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-JARINGAN-KOMPUTER.pdf",
+      "course_group": "jaringan-komputer",
+      "destination": "grouped/jaringan-komputer/jaringan_komputer_stmik_handayani.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/c1f66df60fe72be3fac4fea554d7a6f7e2ef9b2f8adc920bfcbdd0b276ee46ad.pdf",
+      "sha256": "c1f66df60fe72be3fac4fea554d7a6f7e2ef9b2f8adc920bfcbdd0b276ee46ad",
+      "catalog_title": "Pengenalan Jaringan Komputer UNDIP",
+      "url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/05/RPS_OBE-Pengenalan-Jaringan-Komputer.pdf",
+      "course_group": "jaringan-komputer",
+      "destination": "grouped/jaringan-komputer/pengenalan_jaringan_komputer_undip.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/cbbcf77f9775a162f005263c79856e1cb590e6420403bbe6a0ad500ff9528442.pdf",
+      "sha256": "cbbcf77f9775a162f005263c79856e1cb590e6420403bbe6a0ad500ff9528442",
+      "catalog_title": "RPS Jaringan Komputer Dasar - Universitas Gunadarma",
+      "url": "https://fikti.gunadarma.ac.id/siskom/wp-content/uploads/2025/08/MK34.-Jaringan-Komputer-Dasar.pdf",
+      "course_group": "jaringan-komputer",
+      "destination": "grouped/jaringan-komputer/jaringan_komputer_dasar_gunadarma.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "downloads/f3fd24cc48785d4a14cc888a40ccc6040b95a251676801779057e002ca78c38b.pdf",
+      "sha256": "f3fd24cc48785d4a14cc888a40ccc6040b95a251676801779057e002ca78c38b",
+      "catalog_title": null,
+      "url": "https://repository.unikom.ac.id/51404/1/TK36301_Pengantar%20Kecerdasan%20Buatan.pdf",
+      "course_group": "ai",
+      "destination": "grouped/ai/pengantar_kecerdasan_buatan_unikom.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "originals/17cb811c8f6a73ce7821bc0d4b001b41b5583ed3e9a58e3f5d1f536597477fcb.pdf",
+      "sha256": "17cb811c8f6a73ce7821bc0d4b001b41b5583ed3e9a58e3f5d1f536597477fcb",
+      "catalog_title": "RPS Kecerdasan Buatan UNDIP",
+      "url": "https://tekkom.undip.ac.id/wp-content/uploads/2023/01/RPS_OBE-Kecerdasan-Buatan.pdf",
+      "course_group": "ai",
+      "destination": "grouped/ai/kecerdasan_buatan_undip.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "originals/5a57bc749c62f00eeeb3aa173da6473328cac06c31f5bf492c6fef2a762f659b.pdf",
+      "sha256": "5a57bc749c62f00eeeb3aa173da6473328cac06c31f5bf492c6fef2a762f659b",
+      "catalog_title": null,
+      "url": "https://staff.universitaspahlawan.ac.id/web/upload/materials/5932-materials.pdf",
+      "course_group": "pemrograman-web",
+      "destination": "grouped/pemrograman-web/unknown_unknown.pdf",
+      "status": "copied",
+      "note": "PDF hasil scan tanpa teks; identitas mata kuliah dan institusi belum terverifikasi"
+    },
+    {
+      "source": "originals/62e29a35e5ce04b205407baf53a2f8d78eb51c7141aabe77037d83d173f8166f.pdf",
+      "sha256": "62e29a35e5ce04b205407baf53a2f8d78eb51c7141aabe77037d83d173f8166f",
+      "catalog_title": null,
+      "url": "http://eprints.unisla.ac.id/1425/1/2.%20RPS%20SO.pdf",
+      "course_group": "sistem-operasi",
+      "destination": "grouped/sistem-operasi/sistem_operasi_unisla.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "originals/84b4298a692684f6dd7ea63ea9b818175d804033c9b303f7edf1f564ee4c9a61.pdf",
+      "sha256": "84b4298a692684f6dd7ea63ea9b818175d804033c9b303f7edf1f564ee4c9a61",
+      "catalog_title": null,
+      "url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Rekayasa-perangkatlunak.pdf",
+      "course_group": "rekayasa-perangkat-lunak",
+      "destination": "grouped/rekayasa-perangkat-lunak/rekayasa_perangkat_lunak_stmik_handayani.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "originals/8724016cdf9c0cc100cb177c816f50fd2c838619482b2d254b5ada36b093df7b.pdf",
+      "sha256": "8724016cdf9c0cc100cb177c816f50fd2c838619482b2d254b5ada36b093df7b",
+      "catalog_title": "RPS Sistem Operasi ITS",
+      "url": "https://www.its.ac.id/komputer/wp-content/uploads/sites/28/2018/03/Sistem-Operasi.pdf",
+      "course_group": "sistem-operasi",
+      "destination": null,
+      "status": "excluded_its",
+      "note": "ITS excluded"
+    },
+    {
+      "source": "originals/9144faa7145930160305d766cd42fc3e9b1a04a39539e4af28f951511d7c5f83.pdf",
+      "sha256": "9144faa7145930160305d766cd42fc3e9b1a04a39539e4af28f951511d7c5f83",
+      "catalog_title": null,
+      "url": "http://ti.handayani.ac.id/wp-content/uploads/2020/07/RPS-Dasar-Algoritma-dan-Pemrograman.pdf",
+      "course_group": "algoritma-pemrograman",
+      "destination": "grouped/algoritma-pemrograman/logika_dan_algoritma_stmik_handayani.pdf",
+      "status": "copied",
+      "note": "Judul PDF berbeda dari nama pada URL; nama PDF digunakan"
+    },
+    {
+      "source": "originals/9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a.pdf",
+      "sha256": "9216dc421b122a44ac59f2e320ed8d183024ab08e52bf29a1aae5e87512f6a2a",
+      "catalog_title": null,
+      "url": "https://pmat.fmipa.uny.ac.id/sites/pmat.fmipa.uny.ac.id/files/RPS/RPS-Algoritma%20dan%20Pemrograman.pdf",
+      "course_group": "algoritma-pemrograman",
+      "destination": "grouped/algoritma-pemrograman/algoritma_dan_pemrograman_uny.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "originals/acc2789e980a4d56358be6b9edb4e0cbfd534a487498d0d892553b30fa490859.pdf",
+      "sha256": "acc2789e980a4d56358be6b9edb4e0cbfd534a487498d0d892553b30fa490859",
+      "catalog_title": "RPS Algoritma dan Pemrograman - Institut Teknologi Telkom Surabaya",
+      "url": "https://bif-sby.telkomuniversity.ac.id/wp-content/uploads/2023/11/RPS-Algoritma-dan-Pemrograman-RPS-.pdf",
+      "course_group": "algoritma-pemrograman",
+      "destination": "grouped/algoritma-pemrograman/algoritma_dan_pemrograman_ittelkom_surabaya.pdf",
+      "status": "copied",
+      "note": ""
+    },
+    {
+      "source": "originals/bcd64342e9b902038ecb195334bb94f183fa1c4f578df889835577536d52261e.pdf",
+      "sha256": "bcd64342e9b902038ecb195334bb94f183fa1c4f578df889835577536d52261e",
+      "catalog_title": null,
+      "url": "https://sonia.soc.telkomuniversity.ac.id/cdn/rps/S1%20Teknik%20Informatika/MK%20Wajib/Semester%205/CSG3E3%20Sistem%20Operasi.pdf",
+      "course_group": "sistem-operasi",
+      "destination": "grouped/sistem-operasi/sistem_operasi_telkom_university.pdf",
+      "status": "copied",
+      "note": ""
+    }
+  ]
+}

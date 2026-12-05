@@ -1,0 +1,23 @@
+{
+  "file": "grouped/basis-data/basis_data_ub_2.pdf",
+  "sha256": "6c5161c9ffcce491913b53e84bb6c970193a731d0c8810982d1a5abe45a05a95",
+  "source_url": "https://statistika.ub.ac.id/wp-content/uploads/2024/01/RPS-Basis-Data.pdf",
+  "provenance": "known_url",
+  "purpose": "exploratory review-only inference; no fine-tuning rights asserted",
+  "model": "skripsi",
+  "previous_statuses": [
+    "partial_requires_manual_review"
+  ],
+  "status": "partial_requires_manual_review",
+  "output": "data\\collected_rps\\llm_batch\\continuation-20261201T142826Z-8072c0bc\\basis-data--basis_data_ub_2.json",
+  "candidate_count": 0,
+  "chunk_status": [
+    {
+      "status": "failed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "item_errors": []
+    }
+  ],
+  "error": null,
+  "attempts": 1
+}
