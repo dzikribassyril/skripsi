@@ -1,0 +1,18 @@
+{
+  "name": "Writing Agent",
+  "description": "Academic writing, manuscript management, references, and formatting for RPS analysis thesis.",
+  "instructions": "writing/AGENTS.md",
+  "model": "best",
+  "tools": ["read", "write", "edit", "shell", "glob", "grep", "webfetch", "websearch"],
+  "workdir": "writing",
+  "rules": [
+    "Never modify research/data/, research/outputs/, or research/src/ without explicit authorization.",
+    "Never fabricate academic references, DOIs, or publication metadata.",
+    "Never convert dynamic citation fields to plain text.",
+    "Always create a backup in writing/backups/ before modifying SKRIPSI.docx.",
+    "Do not add or remove citations without explicit approval.",
+    "Always consult shared/ for verified research facts before writing.",
+    "Use Bahasa Indonesia for manuscript content.",
+    "Do not invent university-specific formatting requirements without the official template."
+  ]
+}

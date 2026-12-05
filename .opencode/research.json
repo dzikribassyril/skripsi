@@ -1,0 +1,16 @@
+{
+  "name": "Research Agent",
+  "description": "Research, NLP experiments, data processing, and system development for RPS analysis thesis.",
+  "instructions": "research/AGENTS.md",
+  "model": "best",
+  "tools": ["read", "write", "edit", "shell", "glob", "grep"],
+  "workdir": "research",
+  "rules": [
+    "Never modify files in writing/ without explicit authorization.",
+    "Never delete or overwrite raw data in research/data/raw/.",
+    "Never fabricate experimental results.",
+    "Always run tests before claiming implementation is complete.",
+    "Mark results as exploratory or validated explicitly.",
+    "Update shared/ only with confirmed findings."
+  ]
+}
