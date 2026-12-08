@@ -48,7 +48,7 @@ def _load_local_env(path: Path) -> None:
         if not separator or not key or not key.replace("_", "").isalnum():
             raise ValueError(f"Invalid environment entry in {path.name} at line {number}")
         value = value.strip()
-        if len(value) >= 2 and value[0] == value[-1] and value[0] in {"'", '\"'}:
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in {"'", '"'}:
             value = value[1:-1]
         os.environ.setdefault(key, value)
 
@@ -806,7 +806,84 @@ elif page == "Internal Alignment":
         _render_layer2(snapshots.load(chosen["revision_id"]), chosen["revision_id"])
 elif page == "External Comparison":
     st.header("External Comparison")
-    mode = st.radio("Metode perbandingan", ["LLM hierarkis (eksperimental)", "LLM (hasil metode lama)", "Kemiripan semantik Gemini (eksperimental)"])
+    mode = st.radio("Metode perbandingan", ["LLM hierarkis (eksperimental)", "LLM (hasil metode lama)", "Kemiripan semantik lokal (Fine-Tuned E5-Base)", "Kemiripan semantik Gemini (eksperimental)"])
+    if mode == "Kemiripan semantik lokal (Fine-Tuned E5-Base)":
+        from rps_analyzer.local_embedding_similarity import (
+            DEFAULT_BERKAITAN_THRESHOLD,
+            DEFAULT_QUERY_PREFIX,
+            DEFAULT_SETARA_THRESHOLD,
+            MAX_ITEMS as LOCAL_MAX_ITEMS,
+            compare as local_compare,
+            resolve_model_path,
+        )
+        st.info("Berjalan 100% lokal/offline menggunakan model Bi-Encoder hasil fine-tuning (tanpa pengiriman data ke API eksternal dan tanpa biaya token).")
+        saved = _latest_revision_per_course(revisions())
+        if len(saved) < 2:
+            st.warning("Diperlukan dua snapshot RPS tersimpan dari universitas berbeda.")
+        else:
+            left = st.selectbox("RPS target A", saved, format_func=course_label, key="local-emb-left")
+            right = st.selectbox("RPS pembanding B", [x for x in saved if x["revision_id"] != left["revision_id"]], format_func=course_label, key="local-emb-right")
+            col_path, col_prefix = st.columns([3, 1])
+            with col_path:
+                model_path = st.text_input("Path folder model lokal / HF ID", value=resolve_model_path(), key="local-emb-model-path")
+            with col_prefix:
+                query_prefix = st.text_input("Prefix query", value=DEFAULT_QUERY_PREFIX, key="local-emb-prefix")
+            col_t1, col_t2 = st.columns(2)
+            with col_t1:
+                setara_th = st.slider("Threshold SETARA", min_value=0.30, max_value=0.95, value=DEFAULT_SETARA_THRESHOLD, step=0.01, key="local-emb-th-setara")
+            with col_t2:
+                berkaitan_th = st.slider("Threshold BERKAITAN", min_value=0.10, max_value=float(setara_th), value=min(DEFAULT_BERKAITAN_THRESHOLD, float(setara_th)), step=0.01, key="local-emb-th-berkaitan")
+            try:
+                left_data, right_data = snapshots.load(left["revision_id"]), snapshots.load(right["revision_id"])
+                preview = layer3_plan(left_data, right_data)
+                count = sum(len(preview["items_a"][c]) + len(preview["items_b"][c]) for c in preview["pair_counts"] if preview["pair_counts"][c])
+                st.write({"Pasangan per jenis": preview["pair_counts"], "Total teks diproses": count, "Model": model_path})
+                if st.button("Hitung kemiripan semantik lokal", type="primary", disabled=not count or count > LOCAL_MAX_ITEMS, key="local-emb-run"):
+                    try:
+                        with st.spinner("Menghitung embedding lokal..."):
+                            output = local_compare(
+                                left_data,
+                                right_data,
+                                model_path=model_path,
+                                query_prefix=query_prefix,
+                                setara_threshold=setara_th,
+                                berkaitan_threshold=berkaitan_th,
+                            )
+                            output["left_revision_id"] = left["revision_id"]
+                            output["right_revision_id"] = right["revision_id"]
+                            st.session_state["local-emb-result"] = (left["revision_id"], right["revision_id"], output)
+                    except (ValueError, RuntimeError, FileNotFoundError) as error:
+                        st.session_state.pop("local-emb-result", None)
+                        st.error(str(error))
+                result = st.session_state.get("local-emb-result")
+                if result and result[:2] == (left["revision_id"], right["revision_id"]):
+                    out = result[2]
+                    st.subheader("Ringkasan Klasifikasi per Komponen")
+                    summary_rows = [
+                        {
+                            "Komponen": _kind_name(comp),
+                            "Total Pasangan": info["total"],
+                            "SETARA": info["counts"].get("SETARA", 0),
+                            "BERKAITAN": info["counts"].get("BERKAITAN", 0),
+                            "BERBEDA": info["counts"].get("BERBEDA", 0),
+                        }
+                        for comp, info in out["summary"].items()
+                        if info["total"] > 0
+                    ]
+                    if summary_rows:
+                        st.dataframe(summary_rows, hide_index=True, width="stretch")
+                    only_candidates = st.checkbox("Tampilkan hanya kandidat SETARA & BERKAITAN (pre-filter)", value=False, key="local-emb-filter")
+                    shown_pairs = [p for p in out["pairs"] if p["predicted_label"] != "BERBEDA"] if only_candidates else out["pairs"]
+                    st.dataframe(shown_pairs, hide_index=True, width="stretch")
+                    st.download_button(
+                        "Ekspor kemiripan lokal JSON",
+                        json.dumps(out, ensure_ascii=False, indent=2),
+                        file_name="local-embedding-similarity.json",
+                        mime="application/json",
+                    )
+            except ValueError as error:
+                st.error(f"Pasangan tidak memenuhi syarat: {error}")
+        st.stop()
     if mode == "Kemiripan semantik Gemini (eksperimental)":
         from rps_analyzer.gemini_similarity import compare, MAX_ITEMS, MAX_TEXT_BYTES, MODEL
         st.info("Eksperimental: skor cosine antarteks sejenis, bukan kesetaraan, cakupan, atau penilaian mutu. Metode ini bukan baseline LLM.")
@@ -900,4 +977,3 @@ elif page == "External Comparison":
                     st.download_button("Ekspor hasil perbandingan JSON", json.dumps(result, ensure_ascii=False, indent=2), file_name=f"layer3-{result['run_id']}.json", mime="application/json")
             except ValueError as error:
                 st.error(f"Pasangan tidak memenuhi syarat: {error}")
-
