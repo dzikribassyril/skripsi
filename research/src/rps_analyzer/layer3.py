@@ -75,3 +75,41 @@ def aggregate(records: list[dict[str, Any]], field: str, labels: set[str]) -> di
         evaluable=sum(counts.get(label,0) for label in labels-{"NE","ERROR"})
         result[component]={"counts":{label:counts.get(label,0) for label in sorted(labels)},"total":len(selected),"evaluable":evaluable,"evaluability":evaluable/len(selected) if selected else None}
     return result
+
+def classify_similarity(score: float, *, setara_threshold: float = 0.65, berkaitan_threshold: float = 0.45) -> str:
+    """Map a normalized semantic similarity score (0..1) into Layer 3 PAIR_LABELS."""
+    if not (0.0 <= berkaitan_threshold <= setara_threshold <= 1.0):
+        raise ValueError("Thresholds must satisfy 0.0 <= berkaitan_threshold <= setara_threshold <= 1.0")
+    if score >= setara_threshold:
+        return "SETARA"
+    if score >= berkaitan_threshold:
+        return "BERKAITAN"
+    return "BERBEDA"
+
+def filter_pairs_by_similarity(
+    preview: dict[str, Any],
+    similarity_rows: list[dict[str, Any]],
+    *,
+    min_score: float = 0.45,
+) -> dict[str, Any]:
+    """Partition Layer 3 planned pairs into candidate pairs (>= min_score) and pruned BERBEDA pairs."""
+    score_map = {
+        (row["component"], row["left_id"], row["right_id"]): float(row["cosine_similarity"])
+        for row in similarity_rows
+    }
+    kept, pruned = [], []
+    for pair in preview["pairs"]:
+        key = (pair["component"], pair["left_id"], pair["right_id"])
+        score = score_map.get(key)
+        enriched = {**pair, "cosine_similarity": score}
+        if score is None or score >= min_score:
+            kept.append(enriched)
+        else:
+            pruned.append({**enriched, "predicted_label": "BERBEDA"})
+    return {
+        "kept_pairs": kept,
+        "pruned_pairs": pruned,
+        "kept_count": len(kept),
+        "pruned_count": len(pruned),
+        "min_score": min_score,
+    }
